@@ -1,0 +1,554 @@
+{
+  "language": "азербайджанский",
+  "part1": [
+    {
+      "id": "G1",
+      "native": "Axşam bizim evimizə bir qonaq gəldi.",
+      "ru": "Вечером в наш дом пришёл один гость.",
+      "confidence": 95,
+      "words": [
+        {"w": "Aqşam", "cat": "R", "native_word": "axşam", "ru": "вечер, вечером"},
+        {"w": "bizniñ", "cat": "U", "native_word": "bizim", "ru": "наш"},
+        {"w": "üyümüze", "cat": "G", "native_word": "", "ru": "в наш дом (понял только по слову в скобках)"},
+        {"w": "evimize", "cat": "R", "native_word": "evimizə", "ru": "в наш дом"},
+        {"w": "bir", "cat": "R", "native_word": "bir", "ru": "один"},
+        {"w": "qonaq", "cat": "R", "native_word": "qonaq", "ru": "гость"},
+        {"w": "keldi", "cat": "U", "native_word": "gəldi", "ru": "пришёл"}
+      ]
+    },
+    {
+      "id": "G2",
+      "native": "O uzaq yoldan gələn idi və [bek] (bərk? çox?) ac idi.",
+      "ru": "Он был пришедший с дальней дороги и [bek] (сильно? очень?) голодный был.",
+      "confidence": 85,
+      "words": [
+        {"w": "O", "cat": "R", "native_word": "o", "ru": "он"},
+        {"w": "uzaq", "cat": "R", "native_word": "uzaq", "ru": "далёкий"},
+        {"w": "yoldan", "cat": "R", "native_word": "yoldan", "ru": "с дороги"},
+        {"w": "kelgen", "cat": "U", "native_word": "gələn", "ru": "пришедший, тот кто пришёл"},
+        {"w": "edi", "cat": "U", "native_word": "idi", "ru": "был"},
+        {"w": "ve", "cat": "R", "native_word": "və", "ru": "и"},
+        {"w": "bek", "cat": "G", "native_word": "bərk", "ru": "сильно, очень (догадка)"},
+        {"w": "aç", "cat": "U", "native_word": "ac", "ru": "голодный"},
+        {"w": "edi", "cat": "U", "native_word": "idi", "ru": "был"}
+      ]
+    },
+    {
+      "id": "G3",
+      "native": "Atam ona «Xeyirli axşam, evə girin» deyib [aytdı] (dedi?).",
+      "ru": "Мой отец ему «Добрый вечер, в дом входите» говоря [aytdı] (сказал?).",
+      "confidence": 85,
+      "words": [
+        {"w": "Atam", "cat": "R", "native_word": "atam", "ru": "мой отец"},
+        {"w": "oña", "cat": "U", "native_word": "ona", "ru": "ему"},
+        {"w": "Hayırlı", "cat": "U", "native_word": "xeyirli", "ru": "добрый, благой"},
+        {"w": "aqşam", "cat": "R", "native_word": "axşam", "ru": "вечер"},
+        {"w": "üyge", "cat": "G", "native_word": "", "ru": "в дом (запомнил из первой фразы)"},
+        {"w": "kiriñiz", "cat": "U", "native_word": "girin", "ru": "входите"},
+        {"w": "deyip", "cat": "U", "native_word": "deyib", "ru": "сказав, говоря"},
+        {"w": "aytdı", "cat": "G", "native_word": "", "ru": "сказал (догадка, потому что рядом deyip)"}
+      ]
+    },
+    {
+      "id": "G4",
+      "native": "Anam çay və çörək gətirdi.",
+      "ru": "Моя мама принесла чай и хлеб.",
+      "confidence": 90,
+      "words": [
+        {"w": "Anam", "cat": "R", "native_word": "anam", "ru": "моя мама"},
+        {"w": "çay", "cat": "R", "native_word": "çay", "ru": "чай"},
+        {"w": "ve", "cat": "R", "native_word": "və", "ru": "и"},
+        {"w": "nan", "cat": "G", "native_word": "", "ru": "хлеб (понял только по слову в скобках)"},
+        {"w": "ekmek", "cat": "U", "native_word": "çörək (знаю из турецкого: ekmek)", "ru": "хлеб"},
+        {"w": "keltirdi", "cat": "U", "native_word": "gətirdi", "ru": "принесла"}
+      ]
+    },
+    {
+      "id": "G5",
+      "native": "Qonaq çay içdi və bizə öz şəhəri haqqında söylədi.",
+      "ru": "Гость выпил чай и рассказал нам о своём городе.",
+      "confidence": 95,
+      "words": [
+        {"w": "Qonaq", "cat": "R", "native_word": "qonaq", "ru": "гость"},
+        {"w": "çay", "cat": "R", "native_word": "çay", "ru": "чай"},
+        {"w": "içdi", "cat": "R", "native_word": "içdi", "ru": "выпил"},
+        {"w": "ve", "cat": "R", "native_word": "və", "ru": "и"},
+        {"w": "bizge", "cat": "U", "native_word": "bizə", "ru": "нам"},
+        {"w": "öz", "cat": "R", "native_word": "öz", "ru": "свой"},
+        {"w": "şehiri", "cat": "U", "native_word": "şəhəri", "ru": "его город"},
+        {"w": "haqqında", "cat": "R", "native_word": "haqqında", "ru": "о, про"},
+        {"w": "söyledi", "cat": "R", "native_word": "söylədi", "ru": "сказал, рассказал"}
+      ]
+    },
+    {
+      "id": "G6",
+      "native": "Onun şəhəri dənizin yanında, o yerdə qış [bek] (çox?) soyuq olmaz.",
+      "ru": "Его город возле моря, в том месте зима [bek] (очень?) холодной не бывает.",
+      "confidence": 80,
+      "words": [
+        {"w": "Onıñ", "cat": "U", "native_word": "onun", "ru": "его"},
+        {"w": "şehiri", "cat": "U", "native_word": "şəhəri", "ru": "город"},
+        {"w": "deñizniñ", "cat": "U", "native_word": "dənizin", "ru": "моря"},
+        {"w": "yanında", "cat": "R", "native_word": "yanında", "ru": "рядом, возле"},
+        {"w": "o", "cat": "R", "native_word": "o", "ru": "тот"},
+        {"w": "yerde", "cat": "R", "native_word": "yerdə", "ru": "в месте"},
+        {"w": "qış", "cat": "R", "native_word": "qış", "ru": "зима"},
+        {"w": "bek", "cat": "G", "native_word": "bərk", "ru": "сильно, очень (догадка)"},
+        {"w": "soğuq", "cat": "U", "native_word": "soyuq", "ru": "холодный"},
+        {"w": "bolmaz", "cat": "G", "native_word": "olmaz", "ru": "не бывает (догадка, буква b лишняя)"}
+      ]
+    },
+    {
+      "id": "G7",
+      "native": "Biz onu [tañğa] qədər eşitdik.",
+      "ru": "Мы его до [tañğa] слышали (слушали).",
+      "confidence": 55,
+      "words": [
+        {"w": "Biz", "cat": "R", "native_word": "biz", "ru": "мы"},
+        {"w": "onı", "cat": "U", "native_word": "onu", "ru": "его"},
+        {"w": "tañğa", "cat": "X", "native_word": "", "ru": ""},
+        {"w": "qadar", "cat": "U", "native_word": "qədər", "ru": "до"},
+        {"w": "eşitdik", "cat": "R", "native_word": "eşitdik", "ru": "мы слышали"}
+      ]
+    },
+    {
+      "id": "G8",
+      "native": "Ertə (səhər tezdən) o gedəcək, amma biz onu unutmarıq.",
+      "ru": "Рано (рано утром) он уйдёт, но мы его не забудем.",
+      "confidence": 80,
+      "words": [
+        {"w": "Erte", "cat": "U", "native_word": "ertə", "ru": "рано, рано утром"},
+        {"w": "o", "cat": "R", "native_word": "o", "ru": "он"},
+        {"w": "ketecek", "cat": "U", "native_word": "gedəcək", "ru": "уйдёт"},
+        {"w": "amma", "cat": "R", "native_word": "amma", "ru": "но"},
+        {"w": "biz", "cat": "R", "native_word": "biz", "ru": "мы"},
+        {"w": "onı", "cat": "U", "native_word": "onu", "ru": "его"},
+        {"w": "unutmazmiz", "cat": "U", "native_word": "unutmarıq", "ru": "не забудем"}
+      ]
+    },
+    {
+      "id": "U1",
+      "native": "Bütün insanlar azad doğar (doğulur), olar(?) qadirdə(?) və haqlarda tən.",
+      "ru": "Все люди свободными рождаются, «можно»(?) в могуществе (в способности?) и в правах равны. Слово olar прочёл как «можно», и вторая половина фразы не сложилась.",
+      "confidence": 50,
+      "words": [
+        {"w": "Bütün", "cat": "R", "native_word": "bütün", "ru": "все"},
+        {"w": "insanlar", "cat": "R", "native_word": "insanlar", "ru": "люди"},
+        {"w": "azat", "cat": "U", "native_word": "azad", "ru": "свободный"},
+        {"w": "erkin", "cat": "X", "native_word": "erkən", "ru": ""},
+        {"w": "toğar", "cat": "U", "native_word": "doğar", "ru": "рождает, рождается"},
+        {"w": "olar", "cat": "U", "native_word": "olar", "ru": "можно, будет (по смыслу не подошло)"},
+        {"w": "qadirde", "cat": "U", "native_word": "qadir", "ru": "в могуществе, в способности (неуверенно)"},
+        {"w": "ve", "cat": "R", "native_word": "və", "ru": "и"},
+        {"w": "haqlarda", "cat": "U", "native_word": "haqlarda", "ru": "в правах"},
+        {"w": "teñ", "cat": "U", "native_word": "tən", "ru": "равный, поровну"}
+      ]
+    },
+    {
+      "id": "U2",
+      "native": "Onlarda ağıl və vicdan var, və onlara bir-biri ilə qardaşlıq ruhunda müamilə etmək gərək.",
+      "ru": "У них ум и совесть есть, и им друг с другом в духе братства обращаться надо.",
+      "confidence": 80,
+      "words": [
+        {"w": "Olarda", "cat": "G", "native_word": "onlarda", "ru": "у них (тут догадался, что olar это «они»)"},
+        {"w": "aqıl", "cat": "U", "native_word": "ağıl", "ru": "ум"},
+        {"w": "ve", "cat": "R", "native_word": "və", "ru": "и"},
+        {"w": "vicdan", "cat": "R", "native_word": "vicdan", "ru": "совесть"},
+        {"w": "bar", "cat": "G", "native_word": "var", "ru": "есть (догадка; в родном bar это плод, урожай)"},
+        {"w": "ve", "cat": "R", "native_word": "və", "ru": "и"},
+        {"w": "olarğa", "cat": "G", "native_word": "onlara", "ru": "им"},
+        {"w": "bir-biri", "cat": "R", "native_word": "bir-biri", "ru": "друг друга"},
+        {"w": "ile", "cat": "R", "native_word": "ilə", "ru": "с"},
+        {"w": "qardaşlıq", "cat": "R", "native_word": "qardaşlıq", "ru": "братство"},
+        {"w": "ruhunda", "cat": "R", "native_word": "ruhunda", "ru": "в духе"},
+        {"w": "muamele", "cat": "U", "native_word": "müamilə", "ru": "обращение, отношение"},
+        {"w": "etmek", "cat": "R", "native_word": "etmək", "ru": "делать"},
+        {"w": "kerek", "cat": "U", "native_word": "gərək", "ru": "надо"}
+      ]
+    }
+  ],
+  "part2": [
+    {
+      "id": "P01",
+      "native": "Anam məktəbə [barar] (gedər?).",
+      "ru": "Моя мама в школу [barar] (пойдёт?).",
+      "time": "будущее",
+      "kind": "утверждение",
+      "confidence": 50,
+      "unknown": ["barar"]
+    },
+    {
+      "id": "P02",
+      "native": "Mən bu kitabı oxuyanam.",
+      "ru": "Я тот, кто читает эту книгу (я читающий эту книгу).",
+      "time": "настоящее",
+      "kind": "утверждение",
+      "confidence": 55,
+      "unknown": []
+    },
+    {
+      "id": "P03",
+      "native": "Mən indi su içərəm.",
+      "ru": "Я сейчас воды выпью.",
+      "time": "будущее",
+      "kind": "утверждение",
+      "confidence": 80,
+      "unknown": []
+    },
+    {
+      "id": "P04",
+      "native": "Bu yol [bek] (çox?) uzun.",
+      "ru": "Эта дорога [bek] (очень?) длинная.",
+      "time": "настоящее",
+      "kind": "утверждение",
+      "confidence": 75,
+      "unknown": ["bek"]
+    },
+    {
+      "id": "P05",
+      "native": "Bu mənim kitabım [emes].",
+      "ru": "Это моя книга [emes]. Последнее слово не понял совсем.",
+      "time": "настоящее",
+      "kind": "неясно",
+      "confidence": 35,
+      "unknown": ["emes"]
+    },
+    {
+      "id": "P06",
+      "native": "Atam bazara [baradı] (getdi? çatdı?).",
+      "ru": "Мой отец на базар [baradı] (пошёл? дошёл?).",
+      "time": "прошлое",
+      "kind": "утверждение",
+      "confidence": 45,
+      "unknown": ["baradı"]
+    },
+    {
+      "id": "P07",
+      "native": "Oğul müəllim oldu.",
+      "ru": "Сын стал учителем.",
+      "time": "прошлое",
+      "kind": "утверждение",
+      "confidence": 95,
+      "unknown": []
+    },
+    {
+      "id": "P08",
+      "native": "Sən ananla gəldin.",
+      "ru": "Ты пришёл со своей мамой.",
+      "time": "прошлое",
+      "kind": "утверждение",
+      "confidence": 90,
+      "unknown": []
+    },
+    {
+      "id": "P09",
+      "native": "Mən gəlmədim, çünki işim var idi.",
+      "ru": "Я не пришёл, потому что у меня дело было.",
+      "time": "прошлое",
+      "kind": "отрицание",
+      "confidence": 85,
+      "unknown": []
+    },
+    {
+      "id": "P10",
+      "native": "O heç nə demədən getdi.",
+      "ru": "Он ушёл, ничего не сказав.",
+      "time": "прошлое",
+      "kind": "отрицание",
+      "confidence": 75,
+      "unknown": []
+    },
+    {
+      "id": "P11",
+      "native": "Sən qaçan gəldin? (qaça-qaça?)",
+      "ru": "Ты, бегущий (убегая, бегом), пришёл? Может быть, это «haçan» (когда), но прочёл как «бегущий».",
+      "time": "прошлое",
+      "kind": "вопрос",
+      "confidence": 45,
+      "unknown": []
+    },
+    {
+      "id": "P12",
+      "native": "Dağda [köp] qar var.",
+      "ru": "На горе [köp] снег есть.",
+      "time": "настоящее",
+      "kind": "утверждение",
+      "confidence": 60,
+      "unknown": ["köp", "bar"]
+    },
+    {
+      "id": "P13",
+      "native": "Sən qayda (ilə) yaşayarsan?",
+      "ru": "Ты по правилу (по порядку) жить будешь?",
+      "time": "будущее",
+      "kind": "вопрос",
+      "confidence": 35,
+      "unknown": []
+    },
+    {
+      "id": "P14",
+      "native": "Məktəbdə od yandı.",
+      "ru": "В школе огонь горел (загорелся).",
+      "time": "прошлое",
+      "kind": "утверждение",
+      "confidence": 90,
+      "unknown": []
+    },
+    {
+      "id": "P15",
+      "native": "«Gəlmərəm» [dep] [aytdı] (dedi?).",
+      "ru": "«Не приду» [dep] [aytdı] (наверное, сказал).",
+      "time": "прошлое",
+      "kind": "отрицание",
+      "confidence": 60,
+      "unknown": ["dep", "aytdı"]
+    },
+    {
+      "id": "P16",
+      "native": "Mən bu gün gələ [almazmen] (gəlmərəm?).",
+      "ru": "Я сегодня прийти [almazmen] (не возьму? наверное, не приду).",
+      "time": "будущее",
+      "kind": "отрицание",
+      "confidence": 55,
+      "unknown": ["almazmen"]
+    },
+    {
+      "id": "P17",
+      "native": "Qız kitab oxuyurdu.",
+      "ru": "Девочка читала книгу.",
+      "time": "прошлое",
+      "kind": "утверждение",
+      "confidence": 80,
+      "unknown": []
+    },
+    {
+      "id": "P18",
+      "native": "Mən dostum belə (hətta?) gəldim.",
+      "ru": "Я, мой друг даже, пришёл. Может быть, «я с другом пришёл», но bile понял как «даже».",
+      "time": "прошлое",
+      "kind": "утверждение",
+      "confidence": 40,
+      "unknown": []
+    },
+    {
+      "id": "P19",
+      "native": "Mən müəlliməm.",
+      "ru": "Я учитель.",
+      "time": "настоящее",
+      "kind": "утверждение",
+      "confidence": 85,
+      "unknown": []
+    },
+    {
+      "id": "P20",
+      "native": "Sən getmədin, səbəbi işin var idi.",
+      "ru": "Ты не ушёл, причина та, что у тебя дело было.",
+      "time": "прошлое",
+      "kind": "отрицание",
+      "confidence": 85,
+      "unknown": []
+    },
+    {
+      "id": "P21",
+      "native": "Sən bazara gedərsən.",
+      "ru": "Ты на базар пойдёшь.",
+      "time": "будущее",
+      "kind": "утверждение",
+      "confidence": 85,
+      "unknown": []
+    },
+    {
+      "id": "P22",
+      "native": "Sən nə yerdə (harada) işləyərsən?",
+      "ru": "Ты в каком месте работать будешь?",
+      "time": "будущее",
+      "kind": "вопрос",
+      "confidence": 80,
+      "unknown": []
+    },
+    {
+      "id": "P23",
+      "native": "Bu sənin atın deyil.",
+      "ru": "Это не твой конь.",
+      "time": "настоящее",
+      "kind": "отрицание",
+      "confidence": 85,
+      "unknown": []
+    },
+    {
+      "id": "P24",
+      "native": "«Getmərəm» deyib [aytdı].",
+      "ru": "«Не уйду» сказав, [aytdı].",
+      "time": "прошлое",
+      "kind": "отрицание",
+      "confidence": 70,
+      "unknown": ["aytdı"]
+    },
+    {
+      "id": "P25",
+      "native": "Bu sənin evin.",
+      "ru": "Это твой дом.",
+      "time": "настоящее",
+      "kind": "утверждение",
+      "confidence": 95,
+      "unknown": []
+    },
+    {
+      "id": "P26",
+      "native": "Bazarda ot yandı.",
+      "ru": "На базаре трава (сено) сгорела.",
+      "time": "прошлое",
+      "kind": "утверждение",
+      "confidence": 80,
+      "unknown": []
+    },
+    {
+      "id": "P27",
+      "native": "Sən nə vaxt getdin?",
+      "ru": "Ты когда ушёл?",
+      "time": "прошлое",
+      "kind": "вопрос",
+      "confidence": 90,
+      "unknown": []
+    },
+    {
+      "id": "P28",
+      "native": "Bu su çox soyuq.",
+      "ru": "Эта вода очень холодная.",
+      "time": "настоящее",
+      "kind": "утверждение",
+      "confidence": 95,
+      "unknown": []
+    },
+    {
+      "id": "P29",
+      "native": "Mən qonağam.",
+      "ru": "Я гость.",
+      "time": "настоящее",
+      "kind": "утверждение",
+      "confidence": 80,
+      "unknown": []
+    },
+    {
+      "id": "P30",
+      "native": "Mən hazır kitab oxuyaram.",
+      "ru": "Я готовую книгу читать буду (или «я готов, книгу почитаю»).",
+      "time": "будущее",
+      "kind": "утверждение",
+      "confidence": 50,
+      "unknown": []
+    },
+    {
+      "id": "P31",
+      "native": "Burun, bu yerdə göl var idi.",
+      "ru": "Нос (мыс?), в этом месте озеро было. Причём тут нос, не понял.",
+      "time": "прошлое",
+      "kind": "утверждение",
+      "confidence": 50,
+      "unknown": ["Burun"]
+    },
+    {
+      "id": "P32",
+      "native": "Bala tağa [qaradı] (qaraldı? qara idi?).",
+      "ru": "Ребёнок к арке [qaradı] (почернел? был чёрный?).",
+      "time": "прошлое",
+      "kind": "утверждение",
+      "confidence": 25,
+      "unknown": ["qaradı"]
+    },
+    {
+      "id": "P33",
+      "native": "Qız müəllim oldu.",
+      "ru": "Девочка стала учительницей. Слово boldu понял как oldu, по догадке.",
+      "time": "прошлое",
+      "kind": "утверждение",
+      "confidence": 70,
+      "unknown": []
+    },
+    {
+      "id": "P34",
+      "native": "Mən bu atı görmüşəm.",
+      "ru": "Я этого коня видел.",
+      "time": "прошлое",
+      "kind": "утверждение",
+      "confidence": 70,
+      "unknown": []
+    },
+    {
+      "id": "P35",
+      "native": "O heç nə almadan getdi.",
+      "ru": "Он ушёл, ничего не взяв (не купив).",
+      "time": "прошлое",
+      "kind": "отрицание",
+      "confidence": 70,
+      "unknown": []
+    },
+    {
+      "id": "P36",
+      "native": "Oğul su içməkdədir.",
+      "ru": "Сын пьёт воду.",
+      "time": "настоящее",
+      "kind": "утверждение",
+      "confidence": 85,
+      "unknown": []
+    },
+    {
+      "id": "P37",
+      "native": "Əvvəl bu yerdə məktəb var idi.",
+      "ru": "Раньше в этом месте школа была.",
+      "time": "прошлое",
+      "kind": "утверждение",
+      "confidence": 85,
+      "unknown": []
+    },
+    {
+      "id": "P38",
+      "native": "Bala dənizə baxdı.",
+      "ru": "Ребёнок посмотрел на море.",
+      "time": "прошлое",
+      "kind": "утверждение",
+      "confidence": 90,
+      "unknown": []
+    },
+    {
+      "id": "P39",
+      "native": "Tağda [köp] daş var.",
+      "ru": "На арке (в своде) [köp] камень есть.",
+      "time": "настоящее",
+      "kind": "утверждение",
+      "confidence": 40,
+      "unknown": ["köp"]
+    },
+    {
+      "id": "P40",
+      "native": "Sən bu gün gedə bilməzsən.",
+      "ru": "Ты сегодня уйти не сможешь.",
+      "time": "будущее",
+      "kind": "отрицание",
+      "confidence": 85,
+      "unknown": []
+    },
+    {
+      "id": "P41",
+      "native": "Bu mənim [üyüm] (üzüm?).",
+      "ru": "Это мой [üyüm]. Похоже на «üzüm» (виноград или лицо), но не уверен.",
+      "time": "настоящее",
+      "kind": "утверждение",
+      "confidence": 20,
+      "unknown": ["üyüm"]
+    },
+    {
+      "id": "P42",
+      "native": "Mən şəhərə gedərəm.",
+      "ru": "Я в город поеду.",
+      "time": "будущее",
+      "kind": "утверждение",
+      "confidence": 85,
+      "unknown": []
+    }
+  ],
+  "overall": {
+    "ease_1_to_5": 3,
+    "comment": "Первый рассказ про гостя понял почти весь, помогло то, что много слов как у нас или как в турецких сериалах, только буквы другие (keldi вместо gəldi, bizge вместо bizə). Мешали слова, которых у нас нет совсем (emes, aytdı, köp, bek, üy, barar), и слова, которые у нас значат другое (olar читаю как «можно», qayda как «правило», ot как «трава», tağ как «арка», burun как «нос»). Ещё путался со временем, окончания на -ar читал как будущее, а на -dı и -du как прошедшее."
+  }
+}
