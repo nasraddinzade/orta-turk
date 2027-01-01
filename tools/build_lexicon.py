@@ -93,6 +93,70 @@ def dist(x, y):
     return d[n][m] / max(n, m)
 
 
+OGHUZ = {"Turkish", "Azeri", "Turkmen"}
+BACK = set("a ɯ o u ɔ".split())
+EQ = {"ɢ": "q", "æ": "e", "ɛ": "e", "ĭ": "i", "ŭ": "u", "ɔ": "a", "ɨ": "ɯ", "gʲ": "g", "ʨ": "tɕ", "tʃ": "tɕ", "lʲ": "l", "w": "v"}
+
+
+def eq(s):
+    s = s.replace("ː", "")
+    return EQ.get(s, s)
+
+
+def column_form(forms):
+    """Поколоночное голосование по выравниванию с дегрессивными весами.
+
+    Возвращает список звуков или None, если выравнивания разной длины.
+    """
+    alis = {l: r["alignment"] for l, r in forms.items() if r["alignment"]}
+    if len(alis) < 2:
+        return None
+    n = len(next(iter(alis.values())))
+    if any(len(a) != n for a in alis.values()):
+        return None
+    out = []
+    for i in range(n):
+        votes = collections.Counter()
+        for l, a in alis.items():
+            votes[eq(a[i])] += W_SQRT[l]
+        seg = votes.most_common(1)[0][0]
+        if seg not in ("-", "(", ")"):
+            out.append(seg)
+    # в выравниваниях аффриката записана двумя знаками
+    merged = []
+    for seg in out:
+        if seg == "ʃ" and merged and merged[-1] == "t":
+            merged[-1] = "tɕ"
+        else:
+            merged.append(seg)
+    return merged
+
+
+def apply_rules(segs, forms):
+    """Правила черновика 0.1 поверх результата голосования."""
+    segs = list(segs)
+    if not segs:
+        return segs
+    # Правило начального согласного: огузское озвончение не принимается,
+    # если хотя бы один неогузский опорный язык сохраняет глухой.
+    firsts = {l: eq(next((x for x in r["segments"] if x != "+"), "")) for l, r in forms.items()}
+    votes = collections.Counter()
+    for l, v in firsts.items():
+        if l not in OGHUZ:
+            votes[v] += W_SQRT[l]
+    top = votes.most_common(1)[0][0] if votes else None
+    if segs[0] == "d" and top == "t":
+        segs[0] = "t"
+    if segs[0] == "g" and top in ("k", "q"):
+        segs[0] = "k"
+    # k и q: в словах с задними гласными пишется q
+    if any(x in BACK for x in segs):
+        segs = ["q" if x == "k" else x for x in segs]
+    else:
+        segs = ["k" if x == "q" else x for x in segs]
+    return segs
+
+
 def first_forms(crows, cogset):
     """{язык: запись} только опорные языки, первая форма в группе когнатов."""
     out = {}
@@ -142,7 +206,11 @@ def main():
         def describe(k):
             forms = first_forms(crows, k)
             lang, score = medoid(forms, W_SQRT)
-            word = spell(forms[lang]["segments"])
+            col = column_form(forms)
+            base = col if col else [eq(x) for x in forms[lang]["segments"]]
+            word = spell(apply_rules(base, forms))
+            if not col:
+                word += "*"
             # для сравнения: что выбрал бы расчёт по носителям и по числу языков
             for name, w in (("sqrt", W_SQRT), ("pop", W_POP), ("one", W_ONE)):
                 ml, _ = medoid(forms, w)
