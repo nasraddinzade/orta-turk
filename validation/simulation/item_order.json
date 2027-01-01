@@ -1,0 +1,254 @@
+[
+ {
+  "id": "P01",
+  "feature": "F01",
+  "variant": "B",
+  "sentence": "Anam mektepge barar."
+ },
+ {
+  "id": "P02",
+  "feature": "F18",
+  "variant": "A",
+  "sentence": "Men bu kitapnı oquğanmen."
+ },
+ {
+  "id": "P03",
+  "feature": "F05",
+  "variant": "B",
+  "sentence": "Men endi su içermen."
+ },
+ {
+  "id": "P04",
+  "feature": "F19",
+  "variant": "A",
+  "sentence": "Bu yol bek uzun."
+ },
+ {
+  "id": "P05",
+  "feature": "F02",
+  "variant": "A",
+  "sentence": "Bu meniñ kitabım emes."
+ },
+ {
+  "id": "P06",
+  "feature": "F01",
+  "variant": "A",
+  "sentence": "Atam bazarğa baradı."
+ },
+ {
+  "id": "P07",
+  "feature": "F10",
+  "variant": "B",
+  "sentence": "Oğul muallim oldu."
+ },
+ {
+  "id": "P08",
+  "feature": "F03",
+  "variant": "B",
+  "sentence": "Sen anañ ile keldiñ."
+ },
+ {
+  "id": "P09",
+  "feature": "F14",
+  "variant": "A",
+  "sentence": "Men kelmedim, çünki işim bar edi."
+ },
+ {
+  "id": "P10",
+  "feature": "F17",
+  "variant": "A",
+  "sentence": "O hiç ne demey ketdi."
+ },
+ {
+  "id": "P11",
+  "feature": "F20",
+  "variant": "A",
+  "sentence": "Sen qaçan keldiñ?"
+ },
+ {
+  "id": "P12",
+  "feature": "F11",
+  "variant": "B",
+  "sentence": "Dağda köp qar bar."
+ },
+ {
+  "id": "P13",
+  "feature": "F08",
+  "variant": "A",
+  "sentence": "Sen qayda yaşarsen?"
+ },
+ {
+  "id": "P14",
+  "feature": "F12",
+  "variant": "B",
+  "sentence": "Mektepde od yandı."
+ },
+ {
+  "id": "P15",
+  "feature": "F04",
+  "variant": "A",
+  "sentence": "«Kelmezmen» dep aytdı."
+ },
+ {
+  "id": "P16",
+  "feature": "F07",
+  "variant": "A",
+  "sentence": "Men bu kün kele almazmen."
+ },
+ {
+  "id": "P17",
+  "feature": "F16",
+  "variant": "A",
+  "sentence": "Qız kitap oquydu."
+ },
+ {
+  "id": "P18",
+  "feature": "F03",
+  "variant": "A",
+  "sentence": "Men dostum bile keldim."
+ },
+ {
+  "id": "P19",
+  "feature": "F15",
+  "variant": "A",
+  "sentence": "Men muallimim."
+ },
+ {
+  "id": "P20",
+  "feature": "F14",
+  "variant": "B",
+  "sentence": "Sen ketmediñ, sebebi işiñ bar edi."
+ },
+ {
+  "id": "P21",
+  "feature": "F09",
+  "variant": "B",
+  "sentence": "Sen bazara ketersen."
+ },
+ {
+  "id": "P22",
+  "feature": "F08",
+  "variant": "B",
+  "sentence": "Sen ne yerde işlersen?"
+ },
+ {
+  "id": "P23",
+  "feature": "F02",
+  "variant": "B",
+  "sentence": "Bu seniñ atıñ degil."
+ },
+ {
+  "id": "P24",
+  "feature": "F04",
+  "variant": "B",
+  "sentence": "«Ketmezmen» deyip aytdı."
+ },
+ {
+  "id": "P25",
+  "feature": "F13",
+  "variant": "B",
+  "sentence": "Bu seniñ eviñ."
+ },
+ {
+  "id": "P26",
+  "feature": "F12",
+  "variant": "A",
+  "sentence": "Bazarda ot yandı."
+ },
+ {
+  "id": "P27",
+  "feature": "F20",
+  "variant": "B",
+  "sentence": "Sen ne vaqıt ketdiñ?"
+ },
+ {
+  "id": "P28",
+  "feature": "F19",
+  "variant": "B",
+  "sentence": "Bu su çoq soğuq."
+ },
+ {
+  "id": "P29",
+  "feature": "F15",
+  "variant": "B",
+  "sentence": "Men qonaqmen."
+ },
+ {
+  "id": "P30",
+  "feature": "F05",
+  "variant": "A",
+  "sentence": "Men hazır kitap oqurmen."
+ },
+ {
+  "id": "P31",
+  "feature": "F06",
+  "variant": "A",
+  "sentence": "Burun bu yerde köl bar edi."
+ },
+ {
+  "id": "P32",
+  "feature": "F21",
+  "variant": "A",
+  "sentence": "Bala tağğa qaradı."
+ },
+ {
+  "id": "P33",
+  "feature": "F10",
+  "variant": "A",
+  "sentence": "Qız muallim boldu."
+ },
+ {
+  "id": "P34",
+  "feature": "F18",
+  "variant": "B",
+  "sentence": "Men bu atnı körmüşmen."
+ },
+ {
+  "id": "P35",
+  "feature": "F17",
+  "variant": "B",
+  "sentence": "O hiç ne almazdan ketdi."
+ },
+ {
+  "id": "P36",
+  "feature": "F16",
+  "variant": "B",
+  "sentence": "Oğul su içmekde."
+ },
+ {
+  "id": "P37",
+  "feature": "F06",
+  "variant": "B",
+  "sentence": "Evvel bu yerde mektep bar edi."
+ },
+ {
+  "id": "P38",
+  "feature": "F21",
+  "variant": "B",
+  "sentence": "Bala deñizge baqdı."
+ },
+ {
+  "id": "P39",
+  "feature": "F11",
+  "variant": "A",
+  "sentence": "Tağda köp taş bar."
+ },
+ {
+  "id": "P40",
+  "feature": "F07",
+  "variant": "B",
+  "sentence": "Sen bu kün kete bilmezsen."
+ },
+ {
+  "id": "P41",
+  "feature": "F13",
+  "variant": "A",
+  "sentence": "Bu meniñ üyüm."
+ },
+ {
+  "id": "P42",
+  "feature": "F09",
+  "variant": "A",
+  "sentence": "Men şehirge ketermen."
+ }
+]
