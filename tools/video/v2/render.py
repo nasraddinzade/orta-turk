@@ -3,7 +3,7 @@
 import subprocess, sys, os, time
 from plan import *
 SRC="../../document_5316697963693648884.mp4"
-OUT="../../orta-turk-instagram-v3.mp4"
+OUT="../../orta-turk-instagram-v4.mp4"
 def ts(x):
     cs=int(round(x*100)); return f"{cs//360000}:{cs//6000%60:02d}:{cs//100%60:02d}.{cs%100:02d}"
 def write_ass():
@@ -58,9 +58,9 @@ def seg():
         else:
             off=s-SCENES[sc][0]
             cx,cy=CEN[i]
-            fc=(f"[0:v]fps={FPS},setpts=PTS-STARTPTS,format=yuv420p,pad=1740:1920:330:0,fillborders=left=330:right=330:mode=mirror,"
-                f"crop={D}:{D}:{max(0,min(1740-D,cx+330-D//2))}:{max(0,min(1920-D,cy-D//2))},scale=470:470:in_color_matrix=bt601:out_color_matrix=bt709,{COLOR},format=rgba[f];"
-                f"[2:v]format=gray[m];[f][m]alphamerge[c];[1:v]setpts=PTS-STARTPTS[g];[g][c]overlay=305:1205[x];[x][3:v]overlay=295:1195,format=yuv420p[v];"
+            fc=(f"[0:v]fps={FPS},setpts=PTS-STARTPTS,crop=1080:1296:0:{max(0,min(1920-1296,cy-648))},"
+                f"scale=420:504:in_color_matrix=bt601:out_color_matrix=bt709,{COLOR},format=rgba[f];"
+                f"[2:v]format=gray[m];[f][m]alphamerge[c];[1:v]setpts=PTS-STARTPTS[g];[g][c]overlay=330:1205[x];[x][3:v]overlay=320:1195,format=yuv420p[v];"
                 f"[0:a]{af}[au]")
             cmd+=["-ss",f"{off:.4f}","-i",f"g_{sc}.mp4","-loop","1","-framerate",str(FPS),"-i","mask.png","-i","ring.png",
                   "-filter_complex",fc,"-map","[v]","-map","[au]"]

@@ -66,7 +66,7 @@ with sync_playwright() as p:
             pg.evaluate("a=>render(...a)",[name,x+i/FPS,T[name]]); f.stdin.write(pg.screenshot(type="jpeg",quality=93))
         pg.screenshot(path=f"/tmp/g_{name}.png"); f.stdin.close(); f.wait(); print(name,n,os.path.getsize(f"g_{name}.mp4"),err)
     b.close()
-# маска круга и кольцо
+# окно с лицом: скруглённый прямоугольник
 from PIL import Image, ImageDraw
-m=Image.new("L",(1880,1880),0); ImageDraw.Draw(m).ellipse((0,0,1879,1879),fill=255); m.resize((470,470),Image.LANCZOS).save("mask.png")
-r=Image.new("RGBA",(1960,1960),(0,0,0,0)); ImageDraw.Draw(r).ellipse((8,8,1951,1951),outline=(255,179,0,255),width=48); r.resize((490,490),Image.LANCZOS).save("ring.png")
+m=Image.new("L",(1680,2016),0); ImageDraw.Draw(m).rounded_rectangle((0,0,1679,2015),radius=192,fill=255); m.resize((420,504),Image.LANCZOS).save("mask.png")
+r=Image.new("RGBA",(1760,2096),(0,0,0,0)); ImageDraw.Draw(r).rounded_rectangle((8,8,1751,2087),radius=232,outline=(255,179,0,255),width=44); r.resize((440,524),Image.LANCZOS).save("ring.png")
