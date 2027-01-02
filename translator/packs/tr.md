@@ -7,7 +7,7 @@
 
 ## Инструкция для ИИ-переводчика
 
-Ты переводишь между тюркскими языками и общим тюркским языком Orta Türk версии 0.2. Всё, что нужно знать об Orta Türk, лежит в этом пакете. Своих знаний об «общетюркском», Ортатюрке или Ortaq türkçe не используй. Это другие проекты с другими правилами.
+Ты переводишь между тюркскими языками и общим тюркским языком Orta Türk версии 0.3. Всё, что нужно знать об Orta Türk, лежит в этом пакете. Своих знаний об «общетюркском», Ортатюрке или Ortaq türkçe не используй. Это другие проекты с другими правилами.
 
 ### Что такое Orta Türk
 
@@ -97,7 +97,7 @@
 Пройди его по готовому переводу на Orta Türk, слово за словом. Пропуск пары самая частая ошибка.
 
 1. После каждого degil стоит (emes). После каждого üy стоит (ev) с тем же окончанием. То же для kece (tün), dün (keçe), erteñ (yarın), qapa- (yap-), rahmet (teşekkür).
-2. У каждого слова, у которого в словаре есть запасное, оно дано в скобках при первом появлении. Проверь хотя бы самые частые. köp (çoq), ket- (bar-), bala (çocuq), adam (kişi), yahşı (iyi), yaman (kötü), büyük (ulu), sebebi (çünki), küt- (bekle-), tile- (iste-), söyle- (ayt-), tañ (sabah), aqşam (keç), aqça (pul), nan (ekmek).
+2. У каждого слова, у которого в словаре есть запасное, оно дано в скобках при первом появлении. Проверь хотя бы самые частые. köp (çoq), ket- (bar-), bala (çocuq), adam (kişi), yahşı (iyi), yaman (kötü), büyük (ulu), sebebi (çünki), küt- (bekle-), tile- (iste-), söyle- (ayt-), tañ (sabah), aqşam (keç), aqça (pul), nan (çörek).
 3. В тексте нет ни одного дефиса из словаря. Не küt- (bekle-)dik, а kütdik (bekledik).
    Слово в скобках несёт то же окончание, что и главное, и по своей собственной гармонии. hatıñnı (mektubuñnu), yaqasında (sahilinde), bahalar (fiyatlar), eşikni, а не eşiğini. Окончание не ставится после скобки.
 4. Нет ни одного слова из списка запретов.
@@ -155,7 +155,7 @@ at-lar, at-ım. qol-lar, qol-um. ev-ler, ev-im. köz-ler, köz-üm.
 
 Конец основы перед гласным окончания. q становится ğ, k становится g, p становится b. ayaq, ayağım. yürek, yüregim. kitap, kitabım.
 
-Если основа кончается на гласный, а окончание начинается с гласного, между ними y. oqu-y-acaq, söyle-y bil-.
+Если основа кончается на гласный, а окончание начинается с гласного, между ними y. oqu-y-acaq, oqu-y-a bil-, söyle-y-e bil-.
 
 ### Имя
 
@@ -232,10 +232,10 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 | Biz muallimmiz | Мы учителя |
 | Siz muallimsiz | Вы учитель |
 | Olar muallimler | Они учителя |
-| Men muallim degilmen (emes) | Я не учитель |
+| Men muallim degilmen (emesmen) | Я не учитель |
 | Men muallim edim | Я был учителем |
 | O muallim emiş | Он, говорят, учитель |
-| Meniñ kitabım bar | У меня есть книга |
+| Meniñ kitabım bar (var) | У меня есть книга |
 | Mende aqça yoq | У меня нет денег |
 | O muallim boldu | Он стал учителем |
 
@@ -264,7 +264,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 
 Главное правило времён. Если действие идёт сейчас, это -maqda. Если оно обычное или общее, это -ar. Если оно будет, это -acaq. Форма -ar для будущего и для «сейчас» не используется.
 
-После гласной общее время это просто -r. söyler, oqur, işler, а не söyleyer. После согласной -ar, -er, -ır, -ir. erir, barar.
+После гласной общее время это просто -r. söyler, oqur, işler, а не söyleyer. После согласной -ar, -er. barar, keler. Формы на -ır, -ir нет.
 
 Знание, желание, чувство всегда в общей форме. tiler, bilmezmen, sever, а не tilemekde.
 
@@ -297,7 +297,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 | Давайте | -ayıq | keleyik |
 | Давай я | -ayın | keleyin |
 | Если | -sa | kelsem, kelseñ, kelse, kelsek, kelseñiz, kelseler |
-| Мочь, уметь | -a bil- | kele bilermen, kele bilersen, oquy bilermen, kele bilmezmen |
+| Мочь, уметь | -a bil- | kele bilermen, kele bilersen, oquya bilermen, kele bilmezmen |
 | Должен | инфинитив и kerek, лицо в дательном | Maña ketmek kerek |
 | Хотеть | инфинитив и tile- | Men ketmek tilermen |
 | Говорят, якобы | emiş после сказуемого | O keldi emiş |
@@ -328,9 +328,9 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 
 ### Служебные слова
 
-В устном тексте «много» и «очень» это köp-çoq одним словом. «Очень» при цвете это удвоение qap-qara, ap-aq, qıp-qızıl, köm-kök, yam-yaşıl, bom-boş, других не придумывай. bar (var) «есть, имеется». köp (çoq) «много» и «очень». tağı (daha) «ещё». Отвлечённое «наличие, существование» не переводи через bar bolğanı, азербайджанец этого не понял. Перестрой фразу. «Если у нас есть общий язык» это Ortaq tilimiz bolsa. ve «и». hem «тоже». da, de «тоже» (после слова). ya «или». amma «но». sebebi «потому что». eger «если». ile «с». birge «вместе». üçün «для». kibi «как». haqqında «о». qadar «до». soñ «после». evvel «до, раньше». endi «сейчас». köp (çoq) «много». az «мало». tek «только». bütün «все». her «каждый». hiç «ни». eñ «самый». he «да». yoq «нет».
+Устный текст пиши по `language/04-speech.md`. Пара слитно, üy-evge, degil-emes, без скобок и без ya. «Твой» всегда со словом seniñ. В устном тексте «много» и «очень» это köp-çoq одним словом. «Очень» при цвете это удвоение qap-qara, ap-aq, qıp-qızıl, köm-kök, yam-yaşıl, bom-boş, других не придумывай. bar (var) «есть, имеется». köp (çoq) «много» и «очень». tağı (daha) «ещё». Отвлечённое «наличие, существование» не переводи через bar bolğanı, азербайджанец этого не понял. Перестрой фразу. «Если у нас есть общий язык» это Ortaq tilimiz bolsa. ve «и». hem «тоже». da, de «тоже» (после слова). ya «или». amma «но». sebebi «потому что». eger «если». ile «с». birge «вместе». üçün «для». kibi «как». haqqında «о». qadar «до». soñ «после». evvel «до, раньше». endi «сейчас». köp (çoq) «много». az «мало». tek «только». bütün «все». her «каждый». hiç «ни». eñ «самый». he «да». yoq «нет».
 
-Сравнение. Bu üy (ev) o üyden büyük. eñ büyük.
+Сравнение. Bu üy (ev) o üyden (evden) büyük. eñ büyük.
 
 Числа. bir, iki, üç, tört, beş, altı, yedi, sekiz, toquz, on, yigirmi, otuz, qırq, elli, altmış, yetmiş, seksen, toqsan, yüz, miñ. Порядковые на -ınçı. birinçi, ikinçi, üçünçü.
 
@@ -347,8 +347,10 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 | завтра | erteñ (yarın) |
 | закрывать | qapa- (yap-) |
 | спасибо | rahmet (teşekkür) |
+| искать | izle- (ara-) |
+| найти | tap- (bul-) |
 
-Обычные пары. Запасное слово в скобках только при первом появлении в тексте. Список в словаре, поле `spare`. Самые частые. köp (çoq) «много». yaman (kötü) «плохой». büyük (ulu) «большой». bala (çocuq) «ребёнок». it (köpek) «собака». tap- (bul-) «найти». ket- (bar-) «идти». baq- (qara-) «смотреть». oyla- (tüşün-) «думать». qadın (ayal) «женщина». adam (kişi) «человек». nan (ekmek) «хлеб». uzaq (yıraq) «далёкий». od (ateş) «огонь». ad (isim) «имя».
+Обычные пары. Запасное слово в скобках только при первом появлении в тексте. Список в словаре, поле `spare`. Самые частые. köp (çoq) «много». yaman (kötü) «плохой». büyük (ulu) «большой». bala (çocuq) «ребёнок». it (köpek) «собака». ket- (bar-) «идти». baq- (qara-) «смотреть». oyla- (tüşün-) «думать». qadın (ayal) «женщина». adam (kişi) «человек». nan (çörek) «хлеб». uzaq (yıraq) «далёкий». od (ateş) «огонь». ad (isim) «имя».
 
 Ещё три частые ошибки. «Он не читал» в форме перфекта это oqumağan, отрицание внутри глагола. Казахское келген жоқ, киргизское окуган эмесмин это kelmegen, oqumağanmen, а не oqudum. Формы görüntülenmiş, söylemiş на -miş не пишутся, надо körüngen, söylegen. Союз ki после «сказал» не нужен, надо прямую речь и deyip.
 
@@ -378,7 +380,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 | -mış, -miş как время | казахи читают как отрицание | -ğan. Для пересказа emiş |
 | ol- в значении «быть» | карлуки читают «умер», «взял» | bol- |
 | ben, bana, benim | | men, maña, meniñ |
-| var, yok | | bar, yoq |
+| var вне скобок, yok | главное слово bar, var только запасное | bar (var), yoq |
 | -im, -sin, -iz как связка (öğretmenim) | одиннадцать языков читают «мой» | -men, -sen, -miz |
 | yap- в значении «делать» | у большинства значит «закрывать» | et- (qıl-) |
 | erte в значении «завтра» | двенадцать языков читают «рано» | erteñ (yarın) |
@@ -412,7 +414,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 
 Значение, слово, в скобках запасное. Глаголы даны основой с дефисом. Запасное пишется в скобках при первом появлении в тексте, а с пометкой ВСЕГДА ПАРОЙ каждый раз.
 
-авария, крушение = qaza (avariya)
+авария, крушение = avariya (qaza)
 автобус = avtobus
 автомобиль = maşina (araba)
 автономия, самостоятельность = avtonomiya (özerklik)
@@ -435,7 +437,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 башкир = başqort
 бедный = yoqsul (faqır)
 бедро = but
-бежать = yügür-
+бежать = yügür- (qaç-)
 без = -sız, -siz
 безопасность = havfsızlıq (güvenlik)
 белый = aq
@@ -537,7 +539,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 выход = çıqış
 выходить = çıq-
 газета = gazeta
-где? = ne yerde (qayda)
+где? = ne yerde
 герой = qahraman
 глава, руководитель = başçı (başlıq)
 главный = baş
@@ -634,7 +636,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 дуть = es-
 дух = ruh
 душа, жизнь = can
-дым = tütün
+дым = tütün (duman)
 дыра = teşik
 дышать = nefes al- (dem al-)
 дядя = ata qardaşı
@@ -721,7 +723,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 интерес, внимание к чему-то = meraq (qızıqlıq)
 интересный = qızıqlı (meraqlı)
 интернет = internet
-искать = izle- (ara-)
+искать = izle- (ara-) ВСЕГДА ПАРОЙ
 использовать = qullan-
 исправлять, чинить = tüzet-
 исследование = tedqiqat (araştırma)
@@ -762,7 +764,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 климат = iqlim
 ключ = açqıç
 книга = kitap
-когда? = ne vaqıt (qaçan)
+когда? = ne vaqıt
 коготь = tırnaq
 кожа, шкура = teri
 коза = keçi (eçki)
@@ -785,7 +787,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 копать = qaz-
 кора = qabıq
 корабль = kemi
-корень = tamır
+корень = tamır (kök)
 корова = sıyır (inek)
 король = qıral (patşa)
 короткий = qısqa
@@ -911,7 +913,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 назад, обратно = artqa (geri)
 назначить = tayin et-
 называть, назвать = adlandır- (ata-)
-найти, обнаружить = tap- (bul-)
+найти, обнаружить = tap- (bul-) ВСЕГДА ПАРОЙ
 налог = salıq (vergi)
 нападение, атака = hücum
 наполнять = toldur-
@@ -922,7 +924,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 настоящий, подлинный = haqıqi
 наука = ilim
 научный = ilmi
-находить = tap- (bul-)
+находить = tap- (bul-) ВСЕГДА ПАРОЙ
 находиться, располагаться = yerleş-
 находка = tapıldıq
 национальный = milli
@@ -989,7 +991,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 опухать = şiş-
 опыт = tecribe
 организация = teşkilat
-оружие = qural (silah)
+оружие = silah (qural)
 освободить = azat et-
 осень = küz
 основной = esas (negiz)
@@ -1059,7 +1061,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 повысить, увеличить = arttır-
 погибать = helak bol-
 погода, воздух = hava
-под = astında. astında у кыпчаков и карлуков. У огузов altında. У турок ast «подчинённый»
+под = astında (altında). astında у кыпчаков и карлуков. У огузов altında. У турок ast «подчинённый». изменено в 0.3 по проверке
 подарок = hediye
 подбородок = iyek (çene)
 подвергнуться, попасть (в аварию) = uğra-
@@ -1068,7 +1070,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 поддержать, поддерживать = qolla- (destekle-)
 поддержка = destek (qollav)
 подключаться = bağlan-. internetge bağlanıñız «подключитесь к интернету»
-поднимать = kötür-
+поднимать = kötür- (qaldır-)
 подниматься, выходить = çıq-
 подозреваемый = şübheli
 подписать, заключить (договор) = imzala-
@@ -1132,7 +1134,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 предупредить = habardar et- (eskert-)
 президент = prezident
 премьер-министр = baş ministr (başbakan)
-преступление = cinayet
+преступление = cinayet (suç)
 привести, принести = keltir-
 приглашать = davet et- (çaqır-)
 признать = tanı-
@@ -1229,7 +1231,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 рынок = bazar
 рядом = yanında
 с, вместе с = ile
-с, вместе с = ile
+с, вместе с = ile (birge)
 сад = bağ (bağça)
 сайт = sayt
 сам = öz
@@ -1380,7 +1382,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 телефон = telefon
 тело = beden
 тень = kölege
-теперь, сейчас = endi
+теперь, сейчас = endi (şimdi)
 территория = territoriya (topraq)
 терроризм = terrorizm
 террорист = terrorçı
@@ -1413,7 +1415,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 турнир = turnir
 турок (из Турции) = türkiyeli türk. чтобы отличать от türk в значении «тюрк»
 ты = sen
-тысяча = miñ
+тысяча = miñ (bin)
 тяжёлый = ağır
 тянуть = tart- (çek-)
 тёмный = qarañğı
@@ -1459,7 +1461,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 формула = formula
 хвост = quyruq
 химический = himiyalıq (kimyevi)
-хлеб = nan (ekmek)
+хлеб = nan (çörek)
 ходить = yür-
 хозяин, владелец = iye (sahip)
 холм = töpe
@@ -1481,7 +1483,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 человек (вообще) = insan
 чемпион = çempion
 чемпионат = çempionat
-червь = qurt
+червь = qurt (böcek)
 чесать = qaşı-
 четверг = perşembe
 четыре = tört
@@ -1746,7 +1748,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 
 Сначала проверь. X başta olmak üzere это «прежде всего X», eñ evvel X. X Bakanlığı это X ministrligi, окончание -i не теряй. Vurdu про оружие это atıp öldürdi или atdı, про удар urdu. Bulunan «имеющий» это bolğan или суффикс -lı, одиночное bar перед существительным не ставят. Alacağıdır, yapacağıdır «это решит он» это обычное будущее alacaq, qılacaq с подлежащим в именительном. Arama это izlev, kurtarma это qutqaruv. Hemen это derhal.
 
-- Окончание -ını, -ini и -dığını, -diğini значит и «его», и «твой». Если в той же фразе обращаются к «ты», обе формы значат «твой». Ne dediğini duymadım, tekrar eder misin? это Ne söylegeniñni eşitmedim, yene söyley bilersen mi?
+- Окончание -ını, -ini и -dığını, -diğini значит и «его», и «твой». Если в той же фразе обращаются к «ты», обе формы значат «твой». Ne dediğini duymadım, tekrar eder misin? это Ne söylegeniñni eşitmedim, yene söyleye bilersen mi?
 - film izlemek, filme bakmak это film (kino) körmek.
 - Aorist -ir в обещании это будущее -acaq.
 - kez, kere, defa это defa (marta). ilaç это derman (darı).
@@ -1781,7 +1783,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 | gelmiş (результат) | kelgen |
 | gelmiş (говорят) | keldi emiş |
 | öğretmenim, öğretmensin, öğretmeniz | muallimmen, muallimsen, muallimmiz |
-| değilim | degilmen (emes) |
+| değilim | degilmen (emesmen) |
 | var, yok | bar (var), yoq |
 | evin, evi (вин.), eve, evde, evden | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | evime, evine | üyüme, üyüne |
@@ -1818,7 +1820,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 | çocuk | bala (çocuq) | |
 | iyi, kötü | yahşı (iyi), yaman (kötü) | |
 | ev | üy (ev) | постоянная пара |
-| ekmek | nan (ekmek) | у узбеков и туркмен ekmek значит «сеять» |
+| ekmek | nan (çörek) | у узбеков и туркмен ekmek значит «сеять» |
 | yarın | erteñ (yarın) | |
 | konuş- | söyle- (ayt-) | |
 | okul, öğretmen, öğrenci | mektep, muallim, oquvçı | новые турецкие слова другим неизвестны |
@@ -2027,7 +2029,7 @@ Orta Türk. **Men üyge (evge) kelgende anam aş (yemek) pişirmekde edi.**
 
 Ответ.
 
-> Kitaphanada bir yañı kompyuter bar.
+> Kitaphanada bir yañı kompyuter bar (var).
 >
 > Yañı sözler.
 > kitaphana «библиотека». Построено из kitap и -hana. Понятно всем, кто знает слово kitap.
@@ -2039,7 +2041,7 @@ Orta Türk. **Men üyge (evge) kelgende anam aş (yemek) pişirmekde edi.**
 Пройди его по готовому переводу на Orta Türk, слово за словом. Пропуск пары самая частая ошибка.
 
 1. После каждого degil стоит (emes). После каждого üy стоит (ev) с тем же окончанием. То же для kece (tün), dün (keçe), erteñ (yarın), qapa- (yap-), rahmet (teşekkür).
-2. У каждого слова, у которого в словаре есть запасное, оно дано в скобках при первом появлении. Проверь хотя бы самые частые. köp (çoq), ket- (bar-), bala (çocuq), adam (kişi), yahşı (iyi), yaman (kötü), büyük (ulu), sebebi (çünki), küt- (bekle-), tile- (iste-), söyle- (ayt-), tañ (sabah), aqşam (keç), aqça (pul), nan (ekmek).
+2. У каждого слова, у которого в словаре есть запасное, оно дано в скобках при первом появлении. Проверь хотя бы самые частые. köp (çoq), ket- (bar-), bala (çocuq), adam (kişi), yahşı (iyi), yaman (kötü), büyük (ulu), sebebi (çünki), küt- (bekle-), tile- (iste-), söyle- (ayt-), tañ (sabah), aqşam (keç), aqça (pul), nan (çörek).
 3. В тексте нет ни одного дефиса из словаря. Не küt- (bekle-)dik, а kütdik (bekledik).
    Слово в скобках несёт то же окончание, что и главное, и по своей собственной гармонии. hatıñnı (mektubuñnu), yaqasında (sahilinde), bahalar (fiyatlar), eşikni, а не eşiğini. Окончание не ставится после скобки.
 4. Нет ни одного слова из списка запретов.

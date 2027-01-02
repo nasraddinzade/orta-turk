@@ -1,4 +1,4 @@
-# Orta Türk 0.2. Образцы текста
+# Orta Türk 0.3. Образцы текста
 
 Все тексты здесь написаны для этого проекта. Запасные слова даны в скобках при первом появлении, как требует правило пары.
 
@@ -12,14 +12,14 @@
 | Timur | Men Taşkentden keldim. Sen ne yerde yaşamaqdasen? | Я приехал из Ташкента. А ты где живёшь? |
 | Ayşe | Men Bakuda yaşamaqdamen. Sen bu yerge ne üçün keldiñ? | Я живу в Баку. Зачем ты сюда приехал? |
 | Timur | Men bu yerge işlemek üçün keldim. Men muallimmen. | Я приехал сюда работать. Я учитель. |
-| Ayşe | Bek yahşı! Sen türk tillerini bilersen mi? | Очень хорошо! Ты знаешь тюркские языки? |
-| Timur | Men özbek tilini bilermen. Azerbaycan tilini köp (çoq) añlarmen, amma söyley bilmezmen. | Я знаю узбекский. Азербайджанский во многом понимаю, но говорить не могу. |
-| Ayşe | Endi biz birge söyleyecekmiz. Sağ bol! | Теперь мы поговорим вместе. Будь здоров! |
+| Ayşe | Köp (çoq) yahşı (iyi)! Sen türk tillerini bilersen mi? | Очень хорошо! Ты знаешь тюркские языки? |
+| Timur | Men özbek tilini bilermen. Azerbaycan tilini köp (çoq) añlarmen, amma (lekin) söyleye bilmezmen. | Я знаю узбекский. Азербайджанский во многом понимаю, но говорить не могу. |
+| Ayşe | Endi (şimdi) biz birge söyleyecekmiz. Sağ bol! | Теперь мы поговорим вместе. Будь здоров! |
 | Timur | Sağ bol! Erteñ (yarın) körüşeyik. | Будь здоров! Давай увидимся завтра. |
 
 ## 2. Гость
 
-Aqşam bizniñ üyümüze (evimize) bir qonaq keldi. O uzaq (yıraq) yoldan kelgen edi ve köp (çoq) aç edi. Atam oña «Hayırlı aqşam, üyge (evge) kiriñiz» deyip aytdı. Anam çay ve nan (ekmek) keltirdi. Qonaq çay içdi ve bizge öz şehiri haqqında söyledi. Onıñ şehiri deñizniñ yanında, o yerde qış köp soğuq bolmaz. Biz onı tañğa qadar eşitdik. Erteñ (yarın) o ketecek, amma biz onı unutmayacaqmiz.
+Aqşam (keç) bizniñ üyümüze (evimize) bir qonaq (mihman) keldi. O uzaq (yıraq) yoldan kelgen edi ve köp (çoq) aç edi. Atam oña «Hayırlı aqşam, üyge (evge) kiriñiz» dedi. Anam çay ve nan (çörek) keltirdi. Qonaq çay içdi ve bizge öz şehiri haqqında (turalı) söyledi (aytdı). Onıñ şehiri deñizniñ yanında, o yerde qış köp soğuq bolmaz. Biz onı tañğa qadar (deyin) eşitdik. Erteñ (yarın) o ketecek (baracaq), amma (lekin) biz onı unutmayacaqmiz.
 
 Перевод. Вечером к нам в дом пришёл гость. Он пришёл издалека и был очень голоден. Отец сказал ему: «Добрый вечер, входите в дом». Мать принесла чай и хлеб. Гость выпил чаю и рассказал нам о своём городе. Его город у моря, зима там не очень холодная. Мы слушали его до рассвета. Завтра он уйдёт, но мы его не забудем.
 
@@ -44,11 +44,10 @@ Aqşam bizniñ üyümüze (evimize) bir qonaq keldi. O uzaq (yıraq) yoldan kelg
 | oña | ona | ona | unga | oğan | aña |
 | hayırlı | hayırlı | xeyirli | xayrli | qayırlı | xäyerle |
 | kiriñiz | giriniz | girin | kiring | kiriñiz | keregez |
-| deyip | deyip, diye | deyib, deyə | deb | dep | dip, diep |
-| aytdı | söyledi | dedi, söylədi | aytdi | ayttı | äytte |
+| dedi | dedi | dedi | dedi | dedi | dide |
 | anam | annem, anam | anam | onam | anam | änkäm, anam |
 | çay | çay | çay | choy | şay | çäy |
-| nan (ekmek) | ekmek | çörək | non | nan | ikmäk |
+| nan (çörek) | ekmek | çörək | non | nan | ikmäk |
 | keltirdi | getirdi | gətirdi | keltirdi | äkeldi, keltirdi | kiterde |
 | içdi | içti | içdi | ichdi | işti | eçte |
 | bizge | bize | bizə | bizga | bizge | bezgä |
@@ -74,7 +73,7 @@ Aqşam bizniñ üyümüze (evimize) bir qonaq keldi. O uzaq (yıraq) yoldan kelg
 
 ## 3. Первая статья Всеобщей декларации прав человека
 
-Bütün insanlar azat (erkin) toğar, olar qadirde ve haqlarda teñ. Olarda aqıl ve vicdan bar, ve olarğa bir-biri ile qardaşlıq ruhunda muamele etmek kerek.
+Bütün (barça) insanlar azat (erkin) toğar, olar qadirde ve haqlarda (huquqlarda) teñ. Olarda aqıl ve vicdan bar (var), ve olarğa bir-biri ile qardaşlıq ruhunda muamele etmek kerek.
 
 Перевод. Все люди рождаются свободными, они равны в достоинстве и правах. У них есть разум и совесть, и им надлежит поступать друг с другом в духе братства.
 

@@ -97,7 +97,7 @@
    "spare": "",
    "pair": "",
    "section": "базовый",
-   "note": ""
+   "note": "[лов] у татар и башкир гласные сдвинуты, köz там осень, küz глаз, kül озеро, köl зола"
   },
   {
    "meaning_ru": "спрашивать",
@@ -556,7 +556,7 @@
    "spare": "",
    "pair": "",
    "section": "базовый",
-   "note": ""
+   "note": "[лов] у татар и башкир гласные сдвинуты, köz там осень, küz глаз, kül озеро, köl зола"
   },
   {
    "meaning_ru": "падать",
@@ -635,7 +635,7 @@
    "meaning_en": "find (v.)",
    "word": "tap-",
    "spare": "bul-",
-   "pair": "first",
+   "pair": "always",
    "section": "базовый",
    "note": "[лов] у турок tap- «поклоняться»"
   },
@@ -1042,7 +1042,7 @@
    "spare": "",
    "pair": "",
    "section": "базовый",
-   "note": ""
+   "note": "[лов] у татар и башкир гласные сдвинуты, köz там осень, küz глаз, kül озеро, köl зола"
   },
   {
    "meaning_ru": "смеяться",
@@ -1139,7 +1139,7 @@
    "meaning_en": "look for (v.)",
    "word": "izle-",
    "spare": "ara-",
-   "pair": "first",
+   "pair": "always",
    "section": "базовый",
    "note": "[лов] у турок izle- значит «смотреть, следить». iz «след» понятно всем"
   },
@@ -1480,8 +1480,8 @@
    "meaning_ru": "корень",
    "meaning_en": "root (n.)",
    "word": "tamır",
-   "spare": "",
-   "pair": "",
+   "spare": "kök",
+   "pair": "first",
    "section": "базовый",
    "note": "[лов] kök занято под «небо». У турок damar «жила» родственно"
   },
@@ -1507,8 +1507,8 @@
    "meaning_ru": "бежать",
    "meaning_en": "run (v.)",
    "word": "yügür-",
-   "spare": "",
-   "pair": "",
+   "spare": "qaç-",
+   "pair": "first",
    "section": "базовый",
    "note": "[пасс] yügür-, jügir-, yugur-, yüyür-. У турок yürü- «ходить» родственно. [лов] qoş- у всех, кроме турок, значит «добавлять»"
   },
@@ -1687,8 +1687,8 @@
    "meaning_ru": "дым",
    "meaning_en": "smoke (n.)",
    "word": "tütün",
-   "spare": "",
-   "pair": "",
+   "spare": "duman",
+   "pair": "first",
    "section": "базовый",
    "note": "[лов] у турок tütün значит «табак», слово родственное"
   },
@@ -2155,8 +2155,8 @@
    "meaning_ru": "когда?",
    "meaning_en": "when?",
    "word": "ne vaqıt",
-   "spare": "qaçan",
-   "pair": "first",
+   "spare": "",
+   "pair": "",
    "section": "базовый",
    "note": "[сост] буквально «какое время». vaqıt есть во всех опорных языках"
   },
@@ -2164,8 +2164,8 @@
    "meaning_ru": "где?",
    "meaning_en": "where?",
    "word": "ne yerde",
-   "spare": "qayda",
-   "pair": "first",
+   "spare": "",
+   "pair": "",
    "section": "базовый",
    "note": "[сост] буквально «в каком месте»"
   },
@@ -2263,8 +2263,8 @@
    "meaning_ru": "червь",
    "meaning_en": "worm (n.)",
    "word": "qurt",
-   "spare": "",
-   "pair": "",
+   "spare": "böcek",
+   "pair": "first",
    "section": "базовый",
    "note": "[лов] у турок kurt ещё и «волк»"
   },
@@ -2371,10 +2371,10 @@
    "meaning_ru": "с, вместе с",
    "meaning_en": "",
    "word": "ile",
-   "spare": "",
-   "pair": "",
+   "spare": "birge",
+   "pair": "first",
    "section": "служебные",
-   "note": "[лов] вместо bilen и bile. Обоснование в решении E1"
+   "note": "[лов] вместо bilen и bile. Обоснование в решении E1. изменено в 0.3 по проверке"
   },
   {
    "meaning_ru": "вместе",
@@ -2443,10 +2443,10 @@
    "meaning_ru": "теперь, сейчас",
    "meaning_en": "",
    "word": "endi",
-   "spare": "",
-   "pair": "",
+   "spare": "şimdi",
+   "pair": "first",
    "section": "служебные",
-   "note": "[лов] вместо hazır, которое у турок и азербайджанцев значит «готовый»"
+   "note": "[лов] вместо hazır, которое у турок и азербайджанцев значит «готовый». изменено в 0.3 по проверке"
   },
   {
    "meaning_ru": "сегодня",
@@ -2650,10 +2650,10 @@
    "meaning_ru": "под",
    "meaning_en": "",
    "word": "astında",
-   "spare": "",
-   "pair": "",
+   "spare": "altında",
+   "pair": "first",
    "section": "послелоги",
-   "note": "astında у кыпчаков и карлуков. У огузов altında. У турок ast «подчинённый»"
+   "note": "astında у кыпчаков и карлуков. У огузов altında. У турок ast «подчинённый». изменено в 0.3 по проверке"
   },
   {
    "meaning_ru": "внутри",
@@ -2770,7 +2770,7 @@
    "spare": "",
    "pair": "",
    "section": "время",
-   "note": "güz, kuz, küz, köz. У азербайджанцев payız"
+   "note": "güz, kuz, küz, köz. У азербайджанцев payız. [лов] у татар и башкир küz это глаз"
   },
   {
    "meaning_ru": "зима",
@@ -3109,10 +3109,10 @@
    "meaning_ru": "хлеб",
    "meaning_en": "",
    "word": "nan",
-   "spare": "ekmek",
+   "spare": "çörek",
    "pair": "first",
    "section": "понятия",
-   "note": "nan у карлуков, казахов, кыргызов, туркмен. ekmek у турок, татар"
+   "note": "nan у карлуков, казахов, кыргызов, туркмен. ekmek у турок, татар. изменено в 0.3 по проверке"
   },
   {
    "meaning_ru": "еда",
@@ -3640,10 +3640,10 @@
    "meaning_ru": "1000",
    "meaning_en": "",
    "word": "miñ",
-   "spare": "",
-   "pair": "",
+   "spare": "bin",
+   "pair": "first",
    "section": "числа",
-   "note": ""
+   "note": "изменено в 0.3 по проверке"
   },
   {
    "meaning_ru": "голодный",
@@ -5647,10 +5647,10 @@
    "meaning_ru": "поднимать",
    "meaning_en": "",
    "word": "kötür-",
-   "spare": "",
-   "pair": "",
+   "spare": "qaldır-",
+   "pair": "first",
    "section": "глаголы",
-   "note": ""
+   "note": "изменено в 0.3 по проверке"
   },
   {
    "meaning_ru": "выбирать",
@@ -6618,11 +6618,11 @@
   {
    "meaning_ru": "оружие",
    "meaning_en": "",
-   "word": "qural",
-   "spare": "silah",
+   "word": "silah",
+   "spare": "qural",
    "pair": "first",
    "section": "общество",
-   "note": ""
+   "note": "изменено в 0.3 по проверке"
   },
   {
    "meaning_ru": "террорист",
@@ -6637,10 +6637,10 @@
    "meaning_ru": "преступление",
    "meaning_en": "",
    "word": "cinayet",
-   "spare": "",
-   "pair": "",
+   "spare": "suç",
+   "pair": "first",
    "section": "общество",
-   "note": "[лов] у турок cinayet «убийство»"
+   "note": "[лов] у турок cinayet «убийство». изменено в 0.3 по проверке"
   },
   {
    "meaning_ru": "раненый",
@@ -7349,7 +7349,7 @@
    "meaning_en": "",
    "word": "tap-",
    "spare": "bul-",
-   "pair": "first",
+   "pair": "always",
    "section": "действия",
    "note": ""
   },
@@ -8220,11 +8220,11 @@
   {
    "meaning_ru": "авария, крушение",
    "meaning_en": "",
-   "word": "qaza",
-   "spare": "avariya",
+   "word": "avariya",
+   "spare": "qaza",
    "pair": "first",
    "section": "власть и общество",
-   "note": ""
+   "note": "изменено в 0.3 по проверке"
   },
   {
    "meaning_ru": "травма, рана",
@@ -8266,10 +8266,10 @@
    "meaning_ru": "тысяча",
    "meaning_en": "",
    "word": "miñ",
-   "spare": "",
-   "pair": "",
+   "spare": "bin",
+   "pair": "first",
    "section": "экономика",
-   "note": ""
+   "note": "изменено в 0.3 по проверке"
   },
   {
    "meaning_ru": "сотня",

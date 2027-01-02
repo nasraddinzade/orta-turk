@@ -12,7 +12,7 @@
 
 Сначала проверь. X başta olmak üzere это «прежде всего X», eñ evvel X. X Bakanlığı это X ministrligi, окончание -i не теряй. Vurdu про оружие это atıp öldürdi или atdı, про удар urdu. Bulunan «имеющий» это bolğan или суффикс -lı, одиночное bar перед существительным не ставят. Alacağıdır, yapacağıdır «это решит он» это обычное будущее alacaq, qılacaq с подлежащим в именительном. Arama это izlev, kurtarma это qutqaruv. Hemen это derhal.
 
-- Окончание -ını, -ini и -dığını, -diğini значит и «его», и «твой». Если в той же фразе обращаются к «ты», обе формы значат «твой». Ne dediğini duymadım, tekrar eder misin? это Ne söylegeniñni eşitmedim, yene söyley bilersen mi?
+- Окончание -ını, -ini и -dığını, -diğini значит и «его», и «твой». Если в той же фразе обращаются к «ты», обе формы значат «твой». Ne dediğini duymadım, tekrar eder misin? это Ne söylegeniñni eşitmedim, yene söyleye bilersen mi?
 - film izlemek, filme bakmak это film (kino) körmek.
 - Aorist -ir в обещании это будущее -acaq.
 - kez, kere, defa это defa (marta). ilaç это derman (darı).
@@ -47,7 +47,7 @@
 | gelmiş (результат) | kelgen |
 | gelmiş (говорят) | keldi emiş |
 | öğretmenim, öğretmensin, öğretmeniz | muallimmen, muallimsen, muallimmiz |
-| değilim | degilmen (emes) |
+| değilim | degilmen (emesmen) |
 | var, yok | bar (var), yoq |
 | evin, evi (вин.), eve, evde, evden | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | evime, evine | üyüme, üyüne |
@@ -84,7 +84,7 @@
 | çocuk | bala (çocuq) | |
 | iyi, kötü | yahşı (iyi), yaman (kötü) | |
 | ev | üy (ev) | постоянная пара |
-| ekmek | nan (ekmek) | у узбеков и туркмен ekmek значит «сеять» |
+| ekmek | nan (çörek) | у узбеков и туркмен ekmek значит «сеять» |
 | yarın | erteñ (yarın) | |
 | konuş- | söyle- (ayt-) | |
 | okul, öğretmen, öğrenci | mektep, muallim, oquvçı | новые турецкие слова другим неизвестны |
@@ -121,7 +121,7 @@
 - baba это ДЕД. Babam gəldi «пришёл мой дед» это Büyük atam (dedem) keldi, а не Atam keldi. Отец это ata.
 - yaz это ВЕСНА, в Orta Türk bahar. yay это ЛЕТО, в Orta Türk yaz. payız это küz.
 - sabah это «завтра», erteñ (yarın). «Утром» это səhər, tañ (sabah).
-- Окончание -ını, -ini и -dığını, -diyini значит и «его», и «твой». Если в той же фразе обращаются к «ты», обе формы значат «твой». Nə dediyini eşitmədim, təkrar edə bilərsən? это Ne söylegeniñni eşitmedim, yene söyley bilersen mi?
+- Окончание -ını, -ini и -dığını, -diyini значит и «его», и «твой». Если в той же фразе обращаются к «ты», обе формы значат «твой». Nə dediyini eşitmədim, təkrar edə bilərsən? это Ne söylegeniñni eşitmedim, yene söyleye bilersen mi?
 - təzə это yañı. bağça «детский сад».
 
 Письмо латинское. Буквы ə и x в Orta Türk не используются.
@@ -152,7 +152,7 @@
 | gəldim, gəldin, gəldi, gəldik, gəldiniz | keldim, keldiñ, keldi, keldik, keldiñiz |
 | gəlib, gəlmişdir | kelgen |
 | müəlliməm, müəllimsən, müəllimik | muallimmen, muallimsen, muallimmiz |
-| deyiləm | degilmen (emes) |
+| deyiləm | degilmen (emesmen) |
 | var, yox | bar (var), yoq |
 | evin, evi, evə, evdə, evdən | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | gələndə | kelgende |
@@ -185,7 +185,7 @@
 | sabah (завтра) | erteñ (yarın) | в Orta Türk sabah запасное слово для «утро» |
 | yaz (весна), yay (лето) | bahar, yaz | в Orta Türk yaz значит «лето» |
 | uşaq | bala (çocuq) | |
-| çörək | nan (ekmek) | |
+| çörək | nan (çörek) | |
 | danış- | söyle- (ayt-) | |
 | pis | yaman (kötü) | |
 | balaca | kiçik | |
@@ -289,7 +289,7 @@
 | häzir | endi | у огузов hazır значит «готов» |
 | hawa (да) | he | в Orta Türk hava значит «воздух, погода» |
 | çaga | bala (çocuq) | |
-| çörek | nan (ekmek) | |
+| çörek | nan (çörek) | |
 | gowy, erbet | yahşı (iyi), yaman (kötü) | |
 | uly | büyük (ulu) | |
 | öý | üy (ev) | постоянная пара |
@@ -305,7 +305,6 @@
 |---|---|---|
 | ata | отец | ata «дед по отцу» |
 | hava | воздух | hawa «да» |
-| ekmek (запасное) | хлеб | ekmek «сеять» |
 | kişi (запасное) | человек | kişi «чужой, мужчина» |
 | keler | приходит обычно | geler «придёт» |
 
@@ -353,7 +352,7 @@
 | keldim, kelding, keldi, keldik, keldingiz | keldim, keldiñ, keldi, keldik, keldiñiz |
 | kelgan, kelibdi | kelgen |
 | oʻqituvchiman, oʻqituvchisan, oʻqituvchimiz | muallimmen, muallimsen, muallimmiz |
-| emasman | degilmen (emes) |
+| emasman | degilmen (emesmen) |
 | bor, yoʻq | bar (var), yoq |
 | keldingmi? | keldiñ mi? |
 | uyning, uyni, uyga, uyda, uydan | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
@@ -414,7 +413,6 @@
 | degil | не | degil «скажи-ка» |
 | keler | приходит обычно | kelar «возможно, придёт» |
 | kece | ночь | kecha «вчера» |
-| ekmek (запасное) | хлеб | ekmoq «сеять» |
 | at, ad, ot, od | лошадь, имя, трава, огонь | ot «лошадь, имя», oʻt «трава, огонь» |
 | o | он | нет слова, есть u |
 
@@ -453,7 +451,7 @@
 | keldim, kelding, keldi, kelduq, keldingiz | keldim, keldiñ, keldi, keldik, keldiñiz |
 | kelgen, kéliptu | kelgen |
 | oqutquchimen, oqutquchisen, oqutquchimiz | muallimmen, muallimsen, muallimmiz |
-| emesmen | degilmen (emes) |
+| emesmen | degilmen (emesmen) |
 | bar, yoq | bar (var), yoq |
 | keldingmu? | keldiñ mi? |
 | öyning, öyni, öyge, öyde, öydin | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
@@ -561,7 +559,7 @@
 | келген, келіпті | kelgen |
 | келетін еді | keler edi |
 | мұғаліммін, мұғалімсің, мұғалімбіз | muallimmen, muallimsen, muallimmiz |
-| емеспін | degilmen (emes) |
+| емеспін | degilmen (emesmen) |
 | бар, жоқ | bar (var), yoq |
 | келдің бе? | keldiñ mi? |
 | үйдің, үйді, үйге, үйде, үйден | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
@@ -671,7 +669,7 @@
 | келген, келиптир | kelgen |
 | келчү | keler edi |
 | мугалиммин, мугалимсиң, мугалимбиз | muallimmen, muallimsen, muallimmiz |
-| эмесмин | degilmen (emes) |
+| эмесмин | degilmen (emesmen) |
 | бар, жок | bar (var), yoq |
 | келдиңби? | keldiñ mi? |
 | үйдүн, үйдү, үйгө, үйдө, үйдөн | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
@@ -734,7 +732,7 @@
 
 ## Татарский
 
-Сначала проверь. Соңга калу это «опоздать», keç qal-. Җылыту это «греть», isit-. Әле это «пока, всё ещё», hali.
+Сначала проверь. Гласные сдвинуты крест-накрест. Orta Türk köz это глаз (күз), küz осень (көз), köl озеро (күл), kül зола (көл), toz пыль, а не соль (соль tuz). Не переноси по звучанию. Соңга калу это «опоздать», keç qal-. Җылыту это «греть», isit-. Әле это «пока, всё ещё», hali.
 
 - апа это СТАРШАЯ СЕСТРА или тётя, apa (abla), а не ana. Болит авырта это ağrımaqda.
 - эне это МЛАДШИЙ БРАТ. Энем укый «мой младший брат учится» это Kiçik qardaşım (inim) oqumaqda, а не Anam. Мама это әни, әнием.
@@ -821,7 +819,7 @@
 | зур | büyük (ulu) | |
 | кеше | adam (kişi) | |
 | хатын | qadın (ayal) | |
-| икмәк, ипи | nan (ekmek) | |
+| икмәк, ипи | nan (çörek) | |
 | өй | üy (ev) | постоянная пара |
 | иртәгә, кичә, төн | erteñ (yarın), dün (keçe), kece (tün) | |
 | укытучы | muallim | |
@@ -849,7 +847,7 @@
 
 ## Башкирский
 
-Сначала проверь. Балдар это баллы (ball), дети это балалар. Уйындың уға мохтаж булыуы это «игра нуждается в нём», oyunnıñ oña muhtaç bolğanı.
+Сначала проверь. Гласные сдвинуты крест-накрест. Orta Türk köz это глаз (күз), küz осень (көз), köl озеро (күл), kül зола (көл), toz пыль, а не соль (соль tuz). Не переноси по звучанию. Балдар это баллы (ball), дети это балалар. Уйындың уға мохтаж булыуы это «игра нуждается в нём», oyunnıñ oña muhtaç bolğanı.
 
 - яр, ярҙар это БЕРЕГ, yaqa (sahil), а не рынок. Окончание -де, -ҙе это винительный «кого, что», эшемде «мою работу», işimni, а не işimde. Апай это apa (abla).
 - яҙ это ВЕСНА, bahar. йәй это ЛЕТО, yaz.
@@ -908,7 +906,7 @@
 | минең, миңә, уға, уны, уның | meniñ, maña, oña, onı, onıñ |
 | нимә | ne |
 
-Не переносить. То же, что в татарском, с башкирским обликом. ҙур, кеше, ҡатын, икмәк, өй, иртәгә, кисә, төн, уҡытыусы, ҡала, атай, әсәй заменяются на büyük (ulu), adam (kişi), qadın (ayal), nan (ekmek), üy (ev), erteñ (yarın), dün (keçe), kece (tün), muallim, şehir, ata, ana. Башкирское яҙ «весна» это bahar, йәй «лето» это yaz.
+Не переносить. То же, что в татарском, с башкирским обликом. ҙур, кеше, ҡатын, икмәк, өй, иртәгә, кисә, төн, уҡытыусы, ҡала, атай, әсәй заменяются на büyük (ulu), adam (kişi), qadın (ayal), nan (çörek), üy (ev), erteñ (yarın), dün (keçe), kece (tün), muallim, şehir, ata, ana. Башкирское яҙ «весна» это bahar, йәй «лето» это yaz.
 
 Как башкир прочтёт Orta Türk неверно. Всё то же, что у татарина. Кроме того, слова на s (su, sen, söz) и на ç (üç, aç-) выглядят непривычно, потому что в башкирском там һ и с.
 
@@ -933,7 +931,7 @@
 | keldim, keldiñ, keldi, keldik, keldiñiz | так же |
 | kelgen | kelgen |
 | ocam, ocasıñ, ocamız | muallimmen, muallimsen, muallimmiz |
-| degilim | degilmen (emes) |
+| degilim | degilmen (emesmen) |
 | bar, yoq | bar (var), yoq |
 | evniñ, evni, evge, evde, evden | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | kelgende, kelgen soñ, kelgence | kelgende, kelgenden soñ, kelgenge qadar |

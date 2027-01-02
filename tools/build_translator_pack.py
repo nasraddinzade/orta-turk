@@ -14,7 +14,7 @@ from common import ROOT as _ROOT
 ROOT = Path(_ROOT)
 VERSION = "0.2"
 LIMIT = 100_000
-ALWAYS = {"degil", "üy", "kece", "dün", "erteñ", "qapa-", "rahmet"}
+ALWAYS = {"degil", "üy", "kece", "dün", "erteñ", "qapa-", "rahmet", "izle-", "tap-"}
 TR = ROOT / "translator"
 LANGS = {
     "tr": "Турецкий", "az": "Азербайджанский", "tk": "Туркменский", "uz": "Узбекский", "ug": "Уйгурский",

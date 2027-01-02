@@ -33,6 +33,8 @@ ALWAYS = [
     (re.compile(r"^erteñ"), "yarın", "erteñ (yarın)"),
     (re.compile(r"^qapa(?!q|l)"), "yap", "qapa- (yap-)"),
     (re.compile(r"^rahmet"), "teşekkür", "rahmet (teşekkür)"),
+    (re.compile(r"^izle(?!v)"), "ara", "izle- (ara-)"),
+    (re.compile(r"^tap(?!ş|s)"), "bul", "tap- (bul-)"),
 ]
 
 # запрещено вне скобок: (шаблон, что писать, почему)
@@ -325,6 +327,31 @@ def tokens(text):
 TORN = re.compile(r"\([^()]*\)[a-zçğışöüñ]+", re.I)
 
 
+def first_mentions(text):
+    """Обычные пары, которые при первом появлении стоят без запасного слова."""
+    path = ROOT / "translator" / "lexicon.json"
+    lex = {}
+    for e in json.loads(path.read_text(encoding="utf8"))["entries"]:
+        w = low(e["word"].strip("-"))
+        if " " not in w and len(w) > 2:
+            lex.setdefault(w, []).append(low(e["spare"].strip("-")) if e["spare"] else "")
+    out, seen, toks = [], set(), tokens(text)
+    for i, t in enumerate(toks):
+        if t["paren"] or t["cap"]:
+            continue
+        for n in range(len(t["tok"]), 2, -1):
+            pre, rest = t["tok"][:n], t["tok"][n:]
+            hit = next((c for c in [pre] + [pre[:-1] + h for h, soft in SOFT.items() if soft == pre[-1]] if c in lex), None)
+            if hit and _suffix_chain(rest):
+                if hit not in seen and all(lex[hit]):  # у слова нет значения без пары
+                    nxt = toks[i + 1] if i + 1 < len(toks) else None
+                    if not (nxt and nxt["paren"]):
+                        out.append((t["line"], t["raw"], lex[hit][0]))
+                seen.add(hit)
+                break
+    return out
+
+
 def check(text, stems=None):
     stems = load_stems() if stems is None else stems
     verbs = verb_stems()
@@ -462,4 +489,7 @@ if __name__ == "__main__":
         sys.exit(1 if self_test() else 0)
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     text = Path(args[0]).read_text(encoding="utf8") if args else sys.stdin.read()
+    if "--pairs" in sys.argv:
+        for ln, w, sp in first_mentions(text):
+            print(f"строка {ln}: {w} впервые без запасного слова ({sp})")
     sys.exit(1 if report(text) else 0)
