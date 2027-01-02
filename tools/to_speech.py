@@ -9,7 +9,7 @@ import re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from check_text import SOFT, _suffix_chain, load_stems, low, verb_stems
-LIVE = {"köp", "üy", "nan", "od", "ad", "yahşı", "erteñ", "degil"}
+LIVE = {"köp", "üy", "nan", "od", "ad", "yahşı", "degil"}
 W = r"[^\W\d_]+"
 
 
@@ -32,7 +32,7 @@ def speech(text, todo=None):
             return ("Bir" if a[0].isupper() else "bir") + " kün evvel"
         st, is_verb = stem_of(a, stems, verbs)
         if st not in LIVE:
-            if todo is not None and st != "bar": todo.append(f"{a} ({b})")
+            if todo is not None and st != "bar": todo.append("ЗАМЕНИ ЧИСЛОМ erteñ, азербайджанец услышит «рано»" if st == "erteñ" else f"{a} ({b})")
             return a
         head = a[0] + st[1:]
         return f"{head}-{b}"
