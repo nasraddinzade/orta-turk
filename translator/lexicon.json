@@ -1903,10 +1903,10 @@
    "meaning_ru": "тот",
    "meaning_en": "that",
    "word": "o",
-   "spare": "şu",
-   "pair": "first",
+   "spare": "",
+   "pair": "",
    "section": "базовый",
-   "note": ""
+   "note": "şu убрано в 0.3.3, o узнают все, а şu bu у турок значит «всякое разное»"
   },
   {
    "meaning_ru": "там",
