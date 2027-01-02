@@ -1,8 +1,9 @@
+# Внешние данные (X-WMT из til-mt, NorthEuraLex) в репозиторий не входят, пути ниже поправь под себя.
 import re,collections,json,math,sys
 import pymorphy3; M=pymorphy3.MorphAnalyzer()
 b='/home/claude/ext/til-mt/xwmt/test/'
 def rd(a,l): return open(f'{b}{a}/{a}.{l}',encoding='utf8').read().splitlines()
-lex=json.load(open('/home/claude/orta-turk/translator/lexicon.json'))['entries']
+lex=json.load(open('translator/lexicon.json'))['entries']
 byru={}
 for e in lex:
     for part in re.split(r'[,;]',re.sub(r'\(.*?\)','',e['meaning_ru'].lower())):
@@ -68,4 +69,4 @@ for x,v in con.items():
     else: bad+=1;B.append((s2/tot,x,ot,sp.get(ot,''),{l:s for l,(s,o,d) in v.items()}))
 print('\n=== слов с данными по 3+ языкам',ok+bad,'узнаются у 60%+ по весу',ok)
 for b in sorted(B,key=lambda t:t[0]): print(round(b[0],2),b[1],b[2],b[3],b[4])
-json.dump({l:{x:[v[0],v[1],v[2],v[3]] for x,v in r.items()} for l,r in out.items()},open('/tmp/align.json','w'),ensure_ascii=False)
+json.dump({l:{x:[v[0],v[1],v[2],v[3]] for x,v in r.items()} for l,r in out.items()},open('data/out/align.json','w'),ensure_ascii=False)

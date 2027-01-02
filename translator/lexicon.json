@@ -2,7 +2,7 @@
  "meta": {
   "language": "Orta Türk",
   "version": "0.2",
-  "count": 1114,
+  "count": 1116,
   "pair_rule": {
    "always": "запасное слово в скобках каждый раз",
    "first": "запасное слово в скобках при первом появлении в тексте"
@@ -10034,6 +10034,24 @@
    "pair": "",
    "section": "признаки",
    "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "опоздать",
+   "meaning_en": "",
+   "word": "keç qal-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "нагревать, греть",
+   "meaning_en": "",
+   "word": "isit-",
+   "spare": "qızdır-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
   }
  ]
 }

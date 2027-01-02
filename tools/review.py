@@ -7,7 +7,7 @@
 Строку без пункта ИСПРАВИТЬ оставляют как есть. В проверке модель, которой дали верную строку «на всякий случай»,
 портила её чаще, чем улучшала. Строки с конкретным замечанием она исправила в 7 случаях из 8.
 """
-import csv, re, sys
+import csv, difflib, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from check_text import check, fix, load_stems, low
@@ -33,7 +33,7 @@ TRAPS = {
     "kk": [(r"таңертең", "tañ", "это «утром»"), (r"\bата(м|сы|ң|лар)?\b", "büyük ata", "ата это дед"), (r"далада|сыртта", "tışarı", "это «на улице»"), (r"жартас\w*", "taş", "жартас это скала, камень")],
     "tk": [(r"\bata(m|sy|ň)?\b", "büyük ata", "ata это дед"), (r"\bkaka\w*", "ata", "kaka это отец")],
     "az": [(r"\byaz(da|ın)?\b", "bahar", "yaz это весна"), (r"\byayda\b", "yaz", "yay это лето"), (r"\bbaba(m|sı)?\b", "büyük ata", "baba это дед"), (r"\bsabah\b", "erteñ", "sabah это «завтра»"), (r"hava gəmi", "uçaq", "воздушное судно, не корабль")],
-    "tt": [(r"\bэне(м|се|ң)?\w*\b|\bэнем\w*", "qardaş", "эне это младший брат, не мама"), (r"\bапа\w*", "apa", "апа это сестра или тётя, не мать"), (r"\bяз\b(?! ?ы)", "bahar", "яз это весна"), (r"\bҗәй\w*", "yaz", "җәй это лето")],
+    "tt": [(r"соңга кал", "keç qal", "это «опоздать»"), (r"\bэне(м|се|ң)?\w*\b|\bэнем\w*", "qardaş", "эне это младший брат, не мама"), (r"\bапа\w*", "apa", "апа это сестра или тётя, не мать"), (r"\bяз\b(?! ?ы)", "bahar", "яз это весна"), (r"\bҗәй\w*", "yaz", "җәй это лето")],
     "ba": [(r"балдар\w*", "ball", "балдар здесь баллы, а дети это балалар"), (r"мохтаж", "muhtaç", "«А Б-ға мохтаж» значит «А нуждается в Б»"), (r"\bяр(ы|ында|ҙар\w*)?\b", "yaqa", "яр это берег"), (r"ялыу\w*", "şikayet", "ялыу это жалоба"), (r"\bапай\w*", "apa", "апай это сестра или тётя"), (r"ғәҙәттә", "adette", "это «обычно»")],
     "uz": [(r"shuning uchun", "onıñ üçün", "это «поэтому», а не «потому что»"), (r"\bkecha\b", "dün", "kecha это «вчера»"), (r"hechqisi yo", "zararı yoq", "это «ничего страшного»")],
     "tr": [(r"başta olmak üzere", "evvel", "«X başta olmak üzere» это «прежде всего X», eñ evvel X"), (r"bu yüzden", "onıñ üçün", "это «поэтому»"), (r"\bbaba\w*", "ata", "baba это отец")], "ug": [(r"مېھمان", "mihman", "гостю нужна пара qonaq (mihman)")]}
@@ -90,6 +90,10 @@ def review(lang, src, ot, stems=None, levels=False):
     if len(re.findall(r"\w{3,}", s)) >= 6 and len(re.findall(r"\w{3,}", re.sub(r"\([^)]*\)", "", t))) < 0.6 * len(re.findall(r"\w{3,}", s)):
         soft.append("перевод заметно короче исходной фразы. Проверь, не пропущены ли слова")
     u = [x for x in u if not (x[0].isupper() and x[:4].lower() in s)]
+    for x in list(u):  # birinci -> birinçi, toñquz -> toñuz
+        near = difflib.get_close_matches(low(x), [z for z in stems if len(z) > 4], 1, 0.84)
+        if near and not x[0].isupper() and abs(len(near[0]) - len(x)) <= 1:
+            out.append(f"{x} похоже на описку, в словаре {near[0]}"); u.remove(x)
     if u: soft.append("слова не из словаря, заменять только если есть слово в словаре: " + ", ".join(u))
     return (list(dict.fromkeys(out)), soft) if levels else list(dict.fromkeys(out + soft))
 

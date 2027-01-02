@@ -1,3 +1,4 @@
+# Внешние данные (X-WMT из til-mt, NorthEuraLex) в репозиторий не входят, пути ниже поправь под себя.
 import csv,re,json,collections
 import pymorphy3; M=pymorphy3.MorphAnalyzer()
 lex=json.load(open('translator/lexicon.json'))['entries']
@@ -7,7 +8,7 @@ for e in lex:
         p=p.strip()
         if p: part.setdefault(M.parse(p)[0].normal_form if ' ' not in p else p,p)
 rows=[];seen=set()
-A=json.load(open('/tmp/align.json'))
+A=json.load(open('data/out/align.json'))
 BAD=set('ответственность преступление крушение запись институт начало концерт терроризм книга экзамен цвет добавить миллион миллиард что провести пройти являться быть дать сделать весь этот свобода общественный проблемный'.split())
 for l,r in A.items():
     for x,(src,ot,d,c) in r.items():
