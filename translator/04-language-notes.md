@@ -10,7 +10,7 @@
 
 ## Турецкий
 
-Сначала проверь. Vurdu про оружие это atıp öldürdi или atdı, про удар urdu. Bulunan «имеющий» это bolğan или суффикс -lı, одиночное bar перед существительным не ставят. Alacağıdır, yapacağıdır «это решит он» это обычное будущее alacaq, qılacaq с подлежащим в именительном. Arama это izlev, kurtarma это qutqaruv. Hemen это derhal.
+Сначала проверь. X başta olmak üzere это «прежде всего X», eñ evvel X. X Bakanlığı это X ministrligi, окончание -i не теряй. Vurdu про оружие это atıp öldürdi или atdı, про удар urdu. Bulunan «имеющий» это bolğan или суффикс -lı, одиночное bar перед существительным не ставят. Alacağıdır, yapacağıdır «это решит он» это обычное будущее alacaq, qılacaq с подлежащим в именительном. Arama это izlev, kurtarma это qutqaruv. Hemen это derhal.
 
 - Окончание -ını, -ini и -dığını, -diğini значит и «его», и «твой». Если в той же фразе обращаются к «ты», обе формы значат «твой». Ne dediğini duymadım, tekrar eder misin? это Ne söylegeniñni eşitmedim, yene söyley bilersen mi?
 - film izlemek, filme bakmak это film (kino) körmek.
@@ -851,7 +851,7 @@
 
 ## Башкирский
 
-Сначала проверь.
+Сначала проверь. Балдар это баллы (ball), дети это балалар. Уйындың уға мохтаж булыуы это «игра нуждается в нём», oyunnıñ oña muhtaç bolğanı.
 
 - яр, ярҙар это БЕРЕГ, yaqa (sahil), а не рынок. Окончание -де, -ҙе это винительный «кого, что», эшемде «мою работу», işimni, а не işimde. Апай это apa (abla).
 - яҙ это ВЕСНА, bahar. йәй это ЛЕТО, yaz.

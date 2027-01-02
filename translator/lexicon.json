@@ -2,7 +2,7 @@
  "meta": {
   "language": "Orta Türk",
   "version": "0.2",
-  "count": 1095,
+  "count": 1114,
   "pair_rule": {
    "always": "запасное слово в скобках каждый раз",
    "first": "запасное слово в скобках при первом появлении в тексте"
@@ -9863,6 +9863,177 @@
    "pair": "",
    "section": "глаголы",
    "note": "tr, az uğra-, uz uchra-, tt очра-"
+  },
+  {
+   "meaning_ru": "нуждающийся, нуждаться",
+   "meaning_en": "",
+   "word": "muhtaç",
+   "spare": "kerek",
+   "pair": "first",
+   "section": "признаки",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "балл, очко",
+   "meaning_en": "",
+   "word": "ball",
+   "spare": "puan",
+   "pair": "first",
+   "section": "понятия",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "съёмка кино",
+   "meaning_en": "",
+   "word": "çekim",
+   "spare": "",
+   "pair": "",
+   "section": "искусство",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "автономия, самостоятельность",
+   "meaning_en": "",
+   "word": "avtonomiya",
+   "spare": "özerklik",
+   "pair": "first",
+   "section": "общество",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "модель",
+   "meaning_en": "",
+   "word": "model",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "предположение",
+   "meaning_en": "",
+   "word": "tahmin",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "турист",
+   "meaning_en": "",
+   "word": "turist",
+   "spare": "",
+   "pair": "",
+   "section": "путешествие",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "виза",
+   "meaning_en": "",
+   "word": "viza",
+   "spare": "",
+   "pair": "",
+   "section": "путешествие",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "монополия",
+   "meaning_en": "",
+   "word": "monopoliya",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "тариф",
+   "meaning_en": "",
+   "word": "tarif",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "снабжать, обеспечивать",
+   "meaning_en": "",
+   "word": "temin et-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "свинья",
+   "meaning_en": "",
+   "word": "toñuz",
+   "spare": "domuz",
+   "pair": "first",
+   "section": "животные",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "бассейн",
+   "meaning_en": "",
+   "word": "havuz",
+   "spare": "basseyn",
+   "pair": "first",
+   "section": "дом и вещи",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "кадр",
+   "meaning_en": "",
+   "word": "kadr",
+   "spare": "",
+   "pair": "",
+   "section": "искусство",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "коктейль",
+   "meaning_en": "",
+   "word": "kokteyl",
+   "spare": "",
+   "pair": "",
+   "section": "еда",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "колоть, вонзать",
+   "meaning_en": "",
+   "word": "soq-",
+   "spare": "sanç-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "баланс, равновесие",
+   "meaning_en": "",
+   "word": "balans",
+   "spare": "teñlik",
+   "pair": "first",
+   "section": "понятия",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "публиковать",
+   "meaning_en": "",
+   "word": "neşr et-",
+   "spare": "yayınla-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "психический, душевный",
+   "meaning_en": "",
+   "word": "ruhi",
+   "spare": "",
+   "pair": "",
+   "section": "признаки",
+   "note": "tr, az, uz, kk, tt, ba по переводам X-WMT"
   }
  ]
 }

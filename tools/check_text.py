@@ -250,6 +250,9 @@ def attach(stem, suf):
     return res[0].upper() + res[1:] if stem[0].isupper() else res
 
 
+FIXED_WORDS = {"künki", "dünki", "ruhi", "ruhiy"}  # -ki и -i прилагательного не меняются
+
+
 def fix(text, stems=None):
     """Безопасные исправления: апостроф перед окончанием, гармония, кетти -> кетди. Смысл не трогает."""
     stems = load_stems() if stems is None else stems
@@ -265,7 +268,7 @@ def fix(text, stems=None):
     def one(m):
         w = m.group(0)
         t = low(w)
-        if t in ("künki", "dünki"):  # -ki не меняется
+        if t in FIXED_WORDS:
             return w
         if set(t) - ALPHABET - {"-"} or (len(w) > 1 and w[:2].isupper()):
             return w
@@ -360,7 +363,7 @@ def check(text, stems=None):
                 warns.append((ln, t["raw"], "k в слове с задними гласными. В тюркском корне здесь q"))
             if re.search(r"[eiöü][^aeıioöuü]*ı", tok):
                 warns.append((ln, t["raw"], "ı после переднего гласного. По гармонии здесь i или ü"))
-            hb = harmony_break(tok, stems) if tok not in FUNCTION and tok not in stems else None
+            hb = harmony_break(tok, stems) if tok not in FUNCTION and tok not in stems and tok not in FIXED_WORDS else None
             if hb and not t["cap"]:
                 warns.append((ln, t["raw"], f"окончание -{hb} не по гармонии с последним гласным основы"))
             if "q" in tok and v and v <= FRONT:

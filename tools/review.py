@@ -4,7 +4,8 @@
   python3 tools/review.py --file пары.tsv        строки «код<TAB>язык<TAB>исходное<TAB>перевод»
 
 Проверяет: форму (check_text), потерю «не», числа, ловушки исходного языка, слова из словарика языка.
-Замечание это повод посмотреть ещё раз, а не приговор. Ответ отдай модели для второго прохода.
+Строку без пункта ИСПРАВИТЬ оставляют как есть. В проверке модель, которой дали верную строку «на всякий случай»,
+портила её чаще, чем улучшала. Строки с конкретным замечанием она исправила в 7 случаях из 8.
 """
 import csv, re, sys
 from pathlib import Path
@@ -21,24 +22,27 @@ NEG = {  # отрицание в исходном языке
     "ug": r"\S+(مى|ماي|مەي|مە|ما)(د|ۋ|غ|گ|ي|س)\S*|ئەمەس|يوق"}
 NEG_OT = r"\bdegil\w*|\byoq\b|\bhiç\b"
 NEG_VERB = re.compile(r"^(\w+?)m[ae](dı|di|du|dü|y|z|ğan|gen|maqda|mekde|$)")
-WITHOUT = {"tr": r"s[ıiuü]z", "az": r"s[ıiuü]z", "tk": r"s[yiuü]z", "uz": r"siz", "kk": r"с[ыі]з", "ky": r"с[ыиуү]з", "tt": r"с[ыe]з", "ba": r"һ[ыеоө]ҙ"}
+WITHOUT = {"tr": r"s[ıiuü]z", "az": r"s[ıiuü]z", "tk": r"s[yiuü]z", "uz": r"\w{3}siz", "kk": r"с[ыі]з", "ky": r"с[ыиуү]з", "tt": r"с[ыe]з", "ba": r"һ[ыеоө]ҙ"}
 
 
 def negated(t, stems):
     """Отрицание видно по отдельному слову или по -ma у глагола из словаря."""
-    return bool(re.search(NEG_OT, t)) or any((m := NEG_VERB.match(w)) and m.group(1) in stems for w in re.findall(r"\w+", t) if w not in ("amma", "alma", "kime", "yeme"))
+    return bool(re.search(NEG_OT, t)) or any((m := NEG_VERB.match(w)) and m.group(1) in stems for w in re.findall(r"\w+", t) if w not in ("amma", "hemme", "alma", "kime", "yeme"))
 TRAPS = {
     "ky": [(r"эртең менен", "tañda", "эртең менен это «утром», tañda (sabahda), а не «завтра»"), (r"\bапа\w*", "ana", "апа это мать"), (r"\bжаз(да|ында|ы)?\b", "bahar", "жаз это весна"), (r"\bжай(да|ында)\b", "yaz", "жай это лето")],
     "kk": [(r"таңертең", "tañ", "это «утром»"), (r"\bата(м|сы|ң|лар)?\b", "büyük ata", "ата это дед"), (r"далада|сыртта", "tışarı", "это «на улице»"), (r"жартас\w*", "taş", "жартас это скала, камень")],
     "tk": [(r"\bata(m|sy|ň)?\b", "büyük ata", "ata это дед"), (r"\bkaka\w*", "ata", "kaka это отец")],
     "az": [(r"\byaz(da|ın)?\b", "bahar", "yaz это весна"), (r"\byayda\b", "yaz", "yay это лето"), (r"\bbaba(m|sı)?\b", "büyük ata", "baba это дед"), (r"\bsabah\b", "erteñ", "sabah это «завтра»"), (r"hava gəmi", "uçaq", "воздушное судно, не корабль")],
     "tt": [(r"\bэне(м|се|ң)?\w*\b|\bэнем\w*", "qardaş", "эне это младший брат, не мама"), (r"\bапа\w*", "apa", "апа это сестра или тётя, не мать"), (r"\bяз\b(?! ?ы)", "bahar", "яз это весна"), (r"\bҗәй\w*", "yaz", "җәй это лето")],
-    "ba": [(r"\bяр(ы|ҙар|ында)\w*", "yaqa", "яр это берег"), (r"ялыу\w*", "şikayet", "ялыу это жалоба"), (r"\bапай\w*", "apa", "апай это сестра или тётя"), (r"ғәҙәттә", "adette", "это «обычно»")],
+    "ba": [(r"балдар\w*", "ball", "балдар здесь баллы, а дети это балалар"), (r"мохтаж", "muhtaç", "«А Б-ға мохтаж» значит «А нуждается в Б»"), (r"\bяр(ы|ында|ҙар\w*)?\b", "yaqa", "яр это берег"), (r"ялыу\w*", "şikayet", "ялыу это жалоба"), (r"\bапай\w*", "apa", "апай это сестра или тётя"), (r"ғәҙәттә", "adette", "это «обычно»")],
     "uz": [(r"shuning uchun", "onıñ üçün", "это «поэтому», а не «потому что»"), (r"\bkecha\b", "dün", "kecha это «вчера»"), (r"hechqisi yo", "zararı yoq", "это «ничего страшного»")],
-    "tr": [(r"bu yüzden", "onıñ üçün", "это «поэтому»"), (r"\bbaba\w*", "ata", "baba это отец")], "ug": [(r"مېھمان", "mihman", "гостю нужна пара qonaq (mihman)")]}
+    "tr": [(r"başta olmak üzere", "evvel", "«X başta olmak üzere» это «прежде всего X», eñ evvel X"), (r"bu yüzden", "onıñ üçün", "это «поэтому»"), (r"\bbaba\w*", "ata", "baba это отец")], "ug": [(r"مېھمان", "mihman", "гостю нужна пара qonaq (mihman)")]}
 
 
-STYLE = [(r"\bolaraq\b", "olaraq понятно только огузам. «В качестве» это sıfatında"), (r"\bsebebiyle\b", "sebebiyle турецкая форма. Писать üçün или sebebinden"),
+ONES = ["", "bir", "iki", "üç", "tört", "beş", "altı", "yedi", "sekiz", "toquz"]
+TENS = ["", "on", "yigirmi", "otuz", "qırq", "elli", "altmış", "yetmiş", "seksen", "toqsan"]
+WORDS = {str(n): (TENS[n // 10] + " " + ONES[n % 10]).strip() for n in range(1, 100)} | {"100": "yüz", "1000": "miñ"}
+STYLE = [(r"[a-zçğşüöıñ]{3,} (ministrlik|mekeme|teşkilat|departament)\b(?! et)", "после названия нужна принадлежность: ministrligi, mekemesi, teşkilatı, departamenti"), (r"\w+l[ae]r[ıi]ñ\b", "-larıñ значит «твои». Родительный падеж множественного числа это -larnıñ, -lerniñ"), (r"\bolaraq\b", "olaraq понятно только огузам. «В качестве» это sıfatında"), (r"\bsebebiyle\b", "sebebiyle турецкая форма. Писать üçün или sebebinden"),
          (r"\bdeyip ayt(dı|maqda|ar)", "«deyip aytdı» можно короче, dedi"), (r"(?<!degil )\bbar (?!edi|bol|ma\b|mı\b|mi\b)[a-zçğşüöıñ]{3,}", "bar перед существительным не ставят. «Имеющий» это -lı или bolğan"),
          (r"\w+m[ae]s[ıi](nı|ni|na|ne)?\b(?<!meselesi)", "имя на -ması, -mesi турецкое. Писать -ğanı или -maq")]
 
@@ -51,8 +55,8 @@ def gloss(lang):
 INF = re.compile(r"(mak|mek|maq|mək|moq|ыу|еү|әү|ау|у|ү|ю)$")
 
 
-def review(lang, src, ot, stems=None):
-    stems = stems or load_stems(); out = []
+def review(lang, src, ot, stems=None, levels=False):
+    stems = stems or load_stems(); out = []; soft = []
     s, t = src.lower().replace("’", "'").replace("ʻ", "'"), low(ot)
     e, w, u = check(ot, stems)
     names = {x for x in re.findall(r"(?<=\s)[A-ZÇĞŞÜÖİIÑ]\w+", ot) if not any(low(x).startswith(z) for z in stems if len(z) > 3)}
@@ -62,10 +66,9 @@ def review(lang, src, ot, stems=None):
         if re.search(rx, t): out.append(msg)
     if lang in NEG:
         a, b = bool(re.search(NEG[lang], s.replace("әңгәмә", "")) or re.search(WITHOUT[lang], s) if lang in WITHOUT else re.search(NEG[lang], s)), negated(t, stems)
-        if a and not b: out.append("в исходной фразе есть отрицание, в переводе его нет. Проверь -ma, degil (emes), yoq")
+        if a and not b and not re.search(r"s[ıiuü]z", t): out.append("в исходной фразе есть отрицание, в переводе его нет. Проверь -ma, degil (emes), yoq")
         if b and not a and not re.search(r"s[ıiuü]z", t): out.append("в переводе есть отрицание, которого не видно в исходной фразе. Проверь")
     na, nb = re.findall(r"\d+", src), re.findall(r"\d+", ot)
-    WORDS = dict(zip("1 2 3 4 5 6 7 8 9 10 20".split(), "bir iki üç tört beş altı yedi sekiz toquz on yigirmi".split()))
     na = [n for n in na if not (n not in nb and n in WORDS and WORDS[n] in t)]
     nb = [n for n in nb if n in na or n not in "1 2 3 4 5 6 7 8 9".split()]
     if sorted(na) != sorted(nb): out.append(f"числа не совпадают: {' '.join(na) or 'нет'} и {' '.join(nb) or 'нет'}")
@@ -85,10 +88,10 @@ def review(lang, src, ot, stems=None):
                     seen.add(g["значение"]); out.append(f"{tok} это «{g['значение']}», в словаре {g['Orta Türk']}" + (f" ({g['запасное']})" if g["запасное"] else ""))
                 break
     if len(re.findall(r"\w{3,}", s)) >= 6 and len(re.findall(r"\w{3,}", re.sub(r"\([^)]*\)", "", t))) < 0.6 * len(re.findall(r"\w{3,}", s)):
-        out.append("перевод заметно короче исходной фразы. Проверь, не пропущены ли слова")
+        soft.append("перевод заметно короче исходной фразы. Проверь, не пропущены ли слова")
     u = [x for x in u if not (x[0].isupper() and x[:4].lower() in s)]
-    if u: out.append("слова не из словаря: " + ", ".join(u))
-    return list(dict.fromkeys(out))
+    if u: soft.append("слова не из словаря, заменять только если есть слово в словаре: " + ", ".join(u))
+    return (list(dict.fromkeys(out)), soft) if levels else list(dict.fromkeys(out + soft))
 
 
 if __name__ == "__main__":
@@ -96,7 +99,9 @@ if __name__ == "__main__":
     if a and a[0] == "--file":
         for l in Path(a[1]).read_text(encoding="utf8").splitlines():
             if l.strip():
-                c, lang, src, ot = l.split("\t"); ot = fix(ot, st); r = review(lang, src, ot, st)
-                print(f"{c} ({lang}): {src}\n  ЧЕРНОВИК: {ot}\n  ЗАМЕЧАНИЯ: " + ("; ".join(r) if r else "нет"))
+                c, lang, src, ot = l.split("\t"); ot = fix(ot, st); r, soft = review(lang, src, ot, st, True)
+                print(f"{c} ({lang}): {src}\n  ЧЕРНОВИК: {ot}\n  " + ("ИСПРАВИТЬ: " + "; ".join(r) if r else "НЕ ТРОГАТЬ, замечаний нет") + ("\n  К СВЕДЕНИЮ: " + "; ".join(soft) if soft else ""))
     else:
-        for r in review(a[0], a[1], fix(a[2], st), st) or ["замечаний нет"]: print("-", r)
+        t = fix(a[2], st); r, soft = review(a[0], a[1], t, st, True)
+        print(t); print("\n".join("ИСПРАВИТЬ. " + x for x in r) or "НЕ ТРОГАТЬ. Замечаний нет, оставь перевод как есть.")
+        for x in soft: print("К сведению.", x)
