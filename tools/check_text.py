@@ -65,6 +65,7 @@ FORBIDDEN = [
 FORBIDDEN += [
     (r"^\w{2,}[ıiuü]ñ[ıiuü]$", "-ıñnı", "«твой» в винительном это kitabıñnı, формы kitabıñı нет"),
     (r"^\w{2,}[ıiuü][mñ][ıiuü]z[ıiuü]$", "-ımıznı, -ıñıznı", "«наш, ваш» в винительном с -nı"),
+    (r"^(bile|kele|kete|ala|bara|qala|oquy|yaza|işley|söyley|yaşay)(sen|men|miz|siz)$", "-ersen, -armen", "bilesen вместо bilersen, пропущено -r"),
     (r"^(bizim|sizim)$", "bizniñ, sizniñ", "огузская форма"),
     (r"^dava\w*$", "derman (darı)", "турок читает «судебный иск»"),
     (r"^\w*[tkpqçş]t[ıiuü](m|ñ|q|k|lar|ler|ñız|ñiz)?$", "-dı", "первый согласный окончания не меняется, ketdi"),
@@ -154,6 +155,7 @@ def known(tok, stems):
 
 
 INVARIANT = ("men", "sen", "miz", "siz")
+HIGH = {"a": "ı", "ı": "ı", "o": "u", "u": "u", "e": "i", "i": "i", "ö": "ü", "ü": "ü"}
 
 
 def harmony_break(tok, stems):
@@ -171,8 +173,15 @@ def harmony_break(tok, stems):
         if not vs or not rest:
             return None
         row = BACK if vs[-1] in BACK else FRONT
-        bad = [c for c in rest if c in BACK | FRONT and c not in row]
-        return tok[n:] if bad else None
+        if any(c in BACK | FRONT and c not in row for c in rest):
+            return tok[n:]
+        prev = vs[-1]
+        for c in rest:
+            if c in "ıiuü" and c != HIGH[prev]:
+                return tok[n:]
+            if c in BACK | FRONT:
+                prev = c
+        return None
     return None
 
 
@@ -286,10 +295,12 @@ SELF_TEST = [
     ("O dava keltirdi.", 1),
     ("Bizim avul (köy)da mektep bar.", 2),
     ("O ketti.", 1),
+    ("Sen yaza bilesen mi?", 1),
+    ("Sen yaza bilersen mi? Men hastamen.", 0),
     ("Altı at keldi.", 0),
     ("Yapıq qapalı qapı.", 0),
 ]
-SELF_TEST_WARN = [("Bu yerde çekmek bolmez.", 1), ("Balalar oynamaqdaler.", 1), ("Eger bolseñ, kel.", 1),
+SELF_TEST_WARN = [("Sözüñni kördim.", 2), ("Sözüñnü kördüm, üyüñ (eviñ) güzel.", 0), ("Bu yerde çekmek bolmez.", 1), ("Balalar oynamaqdaler.", 1), ("Eger bolseñ, kel.", 1),
                   ("Balalar oynamaqdalar, biz baqacaqmiz, olar keterler, sen hastasen.", 0)]
 SELF_TEST_UNKNOWN = ("Anam fabrikada işlemekde, prezident kitaphanağa keldi.", ["fabrikada"])
 

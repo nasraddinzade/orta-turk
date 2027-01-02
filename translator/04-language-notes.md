@@ -12,7 +12,7 @@
 
 Сначала проверь.
 
-- Окончание -ını, -ini значит и «его», и «твой». yerini biliyorum «знаю твоё место» или «его место». Смотри, к кому обращаются. Твой это -ıñnı, его это -ını.
+- Окончание -ını, -ini и -dığını, -diğini значит и «его», и «твой». Если в той же фразе обращаются к «ты», обе формы значат «твой». Ne dediğini duymadım, tekrar eder misin? это Ne söylegeniñni eşitmedim, yene söyley bilersen mi?
 - film izlemek, filme bakmak это film (kino) körmek.
 - Aorist -ir в обещании это будущее -acaq.
 - kez, kere, defa это defa (marta). ilaç это derman (darı).
@@ -119,7 +119,7 @@
 
 - yaz это ВЕСНА, в Orta Türk bahar. yay это ЛЕТО, в Orta Türk yaz. payız это küz.
 - sabah это «завтра», erteñ (yarın). «Утром» это səhər, tañ (sabah).
-- Окончание -ını, -ini значит и «его», и «твой». Твой это -ıñnı, его это -ını.
+- Окончание -ını, -ini и -dığını, -diyini значит и «его», и «твой». Если в той же фразе обращаются к «ты», обе формы значат «твой». Nə dediyini eşitmədim, təkrar edə bilərsən? это Ne söylegeniñni eşitmedim, yene söyley bilersen mi?
 - təzə это yañı. baba это büyük ata (dede). bağça «детский сад».
 
 Письмо латинское. Буквы ə и x в Orta Türk не используются.
@@ -211,7 +211,7 @@
 
 Сначала проверь.
 
-- ata это ДЕД по отцу, в Orta Türk büyük ata (dede). Отец это kaka, в Orta Türk ata.
+- ata это ДЕД по отцу. Atam geldi «пришёл мой дед» это Büyük atam (dedem) keldi, а не Atam keldi. Отец это kaka, в Orta Türk ata.
 - gelmänkä это -mazdan evvel. -er, -ar у туркмен часто будущее, тогда -acaq.
 - täze это yañı. tomus это yaz «лето», ýaz это bahar «весна».
 - Названия мест с g в начале это q. Garagum это Qaraqum.
@@ -314,6 +314,7 @@
 
 Сначала проверь.
 
+- shuning uchun это «поэтому», onıñ üçün. chunki это «потому что», sebebi (çünki). Не перепутай причину и следствие.
 - kecha это «вчера», dün (keçe). «Ночь» это tun, kece (tün).
 - narx это baha (fiyat), а qimmat это «дорогой».
 - sabzi это «морковь», sebzi (havuç). sabzavot «овощи» это sebze.
@@ -510,7 +511,7 @@
 
 Сначала проверь.
 
-- ата это ДЕД, в Orta Türk büyük ata (dede). Отец это әке, в Orta Türk ata.
+- ата это ДЕД. Атам келді «пришёл мой дед» это Büyük atam (dedem) keldi, а не Atam keldi. Отец это әке, в Orta Türk ata.
 - -майды, -мейді это настоящее «не делает», а не прошедшее. істемейді «не работает» это işlememekde. Прошедшее это істемеді.
 - келгенше с мгновенным действием это -mazdan evvel.
 - ештеңе етпейді это zararı yoq. бәрі это hemme.
@@ -734,7 +735,7 @@
 - ит это МЯСО, et. эт это СОБАКА, it (köpek).
 - күл это ОЗЕРО, köl. көл это ЗОЛА, kül. ун «десять» это on, он «мука» это un.
 - бир- это ДАВАТЬ, ber-. бер это ОДИН, bir.
-- бабай это büyük ata (dede), әби это büyük ana (nene), абый это büyük qardaş (ağa), энем это kiçik qardaş (ini).
+- бабай это büyük ata (dede), әби это büyük ana (nene), абый это büyük qardaş (ağa), эне это МЛАДШИЙ БРАТ, энем это kiçik qardaşım (inim), а не «мама». Мама это әни.
 - килгәнче с мгновенным действием это -mazdan evvel.
 - -ми в конце это «не делает». эшләми это işlememekde.
 
@@ -1047,7 +1048,7 @@
 Сначала проверь.
 
 - -maydı, -meydi это настоящее «не делает», а не прошедшее. islemeydi «не работает» это işlememekde. Прошедшее это islemedi.
-- ata это ДЕД, büyük ata (dede). áke это ata.
+- ata это ДЕД. Atam keldi «пришёл мой дед» это Büyük atam (dedem) keldi, а не Atam keldi. Отец это áke, в Orta Türk ata.
 - kelgenshe с мгновенным действием это -mazdan evvel.
 
 Обращайся как с казахским. Буквы латиницы. á это e, ó это ö, ú это ü, ı это ı, ń это ñ, ǵ это ğ, x это h, w это v или ğ (taw это tağ). j в начале тюркского корня это y (jol это yol). sh на месте общего ç (úsh это üç), s на месте общего ş (bas это baş). kelip atır это kelmekde. keledi это keler или kelecek по смыслу. emes это degil (emes). menen это ile. hám это ve. qayda это ne yerde. qashan это ne vaqıt.
@@ -1057,7 +1058,7 @@
 Сначала проверь.
 
 - -майды, -мейди это настоящее «не делает», а не прошедшее. ислемейди это işlememekde.
-- атай это ДЕД, büyük ata (dede). эртенъ это УТРО, tañ (sabah). «Завтра» это танъла, erteñ (yarın).
+- атай это ДЕД. Атайым келди это Büyük atam (dedem) keldi, а не Atam keldi. эртенъ это УТРО, tañ (sabah). «Завтра» это танъла, erteñ (yarın).
 - келгенше с мгновенным действием это -mazdan evvel.
 
 Обращайся как с казахским, но начальное й уже совпадает с y (йол это yol). Буквы. оь, уь, аь это ö, ü, e. нъ это ñ. къ, гъ это q, ğ. ш на месте общего ç (уьш это üç), с на месте общего ş (бас это baş). келеди это keler или kelecek. келип турады это kelmekde. келеек это kelecek. тувыл это degil (emes). мен, ман (с кем) это ile. эм это ve. кайда, кашан это ne yerde, ne vaqıt.

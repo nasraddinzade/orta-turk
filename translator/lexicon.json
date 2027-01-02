@@ -2,7 +2,7 @@
  "meta": {
   "language": "Orta Türk",
   "version": "0.2",
-  "count": 652,
+  "count": 661,
   "pair_rule": {
    "always": "запасное слово в скобках каждый раз",
    "first": "запасное слово в скобках при первом появлении в тексте"
@@ -5875,6 +5875,87 @@
    "spare": "afv etiñiz",
    "pair": "first",
    "section": "наречия и разговорное",
+   "note": ""
+  },
+  {
+   "meaning_ru": "пробовать",
+   "meaning_en": "",
+   "word": "sına-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "sina-, сына-, sına-"
+  },
+  {
+   "meaning_ru": "звать, вызывать",
+   "meaning_en": "",
+   "word": "çaqır-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "çağır-, chaqir-, шақыр-"
+  },
+  {
+   "meaning_ru": "узнавать, признавать",
+   "meaning_en": "",
+   "word": "tanı-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "строить",
+   "meaning_en": "",
+   "word": "qur-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "kur-, qur-, құр-"
+  },
+  {
+   "meaning_ru": "цвести",
+   "meaning_en": "",
+   "word": "çiçek aç-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "картина, снимок",
+   "meaning_en": "",
+   "word": "resim",
+   "spare": "suret",
+   "pair": "first",
+   "section": "понятия",
+   "note": "resmiñni. rasm, rəsm, рәсем, сурет"
+  },
+  {
+   "meaning_ru": "капля",
+   "meaning_en": "",
+   "word": "tamçı",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "tomchi, тамшы, damcı"
+  },
+  {
+   "meaning_ru": "поэтому",
+   "meaning_en": "",
+   "word": "onıñ üçün",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "shuning uchun, сондықтан, bu yüzden"
+  },
+  {
+   "meaning_ru": "внутрь",
+   "meaning_en": "",
+   "word": "içine",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
    "note": ""
   }
  ]

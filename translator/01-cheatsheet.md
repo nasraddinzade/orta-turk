@@ -63,9 +63,9 @@ at-lar, at-ım. qol-lar, qol-um. ev-ler, ev-im. köz-ler, köz-üm.
 | ваш | kitabıñız | kitabıñıznı | kitabıñıznıñ | kitabıñıza | kitabıñızda | kitabıñızdan |
 | их | kitapları | kitaplarını | kitaplarınıñ | kitaplarına | kitaplarında | kitaplarından |
 
-То же после гласной. söz, sözüñ, sözüñni. ata, atañ, atañnı, atası, atasını.
+Гармония та же. söz, sözüm, sözüñ, sözüñnü, sözüne. üy, üyüñ, üyüñnü. hat, hatıñ, hatıñnı. После гласной ata, atañ, atañnı, atası, atasını.
 
-Различай. sözüñni «твоё слово», sözüni «его слово». Турецкое -ini и азербайджанское -ini значат и «твой», и «его». Смотри по смыслу. Если в вопросе обращаются к «ты», это «твой».
+Различай. sözüñnü «твоё слово», sözünü «его слово». Турецкое -ini и азербайджанское -ini значат и «твой», и «его». Смотри по смыслу. Если в вопросе обращаются к «ты», это «твой».
 
 То же с глаголом на -ğan. Субъект стоит в родительном, seniñ, а не sen.
 
@@ -163,7 +163,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 | Давайте | -ayıq | keleyik |
 | Давай я | -ayın | keleyin |
 | Если | -sa | kelsem, kelseñ, kelse, kelsek, kelseñiz, kelseler |
-| Мочь, уметь | -a bil- | kele bilermen, oquy bilermen, kele bilmezmen |
+| Мочь, уметь | -a bil- | kele bilermen, kele bilersen, oquy bilermen, kele bilmezmen |
 | Должен | инфинитив и kerek, лицо в дательном | Maña ketmek kerek |
 | Хотеть | инфинитив и tile- | Men ketmek tilermen |
 | Говорят, якобы | emiş после сказуемого | O keldi emiş |
@@ -253,6 +253,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | kil-, min, ber (татарские гласные) | меньшинство | kel-, men, bir |
 | bola, yomon, ko‘z (узбекские гласные) | меньшинство | bala, yaman, köz |
 | kitabıñı, yaşağanıñı, yaşadıñıñı | таких форм нет | kitabıñnı, yaşağanıñnı |
+| bilesen, kelesen, qaytarbız | пропущено -r или взято чужое окончание | bilersen, kelersen, qaytarmiz |
 | ketti, tuttı | первый согласный окончания не меняется | ketdi, tutdı |
 | bizim, sizim | | bizniñ, sizniñ |
 | dava в значении «лекарство» | турок читает «судебный иск» | derman (darı) |
