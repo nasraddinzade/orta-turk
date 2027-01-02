@@ -117,10 +117,11 @@
 
 Сначала проверь.
 
+- baba это ДЕД. Babam gəldi «пришёл мой дед» это Büyük atam (dedem) keldi, а не Atam keldi. Отец это ata.
 - yaz это ВЕСНА, в Orta Türk bahar. yay это ЛЕТО, в Orta Türk yaz. payız это küz.
 - sabah это «завтра», erteñ (yarın). «Утром» это səhər, tañ (sabah).
 - Окончание -ını, -ini и -dığını, -diyini значит и «его», и «твой». Если в той же фразе обращаются к «ты», обе формы значат «твой». Nə dediyini eşitmədim, təkrar edə bilərsən? это Ne söylegeniñni eşitmedim, yene söyley bilersen mi?
-- təzə это yañı. baba это büyük ata (dede). bağça «детский сад».
+- təzə это yañı. bağça «детский сад».
 
 Письмо латинское. Буквы ə и x в Orta Türk не используются.
 
@@ -314,6 +315,7 @@
 
 Сначала проверь.
 
+- При переводе на узбекский kece (tün) это tun «ночь», а не kecha. kecha это «вчера», dün (keçe).
 - shuning uchun это «поэтому», onıñ üçün. chunki это «потому что», sebebi (çünki). Не перепутай причину и следствие.
 - kecha это «вчера», dün (keçe). «Ночь» это tun, kece (tün).
 - narx это baha (fiyat), а qimmat это «дорогой».
@@ -731,11 +733,12 @@
 
 Сначала проверь.
 
+- эне это МЛАДШИЙ БРАТ. Энем укый «мой младший брат учится» это Kiçik qardaşım (inim) oqumaqda, а не Anam. Мама это әни, әнием.
 - яз это ВЕСНА, в Orta Türk bahar. җәй это ЛЕТО, в Orta Türk yaz.
 - ит это МЯСО, et. эт это СОБАКА, it (köpek).
 - күл это ОЗЕРО, köl. көл это ЗОЛА, kül. ун «десять» это on, он «мука» это un.
 - бир- это ДАВАТЬ, ber-. бер это ОДИН, bir.
-- бабай это büyük ata (dede), әби это büyük ana (nene), абый это büyük qardaş (ağa), эне это МЛАДШИЙ БРАТ, энем это kiçik qardaşım (inim), а не «мама». Мама это әни.
+- бабай это büyük ata (dede), әби это büyük ana (nene), абый это büyük qardaş (ağa),
 - килгәнче с мгновенным действием это -mazdan evvel.
 - -ми в конце это «не делает». эшләми это işlememekde.
 

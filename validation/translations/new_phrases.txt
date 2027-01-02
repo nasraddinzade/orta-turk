@@ -1,0 +1,109 @@
+trn1|Dedem bu evi kendi elleriyle yaptı.
+trn2|Kapının anahtarını kaybettim, pencereden girdim.
+trn3|Doktor bana sigara içmemem gerektiğini söyledi.
+trn4|Fiyatlar her ay artıyor.
+azn1|Yayda dənizə gedəcəyik, yazda isə bağda işləyəcəyik.
+azn2|Sənin kitabını masanın üstündə gördüm.
+azn3|Həkim mənə dərman yazdı.
+azn4|Nənəm çox yaxşı plov bişirir.
+tkn1|Kakam bilen atam bazara gitdiler.
+tkn2|Ýazda güller açylýar.
+tkn3|Seniň pikiriňi bilmek isleýärin.
+tkn4|Awtobus gelmänkä dükana girdim.
+uzn1|Buvim kasal, shuning uchun shifokorni chaqirdik.
+uzn2|Kecha tunda zilzila boʻldi.
+uzn3|Sening rasmingni koʻrdim.
+uzn4|Hechqisi yoʻq, yana urinib koʻramiz.
+kkn1|Атам мен әжем ауылда тұрады.
+kkn2|Ол етті жемейді.
+kkn3|Сенің хатыңды кеше алдым.
+kkn4|Автобус келгенше кітап оқып отырдым.
+kyn1|Апам жайында бакта иштейт.
+kyn2|Ал орусча сүйлөбөйт.
+kyn3|Сенин үйүңдү таба албадым.
+kyn4|Чоң атам согушта болгон.
+ttn1|Бабай балык тота, әби аш пешерә.
+ttn2|Җәй көне авылга кайтабыз.
+ttn3|Синең хатыңны укыдым.
+ttn4|Ул мин килгәнче китте.
+ban1|Олатайым һуғышта булған.
+ban2|Яҙын ҡар ирей.
+ban3|Һинең фекереңде беләм.
+ban4|Ишекте асып, өйгә инде.
+ugn1|بوۋام ھەر كۈنى بازارغا بارىدۇ.
+ugn2|سېنىڭ سوئالىڭنى چۈشەندىم.
+ugn3|ئىشىكنى ئاچ.
+ugn4|باھالار ئۆسۈپ كەتتى.
+crhn1|Qartbabam köyde yaşay.
+crhn2|Seniñ sesiñni eşittim.
+crhn3|O et aşamay.
+crhn4|O men kelmezden evel ketti.
+kumn1|Уллу атам юртда яшай.
+kumn2|Яйда денгизге баражакъбыз.
+kumn3|Мен сени китабынгны охудум.
+kumn4|Тюкенге барып, экмек алдым.
+gagn1|Dädum küüdä yaşêêr.
+gagn2|Bän senin kiyadını okudum.
+gagn3|O et imeer.
+gagn4|İlkyazın aaçlar çiçek açêr.
+kaan1|Atam urısta bolǵan.
+kaan2|Ol et jemeydi.
+kaan3|Seniń xatıńdı oqıdım.
+kaan4|Avtobus kelmesten burın dúkanǵa kirdim.
+nogn1|Атайым авылда яшайды.
+nogn2|Ол эт емейди.
+nogn3|Сенинъ китабынъды окыдым.
+nogn4|Эртенъ шай ишемен.
+krcn1|Ол эт ашамайды.
+krcn2|Мен сени китабынгы окъудум.
+krcn3|Джайда тенгизге барлыкъбыз.
+krcn4|Тамбла эртден келирме.
+trx1|Nerede çalıştığını bilmiyorum, bana söyler misin?
+trx2|Amcam hasta, bu yüzden bugün gelmedi.
+trx3|Kışın bu köyde yollar kapanıyor.
+azx1|Hansı məktəbdə oxuduğunu unutdum, bir də deyə bilərsən?
+azx2|Babam yayda kənddə yaşayır.
+azx3|Bu kitabı kim yazıb?
+tkx1|Atam bize erteki aýdyp berýärdi.
+tkx2|Sen haçan gelersiň?
+tkx3|Gapyny açyň, myhman geldi.
+uzx1|Yomgʻir yogʻdi, shuning uchun oʻyin toʻxtadi.
+uzx2|Sen qayerda ishlaysan?
+uzx3|Bobom menga kitob sovgʻa qildi.
+ugx1|بالىلار باغچىدا ئويناۋاتىدۇ.
+ugx2|سەن قاچان كېلىسەن؟
+ugx3|مېنىڭ ئۆيۈم چوڭ ئەمەس.
+kkx1|Атам маған ертегі айтып беретін.
+kkx2|Сен қайда жұмыс істейсің?
+kkx3|Дүкен жабық, ертең келеміз.
+kyx1|Апам нан жаап жатат.
+kyx2|Сенин атың ким?
+kyx3|Жайында көлгө барабыз.
+ttx1|Энем мәктәптә укый.
+ttx2|Әнием мине көтә.
+ttx3|Яз көне кар эри.
+bax1|Ҡустым уҡытыусы булырға теләй.
+bax2|Йәй көнө эҫе.
+bax3|Мин һине күрмәнем.
+crhx1|Babam işke ketti.
+crhx2|Bu suv suvuq degil.
+crhx3|Sen ne vaqıt kelesiñ?
+kumx1|Яшлар мектепге бара.
+kumx2|Сени атынг недир?
+kumx3|Къыш сувукъ болду.
+gagx1|Bobam işä gitti.
+gagx2|Uşaklar bayırda oynêêrlar.
+gagx3|Senin adın nesoy?
+kaax1|Atam maǵan kitap berdi.
+kaax2|Kitaptı oqımadım.
+kaax3|Biz qalada jasaymız.
+nogx1|Атайым эртеги айтады.
+nogx2|Сен кайда барасынъ?
+nogx3|Кар явады.
+krcx1|Аммам манга джомакъ айтды.
+krcx2|Сени атынг къалайды?
+krcx3|Эртден сууукъ эди.
+ot9|Men büyük atamnı (dedemni) bek severmen.
+ot10|Bahalar (fiyatlar) her ay artmaqda.
+ot11|Seniñ hatıñnı (mektubuñnu) dün (keçe) aldım.
+ot12|Bahar keldi, bağda (bağçada) ağaçlar çiçek açmaqda.

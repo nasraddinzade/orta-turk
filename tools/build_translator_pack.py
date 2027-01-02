@@ -26,6 +26,10 @@ LANGS = {
 BASE = {"gag": ["Турецкий"], "kaa": ["Казахский"], "nog": ["Казахский"], "ba": ["Татарский"]}
 
 
+READ_ONLY = ("Следующий раздел про соседний язык. Он нужен только чтобы понять исходный текст. "
+             "При переводе НА нужный язык его буквы, слова и окончания не брать.\n\n")
+
+
 def rows(name):
     with open(ROOT / "language" / name, encoding="utf8") as f:
         return list(csv.DictReader(f))
@@ -108,7 +112,7 @@ def main():
     for code, name in LANGS.items():
         n = [notes[name]] + [notes[b] for b in BASE.get(code, [])]
         chunks = [read("00-instructions.md"), read("01-cheatsheet.md"), lexicon, read("02-word-building.md"), corr,
-                  "# Заметки по языку\n\n" + notes_lead.split("\n", 1)[1].strip() + "\n\n" + "\n\n".join(n)]
+                  "# Заметки по языку\n\n" + notes_lead.split("\n", 1)[1].strip() + "\n\n" + "\n\n".join([n[0]] + [READ_ONLY + x for x in n[1:]])]
         if name in small:
             chunks.append("# Образцы на этом языке\n\n" + small_lead.split("\n", 1)[1].strip() + "\n\n" + small[name])
         chunks.append(read("05-examples.md"))

@@ -2,7 +2,7 @@
  "meta": {
   "language": "Orta Türk",
   "version": "0.2",
-  "count": 661,
+  "count": 664,
   "pair_rule": {
    "always": "запасное слово в скобках каждый раз",
    "first": "запасное слово в скобках при первом появлении в тексте"
@@ -5957,6 +5957,33 @@
    "pair": "",
    "section": "служебные",
    "note": ""
+  },
+  {
+   "meaning_ru": "дядя",
+   "meaning_en": "",
+   "word": "ata qardaşı",
+   "spare": "",
+   "pair": "",
+   "section": "семья",
+   "note": "[сост] amca, əmi, amaki, аға расходятся. Брат матери ana qardaşı"
+  },
+  {
+   "meaning_ru": "тётя",
+   "meaning_en": "",
+   "word": "ata qız qardaşı",
+   "spare": "",
+   "pair": "",
+   "section": "семья",
+   "note": "[сост] сестра матери ana qız qardaşı"
+  },
+  {
+   "meaning_ru": "сказка",
+   "meaning_en": "",
+   "word": "ertegi",
+   "spare": "masal",
+   "pair": "first",
+   "section": "понятия",
+   "note": "ertak, ертегі, erteki, әкият"
   }
  ]
 }
