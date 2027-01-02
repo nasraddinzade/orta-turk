@@ -56,7 +56,7 @@ FORBIDDEN = [
     (r"^(ama|lakin|biraq|biroq|emma)$", "amma", "местный облик"),
     (r"^(evet|hayır|beli|iye|äye|ooba)$", "he, yoq", "местное слово"),
     (r"^(ol|ul|u|al)$", "o", "местоимение «он» пишется o"),
-    (r"^(ular|alar|onlar)\w*$", "olar", "местоимение «они» пишется olar"),
+    (r"^(ular\w*|alar(nı|ğa|da|dan)\w*|onlar\w*)$", "olar", "местоимение «они» пишется olar"),
     (r"^(dil|dağ|diş|dört|göz|gel\w*|gün|gör\w*|git\w*|gece)$", "til, tağ, tiş, tört, köz, kel-, kün, kör-, ket-, kece",
      "огузское озвончение начала слова"),
     (r"^(jol|jıl|jer|jaqsı|joq|jaña|bas|tas|bes|üş)$", "yol, yıl, yer, yahşı, yoq, yañı, baş, taş, beş, üç", "казахский облик"),

@@ -10,7 +10,7 @@
 
 ## Турецкий
 
-Сначала проверь.
+Сначала проверь. Vurdu про оружие это atıp öldürdi или atdı, про удар urdu. Bulunan «имеющий» это bolğan или суффикс -lı, одиночное bar перед существительным не ставят. Alacağıdır, yapacağıdır «это решит он» это обычное будущее alacaq, qılacaq с подлежащим в именительном. Arama это izlev, kurtarma это qutqaruv. Hemen это derhal.
 
 - Окончание -ını, -ini и -dığını, -diğini значит и «его», и «твой». Если в той же фразе обращаются к «ты», обе формы значат «твой». Ne dediğini duymadım, tekrar eder misin? это Ne söylegeniñni eşitmedim, yene söyley bilersen mi?
 - film izlemek, filme bakmak это film (kino) körmek.
@@ -115,7 +115,7 @@
 
 ## Азербайджанский
 
-Сначала проверь.
+Сначала проверь. Əri, arvadı, anası это «её муж, его жена, его мать», окончание принадлежности обязательно: eri (qocası), hatunı, anası. Məyus это ümitsiz.
 
 - hava gəmisi это воздушное судно, uçaq (samolyot), а не корабль. cərimə это ceza.
 - baba это ДЕД. Babam gəldi «пришёл мой дед» это Büyük atam (dedem) keldi, а не Atam keldi. Отец это ata.
@@ -314,7 +314,7 @@
 
 ## Узбекский
 
-Сначала проверь.
+Сначала проверь. Kurashmoq это küreş-, не uruş-. Sotib olmoq это satıp al-. Inobatga olmoq это hesaba al-. Dargumon это şübheli.
 
 - jim это «тихо», tınç.
 - -adi, -ydi это НАСТОЯЩЕЕ. ishlaydi «работает» это işlemekde, а не işledi. Прошедшее это ishladi, oʻqidi.
@@ -514,7 +514,7 @@
 
 ## Казахский
 
-Сначала проверь.
+Сначала проверь. Атып тастады это «застрелил», atıp öldürdi. Көңіл айту это «соболезновать», qayğını bölüş-. Ретінде это sıfatında.
 
 - келген жоқ это «не пришёл», kelmegen. далада это «на улице», tışarıda. ертең «завтра», таңертең «утром» tañda (sabahda).
 - ата это ДЕД. Атам келді «пришёл мой дед» это Büyük atam (dedem) keldi, а не Atam keldi. Отец это әке, в Orta Türk ata.

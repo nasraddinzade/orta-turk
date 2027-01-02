@@ -13,13 +13,20 @@ from check_text import check, fix, load_stems, low
 ROOT = Path(__file__).resolve().parent.parent
 
 NEG = {  # отрицание в исходном языке
-    "tr": r"\w+(m[ae]|m[ıiuü])(yor\w*|dı\w*|di\w*|dü\w*|du\w*|y[ae]c\w*|mış\w*|miş\w*|z|zlar|zler|y[ae]n|dan|den|k|m[ae]k)\b|\bdeğil\w*|\byok\b",
-    "az": r"\w+m(ır|ir|ur|ür)\w*|\w+m[aə](dı|di|yı|yi|z|yac|yəc|mış|miş|yan|yən|dan|dən|k|q)\w*|\bdeyil\w*|\byox\b",
+    "tr": r"\w+(m[ae]|m[ıiuü])(yor\w*|dı\w*|di\w*|dü\w*|du\w*|y[ae]c\w*|mış\w*|miş\w*|z|zlar|zler|y[ae]n|dan|den)\b|\bdeğil\w*|\byok\b",
+    "az": r"\w+m(ır|ir|ur|ür)\w*|\w+m[aə](dı|di|yı|yi|z|yac|yəc|mış|miş|yan|yən|dan|dən)\w*|\bdeyil\w*|\byox\b",
     "tk": r"\w+m(aý|eý|ad|ed|an|än|ez|az)\w*|\bdäl\b|\býok\b|\w+ok\b", "uz": r"\w+ma(y|d|g|s|ng|yd)\w*|\bemas\w*|\byoʻq\b|\byo['’‘]q\b",
     "kk": r"\w+[мбп][ае](й|д|ст|с\b|ған|ген|у)\w*|\bемес\w*|\bжоқ\w*", "ky": r"\w+[бп][аеоө](й|д|ст|с\b|ган|ген|гон|гөн)\w*|\bэмес\w*|\bжок\w*",
     "tt": r"\w+м[аәы](д|й|с|г|м)\w*|\w+ми\b|\bтүгел\w*|\bюк\b", "ba": r"\w+м[аә](н|й|ҫ|ғ|г|ҙ)\w*|\bтүгел\w*|\bюҡ\b",
     "ug": r"\S+(مى|ماي|مەي|مە|ما)(د|ۋ|غ|گ|ي|س)\S*|ئەمەس|يوق"}
-NEG_OT = r"\w+m[ae](dı|di|du|dü|y|z|ğan|gen|maqda|mekde)\w*|\b(?!alma\b|kime\b)\w+m[ae]\b|\bdegil\w*|\byoq\b|\bhiç\b|\w+s[ıiuü]z\b"
+NEG_OT = r"\bdegil\w*|\byoq\b|\bhiç\b"
+NEG_VERB = re.compile(r"^(\w+?)m[ae](dı|di|du|dü|y|z|ğan|gen|maqda|mekde|$)")
+WITHOUT = {"tr": r"s[ıiuü]z", "az": r"s[ıiuü]z", "tk": r"s[yiuü]z", "uz": r"siz", "kk": r"с[ыі]з", "ky": r"с[ыиуү]з", "tt": r"с[ыe]з", "ba": r"һ[ыеоө]ҙ"}
+
+
+def negated(t, stems):
+    """Отрицание видно по отдельному слову или по -ma у глагола из словаря."""
+    return bool(re.search(NEG_OT, t)) or any((m := NEG_VERB.match(w)) and m.group(1) in stems for w in re.findall(r"\w+", t) if w not in ("amma", "alma", "kime", "yeme"))
 TRAPS = {
     "ky": [(r"эртең менен", "tañda", "эртең менен это «утром», tañda (sabahda), а не «завтра»"), (r"\bапа\w*", "ana", "апа это мать"), (r"\bжаз(да|ында|ы)?\b", "bahar", "жаз это весна"), (r"\bжай(да|ында)\b", "yaz", "жай это лето")],
     "kk": [(r"таңертең", "tañ", "это «утром»"), (r"\bата(м|сы|ң|лар)?\b", "büyük ata", "ата это дед"), (r"далада|сыртта", "tışarı", "это «на улице»"), (r"жартас\w*", "taş", "жартас это скала, камень")],
@@ -29,6 +36,11 @@ TRAPS = {
     "ba": [(r"\bяр(ы|ҙар|ында)\w*", "yaqa", "яр это берег"), (r"ялыу\w*", "şikayet", "ялыу это жалоба"), (r"\bапай\w*", "apa", "апай это сестра или тётя"), (r"ғәҙәттә", "adette", "это «обычно»")],
     "uz": [(r"shuning uchun", "onıñ üçün", "это «поэтому», а не «потому что»"), (r"\bkecha\b", "dün", "kecha это «вчера»"), (r"hechqisi yo", "zararı yoq", "это «ничего страшного»")],
     "tr": [(r"bu yüzden", "onıñ üçün", "это «поэтому»"), (r"\bbaba\w*", "ata", "baba это отец")], "ug": [(r"مېھمان", "mihman", "гостю нужна пара qonaq (mihman)")]}
+
+
+STYLE = [(r"\bolaraq\b", "olaraq понятно только огузам. «В качестве» это sıfatında"), (r"\bsebebiyle\b", "sebebiyle турецкая форма. Писать üçün или sebebinden"),
+         (r"\bdeyip ayt(dı|maqda|ar)", "«deyip aytdı» можно короче, dedi"), (r"(?<!degil )\bbar (?!edi|bol|ma\b|mı\b|mi\b)[a-zçğşüöıñ]{3,}", "bar перед существительным не ставят. «Имеющий» это -lı или bolğan"),
+         (r"\w+m[ae]s[ıi](nı|ni|na|ne)?\b(?<!meselesi)", "имя на -ması, -mesi турецкое. Писать -ğanı или -maq")]
 
 
 def gloss(lang):
@@ -43,11 +55,15 @@ def review(lang, src, ot, stems=None):
     stems = stems or load_stems(); out = []
     s, t = src.lower().replace("’", "'").replace("ʻ", "'"), low(ot)
     e, w, u = check(ot, stems)
-    out += [f"{x[1]}: {x[2]}" for x in e] + [f"{x[1]}: {x[2]}" for x in w]
+    names = {x for x in re.findall(r"(?<=\s)[A-ZÇĞŞÜÖİIÑ]\w+", ot) if not any(low(x).startswith(z) for z in stems if len(z) > 3)}
+    skip = lambda x: x[1] in names and "алфавита" not in x[2]
+    out += [f"{x[1]}: {x[2]}" for x in e if not skip(x)] + [f"{x[1]}: {x[2]}" for x in w if not skip(x)]
+    for rx, msg in STYLE:
+        if re.search(rx, t): out.append(msg)
     if lang in NEG:
-        a, b = bool(re.search(NEG[lang], s)), bool(re.search(NEG_OT, t))
+        a, b = bool(re.search(NEG[lang], s.replace("әңгәмә", "")) or re.search(WITHOUT[lang], s) if lang in WITHOUT else re.search(NEG[lang], s)), negated(t, stems)
         if a and not b: out.append("в исходной фразе есть отрицание, в переводе его нет. Проверь -ma, degil (emes), yoq")
-        if b and not a: out.append("в переводе есть отрицание, которого не видно в исходной фразе. Проверь")
+        if b and not a and not re.search(r"s[ıiuü]z", t): out.append("в переводе есть отрицание, которого не видно в исходной фразе. Проверь")
     na, nb = re.findall(r"\d+", src), re.findall(r"\d+", ot)
     WORDS = dict(zip("1 2 3 4 5 6 7 8 9 10 20".split(), "bir iki üç tört beş altı yedi sekiz toquz on yigirmi".split()))
     na = [n for n in na if not (n not in nb and n in WORDS and WORDS[n] in t)]
@@ -61,11 +77,16 @@ def review(lang, src, ot, stems=None):
         if len(key) < 4: continue
         for tok in toks:
             if tok == key or tok.startswith(key) and len(tok) - len(key) <= 6:
+                if not verb and re.search(r"(m[ae]k?|m[ae]s[ıi]|maq|mək|ma|moq)$", tok): continue
+                if g["Orta Türk"].startswith("-ma"): break
                 alts = [low(x.strip("-?")) for x in (g["Orta Türk"], g["запасное"]) if x]
                 alts = [a[:-1] if a[-1] in "pqkt" and len(a) > 3 else a for a in alts]
                 if alts and not any(a in t for a in alts) and g["значение"] not in seen:
                     seen.add(g["значение"]); out.append(f"{tok} это «{g['значение']}», в словаре {g['Orta Türk']}" + (f" ({g['запасное']})" if g["запасное"] else ""))
                 break
+    if len(re.findall(r"\w{3,}", s)) >= 6 and len(re.findall(r"\w{3,}", re.sub(r"\([^)]*\)", "", t))) < 0.6 * len(re.findall(r"\w{3,}", s)):
+        out.append("перевод заметно короче исходной фразы. Проверь, не пропущены ли слова")
+    u = [x for x in u if not (x[0].isupper() and x[:4].lower() in s)]
     if u: out.append("слова не из словаря: " + ", ".join(u))
     return list(dict.fromkeys(out))
 

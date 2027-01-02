@@ -2,7 +2,7 @@
  "meta": {
   "language": "Orta Türk",
   "version": "0.2",
-  "count": 1073,
+  "count": 1095,
   "pair_rule": {
    "always": "запасное слово в скобках каждый раз",
    "first": "запасное слово в скобках при первом появлении в тексте"
@@ -9665,6 +9665,204 @@
    "pair": "first",
    "section": "по корпусу",
    "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "водитель",
+   "meaning_en": "",
+   "word": "sürücü",
+   "spare": "haydavçı",
+   "pair": "first",
+   "section": "общество",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "канцлер",
+   "meaning_en": "",
+   "word": "kansler",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "казна, казначейство",
+   "meaning_en": "",
+   "word": "hazine",
+   "spare": "qazna",
+   "pair": "first",
+   "section": "экономика",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "соболезнование, выражать соболезнования",
+   "meaning_en": "",
+   "word": "qayğını bölüş-",
+   "spare": "başsağlığı ber-",
+   "pair": "first",
+   "section": "общество",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "секунда",
+   "meaning_en": "",
+   "word": "saniye",
+   "spare": "sekund",
+   "pair": "first",
+   "section": "время",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "интерес, внимание к чему-то",
+   "meaning_en": "",
+   "word": "meraq",
+   "spare": "qızıqlıq",
+   "pair": "first",
+   "section": "понятия",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "разочарованный",
+   "meaning_en": "",
+   "word": "ümitsiz",
+   "spare": "köñlü qalğan",
+   "pair": "first",
+   "section": "признаки",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "поиск",
+   "meaning_en": "",
+   "word": "izlev",
+   "spare": "arama",
+   "pair": "first",
+   "section": "понятия",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "спасение",
+   "meaning_en": "",
+   "word": "qutqaruv",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "танец",
+   "meaning_en": "",
+   "word": "raqs",
+   "spare": "biy",
+   "pair": "first",
+   "section": "понятия",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "в качестве",
+   "meaning_en": "",
+   "word": "sıfatında",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "следовать правилу, выполнять",
+   "meaning_en": "",
+   "word": "amel et-",
+   "spare": "uy-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "сомнительный",
+   "meaning_en": "",
+   "word": "şübheli",
+   "spare": "",
+   "pair": "",
+   "section": "признаки",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "возобновляемый",
+   "meaning_en": "",
+   "word": "yañılanuvçı",
+   "spare": "",
+   "pair": "",
+   "section": "признаки",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "камин",
+   "meaning_en": "",
+   "word": "kamin",
+   "spare": "",
+   "pair": "",
+   "section": "дом и вещи",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "образование",
+   "meaning_en": "",
+   "word": "tahsil",
+   "spare": "bilim",
+   "pair": "first",
+   "section": "общество",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "голый",
+   "meaning_en": "",
+   "word": "yalañaç",
+   "spare": "çıplaq",
+   "pair": "first",
+   "section": "признаки",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "очарование, привлекательность",
+   "meaning_en": "",
+   "word": "cazibe",
+   "spare": "güzellik",
+   "pair": "first",
+   "section": "понятия",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "серия",
+   "meaning_en": "",
+   "word": "seriya",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "департамент",
+   "meaning_en": "",
+   "word": "departament",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "формула",
+   "meaning_en": "",
+   "word": "formula",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "подвергнуться, попасть (в аварию)",
+   "meaning_en": "",
+   "word": "uğra-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "tr, az uğra-, uz uchra-, tt очра-"
   }
  ]
 }
