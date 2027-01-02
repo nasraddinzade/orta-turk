@@ -67,7 +67,7 @@
 | çünkü | sebebi (çünki) |
 | şimdi, şu an | endi |
 | çok (много) | köp (çoq) |
-| çok (очень) | çoq (bek) |
+| çok (очень) | köp (çoq) |
 | nerede, nereye, nereden | ne yerde, ne yerge, ne yerden |
 | ne zaman | ne vaqıt |
 | neden, niçin, niye | ne üçün |
@@ -115,7 +115,7 @@
 
 ## Азербайджанский
 
-Сначала проверь. По отзыву живого азербайджанца bar, bek и tağı без запасного слова не узнаются. Пиши bar (var), çoq (bek), tağı (daha). Əri, arvadı, anası это «её муж, его жена, его мать», окончание принадлежности обязательно: eri (qocası), hatunı, anası. Məyus это ümitsiz.
+Сначала проверь. По отзыву живого азербайджанца bar и tağı без запасного слова не узнаются. Пиши bar (var), tağı (daha). Много и очень это köp (çoq). Əri, arvadı, anası это «её муж, его жена, его мать», окончание принадлежности обязательно: eri (qocası), hatunı, anası. Məyus это ümitsiz.
 
 - hava gəmisi это воздушное судно, uçaq (samolyot), а не корабль. cərimə это ceza.
 - baba это ДЕД. Babam gəldi «пришёл мой дед» это Büyük atam (dedem) keldi, а не Atam keldi. Отец это ata.
@@ -169,7 +169,7 @@
 | amma, lakin | amma |
 | çünki | sebebi (çünki) |
 | indi | endi |
-| çox (много), çox (очень) | köp (çoq), çoq (bek) |
+| çox (много), çox (очень) | köp (çoq) |
 | harada, haraya, haradan | ne yerde, ne yerge, ne yerden |
 | nə vaxt, haçan | ne vaqıt |
 | niyə, nə üçün | ne üçün |
@@ -271,7 +271,7 @@
 | emma, ýöne | amma |
 | sebäbi, çünki | sebebi |
 | häzir | endi |
-| köp, örän | köp (çoq), çoq (bek) |
+| köp, örän | köp (çoq) |
 | nirede, nirä, nireden | ne yerde, ne yerge, ne yerden |
 | haçan | ne vaqıt |
 | näme üçin | ne üçün |
@@ -303,7 +303,6 @@
 
 | Слово Orta Türk | Значит | Туркмен может прочесть как |
 |---|---|---|
-| bek | очень | bek «запертый, крепкий» |
 | ata | отец | ata «дед по отцу» |
 | hava | воздух | hawa «да» |
 | ekmek (запасное) | хлеб | ekmek «сеять» |
@@ -375,7 +374,7 @@
 | lekin, ammo, biroq | amma |
 | chunki | sebebi (çünki) |
 | hozir | endi |
-| koʻp, juda | köp (çoq), çoq (bek) |
+| koʻp, juda | köp (çoq) |
 | qayerda, qayerga, qayerdan, qayda | ne yerde, ne yerge, ne yerden |
 | qachon | ne vaqıt |
 | nega, nima uchun | ne üçün |
@@ -416,7 +415,6 @@
 | keler | приходит обычно | kelar «возможно, придёт» |
 | kece | ночь | kecha «вчера» |
 | ekmek (запасное) | хлеб | ekmoq «сеять» |
-| bek | очень | bek «бек, правитель» |
 | at, ad, ot, od | лошадь, имя, трава, огонь | ot «лошадь, имя», oʻt «трава, огонь» |
 | o | он | нет слова, есть u |
 
@@ -475,7 +473,7 @@
 | chünki | sebebi (çünki) |
 | hazir | endi |
 | köp, jiq | köp (çoq) |
-| bek, nahayiti | çoq (bek) |
+| bek, nahayiti | köp (çoq) |
 | nede, qeyerde | ne yerde |
 | qachan | ne vaqıt |
 | némishqa, néme üchün | ne üçün |
@@ -584,7 +582,7 @@
 | бірақ, алайда | amma |
 | өйткені, себебі | sebebi |
 | қазір | endi |
-| көп, өте | köp (çoq), çoq (bek) |
+| көп, өте | köp (çoq) |
 | қайда, қайдан | ne yerde или ne yerge, ne yerden |
 | қашан | ne vaqıt |
 | неге, не үшін | ne üçün |
@@ -693,7 +691,7 @@
 | бирок | amma |
 | анткени, себеби | sebebi |
 | азыр | endi |
-| көп, абдан, өтө | köp (çoq), çoq (bek) |
+| көп, абдан, өтө | köp (çoq) |
 | кайда, каерде | ne yerde |
 | качан | ne vaqıt |
 | эмне үчүн, эмнеге | ne üçün |
@@ -802,7 +800,7 @@
 | ләкин, әмма | amma |
 | чөнки | sebebi (çünki) |
 | хәзер | endi |
-| күп, бик | köp (çoq), çoq (bek) |
+| күп, бик | köp (çoq) |
 | кайда, кая, каян | ne yerde, ne yerge, ne yerden |
 | кайчан | ne vaqıt |
 | ни өчен, нигә | ne üçün |
@@ -899,7 +897,7 @@
 | ләкин, әммә | amma |
 | сөнки | sebebi (çünki) |
 | хәҙер | endi |
-| күп, бик | köp (çoq), çoq (bek) |
+| күп, бик | köp (çoq) |
 | ҡайҙа, ҡайҙан | ne yerde или ne yerge, ne yerden |
 | ҡасан | ne vaqıt |
 | ни өсөн, ниңә | ne üçün |
@@ -947,7 +945,7 @@
 | lâkin, amma | amma |
 | çünki | sebebi (çünki) |
 | şimdi | endi |
-| çoq, pek | köp (çoq), çoq (bek) |
+| çoq, pek | köp (çoq) |
 | qayda, nerede | ne yerde |
 | ne vaqıt, qaçan | ne vaqıt |
 | ne içün | ne üçün |
@@ -1019,7 +1017,7 @@
 | амма | amma |
 | неге тюгюл, чюнки | sebebi |
 | гьали | endi |
-| кёп, бек | köp (çoq), çoq (bek) |
+| кёп, бек | köp (çoq) |
 | къайда | ne yerde |
 | къачан | ne vaqıt |
 | неге, не учун | ne üçün |

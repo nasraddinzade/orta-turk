@@ -75,7 +75,7 @@ ev,дом,üy,ev,NorthEuraLex
 fakir,бедный,yoqsul,faqır,NorthEuraLex
 fare,мышь,sıçqan,fare,NorthEuraLex
 farklı,разный,türlü,,NorthEuraLex
-gayet,очень,bek,,NorthEuraLex
+gayet,очень,çoq,bek,NorthEuraLex
 gelişmek,расти,ös-,büyü-,NorthEuraLex
 genç,молодой,yaş,genç,NorthEuraLex
 gerdan,шея,boyun,,NorthEuraLex
@@ -171,6 +171,7 @@ pak,чистый,temiz,taza,NorthEuraLex
 para,деньги,aqça,pul,NorthEuraLex
 pazar,воскресенье,yekşembe,bazar,NorthEuraLex
 pazartesi,понедельник,düşembe,pazartesi,NorthEuraLex
+pek,очень,çoq,bek,NorthEuraLex
 pençe,коготь,tırnaq,,NorthEuraLex
 pis,грязный,kirli,,NorthEuraLex
 piyasa,рынок,bazar,,X-WMT
