@@ -20,6 +20,7 @@
 кийин,после,soñ,,X-WMT
 компаниялар,компания,şirket,,X-WMT
 коопсуздук,безопасность,havfsızlıq,güvenlik,X-WMT
+курал,оружие,silah,qural,X-WMT
 көйгөйлөрдү,проблема,mesele,problema,X-WMT
 окуучулары,ученик,oquvçı,,X-WMT
 ооруканада,больница,hastahana,şifahana,X-WMT
@@ -30,5 +31,5 @@
 улуттук,национальный,milli,,X-WMT
 чечим,решение,qarar,,X-WMT
 чогулткан,собрать,topla-,yığ-,X-WMT
-эми,теперь,endi,,X-WMT
+эми,теперь,endi,şimdi,X-WMT
 өнүктүрүүгө,развитие,ösüş,gelişme,X-WMT

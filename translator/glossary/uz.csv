@@ -3,7 +3,7 @@ abgor,бедный,yoqsul,faqır,NorthEuraLex
 aksiyalarini,акция,aktsiya,,X-WMT
 amaki,дядя,ata qardaşı,,NorthEuraLex
 amma,тётя,ata qız qardaşı,,NorthEuraLex
-ancha,очень,çoq,bek,NorthEuraLex
+ancha,очень,köp,çoq,NorthEuraLex
 armiya,армия,ordu,armiya,X-WMT
 asal,мёд,bal,,NorthEuraLex
 ashula,песня,yır,şarqı,NorthEuraLex
@@ -53,7 +53,7 @@ harb,война,uruş,savaş,NorthEuraLex
 hargiz,никогда,hiç vaqıt,,NorthEuraLex
 hayot,жизнь,ömür,hayat,X-WMT
 hayotiy,живой,tiri,canlı,NorthEuraLex
-hozirgina,сейчас,endi,,NorthEuraLex
+hozirgina,сейчас,endi,şimdi,NorthEuraLex
 hujjatlarga,документ,hüccet,belge,X-WMT
 hujum,атака,hücum,,X-WMT
 hurkmoq,бояться,qorq-,,NorthEuraLex
@@ -119,6 +119,7 @@ qilmoq,сделать,et-,qıl-,NorthEuraLex
 qo'shmoq,объединить,birleştir-,,NorthEuraLex
 qoldirmoq,покинуть,taşla-,terk et-,NorthEuraLex
 qoloq,назад,artqa,geri,NorthEuraLex
+qurol,оружие,silah,qural,X-WMT
 quvvatli,сильный,küçlü,,NorthEuraLex
 quyosh,солнце,küneş,kün,NorthEuraLex
 rafiqa,жена,hatun,ayal,NorthEuraLex
@@ -150,7 +151,7 @@ tirkamoq,добавить,qoş-,ekle-,NorthEuraLex
 to'r,сеть,şebeke,tor,NorthEuraLex
 tomoq,еда,aş,yemek,NorthEuraLex
 tovush,звук,ses,avaz,NorthEuraLex
-tub,корень,tamır,,NorthEuraLex
+tub,корень,tamır,kök,NorthEuraLex
 tun,ночь,kece,tün,NorthEuraLex
 tuxum,яйцо,yumurta,,NorthEuraLex
 tuyilmoq,казаться,körün-,,NorthEuraLex
@@ -172,7 +173,7 @@ yolg'on,ложь,yalan,,NorthEuraLex
 yomg'ir,дождь,yağmur,,NorthEuraLex
 yon,сторона,taraf,yaq,NorthEuraLex
 yoqalashmoq,драться,uruş-,,NorthEuraLex
-yuksaltirmoq,поднимать,kötür-,,NorthEuraLex
+yuksaltirmoq,поднимать,kötür-,qaldır-,NorthEuraLex
 yumaloq,круглый,yumru,,NorthEuraLex
 zangori,синий,kök,mavi,NorthEuraLex
 ziyon,вред,zarar,,NorthEuraLex

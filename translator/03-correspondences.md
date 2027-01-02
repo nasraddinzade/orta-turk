@@ -33,7 +33,7 @@
 | iki | два | iki | iki | iki | ikki | ikki | екі | эки | ике | ике |
 | ağız | рот | ağız | ağız | agyz | ogʻiz | éghiz | ауыз | ооз | авыз | ауыҙ |
 | ağır | тяжёлый | ağır | ağır | agyr | ogʻir | éghir | ауыр | оор | авыр | ауыр |
-| yañı | новый | yeni | yeni | (täze) | yangi | yéngi | жаңа | жаңы | яңа | яңы |
+| yeñi | новый | yeni | yeni | (täze) | yangi | yéngi | жаңа | жаңы | яңа | яңы |
 | deñiz | море | deniz | dəniz | deňiz | dengiz | déngiz | теңіз | деңиз | диңгез | диңгеҙ |
 | soñ | после | son | son | soň | soʻng | (kéyin) | соң | соң | соң | һуң |
 | bala | ребёнок | (çocuk) | bala | (çaga) | bola | bala | бала | бала | бала | бала |

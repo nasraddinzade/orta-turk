@@ -61,7 +61,7 @@ FORBIDDEN = [
     (r"^(ular\w*|alar(nı|ğa|da|dan)\w*|onlar\w*)$", "olar", "местоимение «они» пишется olar"),
     (r"^(dil|dağ|diş|dört|göz|gel\w*|gün|gör\w*|git\w*|gece)$", "til, tağ, tiş, tört, köz, kel-, kün, kör-, ket-, kece",
      "огузское озвончение начала слова"),
-    (r"^(jol|jıl|jer|jaqsı|joq|jaña|bas|tas|bes|üş)$", "yol, yıl, yer, yahşı, yoq, yañı, baş, taş, beş, üç", "казахский облик"),
+    (r"^(jol|jıl|jer|jaqsı|joq|jaña|bas|tas|bes|üş)$", "yol, yıl, yer, yahşı, yoq, yeñi, baş, taş, beş, üç", "казахский облик"),
     (r"^(kil\w*|min|sin|biş|ike|tel|bul\w+)$", "kel-, men, sen, beş, iki, til, bol-", "татарский облик"),
     (r"^(bola|ota|ona|yomon|bosh|tosh|non|kitob)$", "bala, ata, ana, yaman, baş, taş, nan, kitap", "узбекский облик"),
 ]

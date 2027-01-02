@@ -139,7 +139,7 @@
 киім,одежда,kiyim,,NorthEuraLex
 кісілер,человек,adam,kişi,NorthEuraLex
 күллі,все,bütün,barça,NorthEuraLex
-күлше,хлеб,nan,ekmek,NorthEuraLex
+күлше,хлеб,nan,çörek,NorthEuraLex
 күлісу,смеяться,kül-,,NorthEuraLex
 күншығыс,восток,şarq,doğu,NorthEuraLex
 кәллә,голова,baş,,NorthEuraLex
@@ -157,7 +157,7 @@
 малту,плавать,yüz-,,NorthEuraLex
 мағына,смысл,mena,,NorthEuraLex
 маңдай,лоб,alın,,NorthEuraLex
-маңында,под,astında,,NorthEuraLex
+маңында,под,astında,altında,NorthEuraLex
 мейман,гость,qonaq,mihman,NorthEuraLex
 мекиен,курица,tavuq,,NorthEuraLex
 мемлекет,государство,devlet,memleket,NorthEuraLex
@@ -177,7 +177,7 @@
 неғып,почему,ne üçün,,NorthEuraLex
 ой,мысль,fikir,,NorthEuraLex
 опат,смерть,ölüm,,NorthEuraLex
-орасан,очень,çoq,bek,NorthEuraLex
+орасан,очень,köp,çoq,NorthEuraLex
 орындық,стул,oturğuç,stul,NorthEuraLex
 осында,здесь,bu yerde,,NorthEuraLex
 отбасы,семья,aile,,X-WMT
@@ -227,9 +227,9 @@
 тікұшақ,вертолёт,vertolyot,helikopter,X-WMT
 тіршілік,жизнь,ömür,hayat,NorthEuraLex
 тістеу,кусать,tişle-,,NorthEuraLex
-түбір,корень,tamır,,NorthEuraLex
+түбір,корень,tamır,kök,NorthEuraLex
 түн,ночь,kece,tün,NorthEuraLex
-түп,под,astında,,NorthEuraLex
+түп,под,astında,altında,NorthEuraLex
 түрегелу,стать,bol-,,NorthEuraLex
 тұрғызу,строить,qur-,,NorthEuraLex
 тұтату,свет,yarıq,ışıq,NorthEuraLex
@@ -254,7 +254,7 @@
 ғылыми,научный,ilmi,,X-WMT
 қабу,кусать,tişle-,,NorthEuraLex
 қадия,подарок,hediye,,NorthEuraLex
-қазір,сейчас,endi,,NorthEuraLex
+қазір,сейчас,endi,şimdi,NorthEuraLex
 қайратсыз,слабый,küçsüz,,NorthEuraLex
 қайтыс,умереть,öl-,,NorthEuraLex
 қала,город,şehir,,NorthEuraLex
@@ -264,6 +264,7 @@
 қанша,сколько,neçe,,NorthEuraLex
 қапа,грустный,qayğılı,,NorthEuraLex
 қаптесер,мышь,sıçqan,fare,NorthEuraLex
+қару,оружие,silah,qural,X-WMT
 қаріп,буква,harf,,NorthEuraLex
 қарғадай,маленький,kiçik,,NorthEuraLex
 қарқын,сила,küç,,NorthEuraLex

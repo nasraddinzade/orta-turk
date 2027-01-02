@@ -40,7 +40,7 @@
 5. Выбери время глагола по таблице из шпаргалки. Настоящее это -maqda. Форма -ar только для обычного и общего. Будущее только -acaq.
 6. Расставь пары. Постоянная пара даётся каждый раз. Обычная пара при первом появлении слова в тексте.
 7. Проверь текст по списку запретов из шпаргалки. Если можешь выполнять код, запусти `python3 tools/check_text.py`.
-8. Отдай перевод. Под ним, если строил новые слова, дай список «Yañı sözler» с пояснением каждого.
+8. Отдай перевод. Под ним, если строил новые слова, дай список «Yeñi sözler» с пояснением каждого.
 
 Чего не делать.
 
@@ -504,7 +504,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 возвращаться = qayt- (dön-)
 возглавить = baş bol-
 возможность = imkan
-возобновляемый = yañılanuvçı
+возобновляемый = yeñilenüvçi
 возраст = yaş
 война = uruş (savaş)
 волк = böri (qurt)
@@ -725,6 +725,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 интересный = qızıqlı (meraqlı)
 интернет = internet
 искать = izle- (ara-) ВСЕГДА ПАРОЙ
+искусственный интеллект = süniy intellekt
 использовать = qullan-
 исправлять, чинить = tüzet-
 исследование = tedqiqat (araştırma)
@@ -952,7 +953,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 ничто = hiç ne
 но = amma (lekin)
 новость = haber
-новый = yañı
+новый = yeñi (yañı)
 нога = ayaq
 ноготь = tırnaq
 нож = pıçaq
@@ -967,7 +968,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 обещать = vade ber-
 облако = bulut
 обманывать = alda-
-обновлять = yañıla-
+обновлять = yeñile-
 образование = tahsil (bilim)
 обувь = ayaq kiyimi
 обходиться, поступать = muamele et-
@@ -1297,7 +1298,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 снижаться, уменьшаться = azal- (kemi-)
 снизить, сократить = azalt-
 снова = yene
-снова, ещё раз = yañıdan (yene)
+снова, ещё раз = yeñiden (yene)
 собака = it (köpek)
 собирать = topla- (yığ-)
 соболезнование, выражать соболезнования = qayğını bölüş- (başsağlığı ber-)
@@ -1571,7 +1572,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 
 9. Проверь слово по списку запретов из шпаргалки и убедись, что оно не совпало с другим словом словаря.
 
-10. В конце перевода дай это слово в списке «Yañı sözler». Значение, из чего построено, какая уверенность.
+10. В конце перевода дай это слово в списке «Yeñi sözler». Значение, из чего построено, какая уверенность.
 
 ### Что предпочитать при равных
 
@@ -1595,7 +1596,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 | ş и ç сохраняются, не переходят в s и ş | baş, taş, beş. üç, aç-, ağaç |
 | s сохраняется, не переходит в h | su, sen, söz |
 | ğ сохраняется, не переходит в v, u или долготу | tağ, ağız, ağır, bağır |
-| ñ сохраняется | deñiz, yañı, soñ, eñ, miñ |
+| ñ сохраняется | deñiz, yeñi, soñ, eñ, miñ |
 | Гласные в исходном виде, без татарского и узбекского сдвига | kel- (не kil-), bir (не ber), bala (не bola), köz (не küz) |
 | Вместо ä и ə пишется e | kel-, men, ne |
 | q рядом с a, ı, o, u. k рядом с e, i, ö, ü | qara, qız. kel-, kün |
@@ -1704,7 +1705,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 | iki | два | iki | iki | iki | ikki | ikki | екі | эки | ике | ике |
 | ağız | рот | ağız | ağız | agyz | ogʻiz | éghiz | ауыз | ооз | авыз | ауыҙ |
 | ağır | тяжёлый | ağır | ağır | agyr | ogʻir | éghir | ауыр | оор | авыр | ауыр |
-| yañı | новый | yeni | yeni | (täze) | yangi | yéngi | жаңа | жаңы | яңа | яңы |
+| yeñi | новый | yeni | yeni | (täze) | yangi | yéngi | жаңа | жаңы | яңа | яңы |
 | deñiz | море | deniz | dəniz | deňiz | dengiz | déngiz | теңіз | деңиз | диңгез | диңгеҙ |
 | soñ | после | son | son | soň | soʻng | (kéyin) | соң | соң | соң | һуң |
 | bala | ребёнок | (çocuk) | bala | (çaga) | bola | bala | бала | бала | бала | бала |
@@ -1866,7 +1867,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 
 Слова, которые в Orta Türk звучат совсем иначе. Слева слово исходного языка, справа Orta Türk. Похожих слов здесь нет, их узнаешь сам.
 
-аваз = ses (avaz). авыз = ağız. авырту = hastalıq (ağrıq). авышу = keç-. азак = soñ (ahır). анда = o yerde. атна = hafta. атнакич = perşembe. аулау = avla-. ахыргы = soñğı. бабай = büyük ata (dede). бавыр = bağır (ciger). базык = küçlü. балдак = yüzük. бераз = bir az. бик = çoq (bek). биредә = bu yerde. булышлык = yardım. бүген = bu kün. бүләк = hediye. бүтән = başqa. врач = doktor (hekim). гаилә = aile. гомер = ömür (hayat). дымлы = ıslaq (höl). дәдә = ata qardaşı. дәдәй = ata qardaşı. дәрман = küç. дәшү = çaqır-. дәүләт = devlet (memleket). егылу = tüş-. егәр = küç. ел = yıl. елан = yılan. елау = yığla- (ağla-). ерак = uzaq (yıraq). еш = tez-tez (sık). заман = vaqıt (zaman). зур = büyük (ulu). зыян = zarar. зәгыйфь = küçsüz. икмәк = nan (ekmek). имчәк = kökrek (kögüs). инану = işan- (inan-). инсан = adam (kişi). инү = kir-. ипи = nan (ekmek). ирен = dudaq (erin). иренчәк = yalqav (tembel). иртә = tañ (sabah). иртәгә = erteñ (yarın). исем = ad (isim). исәпләү = sana-. ишек = qapı (eşik). ишәю = art-. иңбаш = omuz (iyin). йомык = yapıq (qapalı). йон = tük. кайчакта = bazen. калдыру = taşla- (terk et-). калку = töpe. калтырану = qorq-. калтырау = qorq-. карау = baq- (qara-). картина = resim (suret). керешү = başla-. кибет = dükan (magazin). кием = kiyim. кире = artqa (geri). китерү = keltir-. кичә = dün (keçe). корсак = qarın. кояш = küneş (kün). кузгату = iter-. кулбаш = omuz (iyin). кызулау = aşıq- (acele et-). кыйммәтле = qımmat (pahalı). кыйнау = ur-. кырмыска = qarınca (qumursqa). кысык = tar. күбәю = art-. күзәтү = baq- (qara-). күкәй = yumurta. күлмәк = kömlek. күн = teri. күшегү = toñ-. көзге = ayna (közgü). көнбатыш = ğarp (batı). көнчыгыш = şarq (doğu). көньяк = cenup (güney). магазин = dükan (magazin). май = yağ (may). малай = oğlan. маташу = tırış- (çalış-). маңгай = alın. ми = beyin (miy). микъдар = san (miqdar). монда = bu yerde. мәгънә = mena. мөгаллим = muallim. мөгез = buynuz. начар = yaman (kötü). нигә = ne üçün. нык = küçlü. орлык = uruq (tohum). пакь = temiz (taza). патша = qıral (patşa). песи = mışıq (kedi). пычрак = kirli. пәнҗешәмбе = perşembe. салкын = soğuq. салмак = ağır. сарык = qoyun. саулык = sağlıq. сизү = his et-. сугыш = uruş (savaş). сугышу = uruş-. сулау = nefes al- (dem al-). сурәтләү = çiz-. сыер = sıyır (inek). сырхау = hastalıq (ağrıq). табиб = doktor (hekim). тавыш = ses (avaz). тапшыру = ber-. тату = sına-. тереклек = ömür (hayat). тормыш = ömür (hayat). тою = his et-. тычкан = sıçqan (fare). түгел = -ma, -me. түгәрәк = yumru. түти = ata qız qardaşı. тән = beden. тәрәзә = pencere (tereze). тәтәй = ata qız qardaşı. төн = kece (tün). төньяк = şimal (kuzey). уен = oyun. уй = fikir. укытучы = muallim. ул = oğul. урам = köçe (sokak). фәкать = tek. фәкыйрь = yoqsul (faqır). хаклы = qımmat (pahalı). хатын = qadın (ayal). ходай = Alla (Tañrı). хәбәр = bildiriş. хәзер = endi. хәсрәт = qayğı. челтәр = şebeke (tor). чир = hastalıq (ağrıq). чирле = hasta (ağrıq). чирләү = hastalan-. чиста = temiz (taza). чишмә = menbe (qaynaq). шома = tüz (tegis). шулпа = çorba. ыргыту = at-. элек = evvel. элекке = evvelki (sabıq). эретү = eri-. эшләү = et- (qıl-). югарыда = üstünde. яз = bahar. як = taraf (yaq). якты = yarıq (ışıq). ялган = yalan. ялгыз = yalñız. ямансу = qayğılı. ярату = sev-. ясау = et- (qıl-). яңалык = haber. яңгыр = yağmur. җил = yel. җисем = beden. җитәкләү = başqar- (yönet-). җомга = cuma. җылы = ılıq (yılı). җыр = yır (şarqı). җәй = yaz. җәмгыять = cemiyet (toplum). җәрәхәт = yara. җәяүләү = yür-. үлән = ot. үтенү = iltimas et- (rica et-). үткен = keskin (ötkir). һәммә = bütün (barça). һәркайчан = her vaqıt. әйтү = de- (ayt-). әкият = ertegi (masal). әтәч = horaz. әче = ekşi (turş). әңгәмә = söhbet. өзү = yırt-. өйрәнү = oqu-. өстәл = masa (üstel). өстәү = qoş- (ekle-). өшү = toñ-.
+аваз = ses (avaz). авыз = ağız. авырту = hastalıq (ağrıq). авышу = keç-. азак = soñ (ahır). анда = o yerde. атна = hafta. атнакич = perşembe. аулау = avla-. ахыргы = soñğı. бабай = büyük ata (dede). бавыр = bağır (ciger). базык = küçlü. балдак = yüzük. бераз = bir az. бик = köp (çoq). биредә = bu yerde. булышлык = yardım. бүген = bu kün. бүләк = hediye. бүтән = başqa. врач = doktor (hekim). гаилә = aile. гомер = ömür (hayat). дымлы = ıslaq (höl). дәдә = ata qardaşı. дәдәй = ata qardaşı. дәрман = küç. дәшү = çaqır-. дәүләт = devlet (memleket). егылу = tüş-. егәр = küç. ел = yıl. елан = yılan. елау = yığla- (ağla-). ерак = uzaq (yıraq). еш = tez-tez (sık). заман = vaqıt (zaman). зур = büyük (ulu). зыян = zarar. зәгыйфь = küçsüz. икмәк = nan (çörek). имчәк = kökrek (kögüs). инану = işan- (inan-). инсан = adam (kişi). инү = kir-. ипи = nan (çörek). ирен = dudaq (erin). иренчәк = yalqav (tembel). иртә = tañ (sabah). иртәгә = erteñ (yarın). исем = ad (isim). исәпләү = sana-. ишек = qapı (eşik). ишәю = art-. иңбаш = omuz (iyin). йомык = yapıq (qapalı). йон = tük. кайчакта = bazen. калдыру = taşla- (terk et-). калку = töpe. калтырану = qorq-. калтырау = qorq-. карау = baq- (qara-). картина = resim (suret). керешү = başla-. кибет = dükan (magazin). кием = kiyim. кире = artqa (geri). китерү = keltir-. кичә = dün (keçe). корсак = qarın. кояш = küneş (kün). кузгату = iter-. кулбаш = omuz (iyin). кызулау = aşıq- (acele et-). кыйммәтле = qımmat (pahalı). кыйнау = ur-. кырмыска = qarınca (qumursqa). кысык = tar. күбәю = art-. күзәтү = baq- (qara-). күкәй = yumurta. күлмәк = kömlek. күн = teri. күшегү = toñ-. көзге = ayna (közgü). көнбатыш = ğarp (batı). көнчыгыш = şarq (doğu). көньяк = cenup (güney). магазин = dükan (magazin). май = yağ (may). малай = oğlan. маташу = tırış- (çalış-). маңгай = alın. ми = beyin (miy). микъдар = san (miqdar). монда = bu yerde. мәгънә = mena. мөгаллим = muallim. мөгез = buynuz. начар = yaman (kötü). нигә = ne üçün. нык = küçlü. орлык = uruq (tohum). пакь = temiz (taza). патша = qıral (patşa). песи = mışıq (kedi). пычрак = kirli. пәнҗешәмбе = perşembe. салкын = soğuq. салмак = ağır. сарык = qoyun. саулык = sağlıq. сизү = his et-. сугыш = uruş (savaş). сугышу = uruş-. сулау = nefes al- (dem al-). сурәтләү = çiz-. сыер = sıyır (inek). сырхау = hastalıq (ağrıq). табиб = doktor (hekim). тавыш = ses (avaz). тапшыру = ber-. тату = sına-. тереклек = ömür (hayat). тормыш = ömür (hayat). тою = his et-. тычкан = sıçqan (fare). түгел = -ma, -me. түгәрәк = yumru. түти = ata qız qardaşı. тән = beden. тәрәзә = pencere (tereze). тәтәй = ata qız qardaşı. төн = kece (tün). төньяк = şimal (kuzey). уен = oyun. уй = fikir. укытучы = muallim. ул = oğul. урам = köçe (sokak). фәкать = tek. фәкыйрь = yoqsul (faqır). хаклы = qımmat (pahalı). хатын = qadın (ayal). ходай = Alla (Tañrı). хәбәр = bildiriş. хәзер = endi (şimdi). хәсрәт = qayğı. челтәр = şebeke (tor). чир = hastalıq (ağrıq). чирле = hasta (ağrıq). чирләү = hastalan-. чиста = temiz (taza). чишмә = menbe (qaynaq). шома = tüz (tegis). шулпа = çorba. ыргыту = at-. элек = evvel. элекке = evvelki (sabıq). эретү = eri-. эшләү = et- (qıl-). югарыда = üstünde. яз = bahar. як = taraf (yaq). якты = yarıq (ışıq). ялган = yalan. ялгыз = yalñız. ямансу = qayğılı. ярату = sev-. ясау = et- (qıl-). яңалык = haber. яңгыр = yağmur. җил = yel. җисем = beden. җитәкләү = başqar- (yönet-). җомга = cuma. җылы = ılıq (yılı). җыр = yır (şarqı). җәй = yaz. җәмгыять = cemiyet (toplum). җәрәхәт = yara. җәяүләү = yür-. үлән = ot. үтенү = iltimas et- (rica et-). үткен = keskin (ötkir). һәммә = bütün (barça). һәркайчан = her vaqıt. әйтү = de- (ayt-). әкият = ertegi (masal). әтәч = horaz. әче = ekşi (turş). әңгәмә = söhbet. өзү = yırt-. өйрәнү = oqu-. өстәл = masa (üstel). өстәү = qoş- (ekle-). өшү = toñ-.
 
 ---
 
@@ -2079,9 +2080,9 @@ Orta Türk. **Men üyge (evge) kelgende anam aş (yemek) pişirmekde edi.**
 
 Ответ.
 
-> Kitaphanada bir yañı kompyuter bar (var).
+> Kitaphanada bir yeñi (yañı) kompyuter bar (var).
 >
-> Yañı sözler.
+> Yeñi sözler.
 > kitaphana «библиотека». Построено из kitap и -hana. Понятно всем, кто знает слово kitap.
 
 ---

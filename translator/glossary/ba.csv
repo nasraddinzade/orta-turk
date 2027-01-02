@@ -52,7 +52,7 @@
 заман,время,vaqıt,zaman,NorthEuraLex
 зыян,вред,zarar,,NorthEuraLex
 идара,управление,başqaruv,yönetim,X-WMT
-икмәк,хлеб,nan,ekmek,NorthEuraLex
+икмәк,хлеб,nan,çörek,NorthEuraLex
 илау,плакать,yığla-,ağla-,NorthEuraLex
 инде,уже,artıq,,NorthEuraLex
 инеү,входить,kir-,,NorthEuraLex
@@ -112,7 +112,7 @@
 матчта,матч,maç,oyun,X-WMT
 маңлай,лоб,alın,,NorthEuraLex
 мейе,мозг,beyin,miy,NorthEuraLex
-мендереү,поднимать,kötür-,,NorthEuraLex
+мендереү,поднимать,kötür-,qaldır-,NorthEuraLex
 муйын,шея,boyun,,NorthEuraLex
 мәл,время,vaqıt,zaman,NorthEuraLex
 мәғлүмәт,информация,malumat,bilgi,X-WMT
@@ -187,7 +187,7 @@
 хоҙай,бог,Alla,Tañrı,NorthEuraLex
 хәбәр,сообщение,bildiriş,,NorthEuraLex
 хәрби,военный,askeri,harbi,X-WMT
-хәҙер,теперь,endi,,X-WMT
+хәҙер,теперь,endi,şimdi,X-WMT
 хөрт,плохой,yaman,kötü,NorthEuraLex
 шишмә,источник,menbe,qaynaq,NorthEuraLex
 штраф,штраф,ceza,cerime,X-WMT
@@ -226,6 +226,7 @@
 ҡағиҙәһенә,правило,qayide,kural,X-WMT
 ҡеүәтле,сильный,küçlü,,NorthEuraLex
 ҡолау,упасть,tüş-,,NorthEuraLex
+ҡорал,оружие,silah,qural,X-WMT
 ҡорһаҡ,живот,qarın,,NorthEuraLex
 ҡояш,солнце,küneş,kün,NorthEuraLex
 ҡулға,арестовать,haps et-,qamaqqa al-,X-WMT

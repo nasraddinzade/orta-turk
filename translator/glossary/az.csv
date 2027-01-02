@@ -1,5 +1,5 @@
 слово,значение,Orta Türk,запасное,источник
-altında,под,astında,,NorthEuraLex
+altında,под,astında,altında,NorthEuraLex
 aləm,мир,dünya,,NorthEuraLex
 aramaq,искать,izle-,ara-,NorthEuraLex
 arvad,жена,hatun,ayal,NorthEuraLex
@@ -83,7 +83,7 @@ keçmiş,бывший,evvelki,sabıq,X-WMT
 kimyəvi,химический,himiyalıq,kimyevi,X-WMT
 kişi,мужчина,erkek,,NorthEuraLex
 köhnə,старый,eski,,NorthEuraLex
-kök,корень,tamır,,NorthEuraLex
+kök,корень,tamır,kök,NorthEuraLex
 kömək,помощь,yardım,,NorthEuraLex
 köpək,собака,it,köpek,NorthEuraLex
 körpü,мост,köprü,,NorthEuraLex
@@ -123,7 +123,7 @@ polis,полиция,politsiya,polis,X-WMT
 pul,деньги,aqça,pul,NorthEuraLex
 pəncə,коготь,tırnaq,,NorthEuraLex
 qabaqcadan,раньше,evvel,,NorthEuraLex
-qaldırmaq,поднимать,kötür-,,NorthEuraLex
+qaldırmaq,поднимать,kötür-,qaldır-,NorthEuraLex
 qapalı,закрытый,yapıq,qapalı,NorthEuraLex
 qarışqa,муравей,qarınca,qumursqa,NorthEuraLex
 qisim,часть,ülüş,pay,NorthEuraLex
@@ -145,7 +145,6 @@ say,количество,san,miqdar,NorthEuraLex
 saymaq,считать,sana-,,NorthEuraLex
 sağ,правый,oñ,sağ,NorthEuraLex
 seçki,выборы,saylav,seçim,X-WMT
-silah,оружие,qural,silah,X-WMT
 siçan,мышь,sıçqan,fare,NorthEuraLex
 sonuncu,последний,soñğı,,NorthEuraLex
 sosial,социальный,sotsial,cemaat,X-WMT
@@ -203,7 +202,7 @@ zəif,слабый,küçsüz,,NorthEuraLex
 zəngin,богатый,bay,zengin,NorthEuraLex
 çalışmaq,пытаться,tırış-,çalış-,NorthEuraLex
 çiyin,плечо,omuz,iyin,NorthEuraLex
-çörək,хлеб,nan,ekmek,NorthEuraLex
+çörək,хлеб,nan,çörek,NorthEuraLex
 çəkmək,тянуть,tart-,çek-,NorthEuraLex
 çənə,подбородок,iyek,çene,NorthEuraLex
 öksürmək,кашлять,yötel-,öksür-,NorthEuraLex

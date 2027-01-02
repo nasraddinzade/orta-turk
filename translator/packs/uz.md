@@ -40,7 +40,7 @@
 5. Выбери время глагола по таблице из шпаргалки. Настоящее это -maqda. Форма -ar только для обычного и общего. Будущее только -acaq.
 6. Расставь пары. Постоянная пара даётся каждый раз. Обычная пара при первом появлении слова в тексте.
 7. Проверь текст по списку запретов из шпаргалки. Если можешь выполнять код, запусти `python3 tools/check_text.py`.
-8. Отдай перевод. Под ним, если строил новые слова, дай список «Yañı sözler» с пояснением каждого.
+8. Отдай перевод. Под ним, если строил новые слова, дай список «Yeñi sözler» с пояснением каждого.
 
 Чего не делать.
 
@@ -504,7 +504,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 возвращаться = qayt- (dön-)
 возглавить = baş bol-
 возможность = imkan
-возобновляемый = yañılanuvçı
+возобновляемый = yeñilenüvçi
 возраст = yaş
 война = uruş (savaş)
 волк = böri (qurt)
@@ -725,6 +725,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 интересный = qızıqlı (meraqlı)
 интернет = internet
 искать = izle- (ara-) ВСЕГДА ПАРОЙ
+искусственный интеллект = süniy intellekt
 использовать = qullan-
 исправлять, чинить = tüzet-
 исследование = tedqiqat (araştırma)
@@ -952,7 +953,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 ничто = hiç ne
 но = amma (lekin)
 новость = haber
-новый = yañı
+новый = yeñi (yañı)
 нога = ayaq
 ноготь = tırnaq
 нож = pıçaq
@@ -967,7 +968,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 обещать = vade ber-
 облако = bulut
 обманывать = alda-
-обновлять = yañıla-
+обновлять = yeñile-
 образование = tahsil (bilim)
 обувь = ayaq kiyimi
 обходиться, поступать = muamele et-
@@ -1297,7 +1298,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 снижаться, уменьшаться = azal- (kemi-)
 снизить, сократить = azalt-
 снова = yene
-снова, ещё раз = yañıdan (yene)
+снова, ещё раз = yeñiden (yene)
 собака = it (köpek)
 собирать = topla- (yığ-)
 соболезнование, выражать соболезнования = qayğını bölüş- (başsağlığı ber-)
@@ -1571,7 +1572,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 
 9. Проверь слово по списку запретов из шпаргалки и убедись, что оно не совпало с другим словом словаря.
 
-10. В конце перевода дай это слово в списке «Yañı sözler». Значение, из чего построено, какая уверенность.
+10. В конце перевода дай это слово в списке «Yeñi sözler». Значение, из чего построено, какая уверенность.
 
 ### Что предпочитать при равных
 
@@ -1595,7 +1596,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 | ş и ç сохраняются, не переходят в s и ş | baş, taş, beş. üç, aç-, ağaç |
 | s сохраняется, не переходит в h | su, sen, söz |
 | ğ сохраняется, не переходит в v, u или долготу | tağ, ağız, ağır, bağır |
-| ñ сохраняется | deñiz, yañı, soñ, eñ, miñ |
+| ñ сохраняется | deñiz, yeñi, soñ, eñ, miñ |
 | Гласные в исходном виде, без татарского и узбекского сдвига | kel- (не kil-), bir (не ber), bala (не bola), köz (не küz) |
 | Вместо ä и ə пишется e | kel-, men, ne |
 | q рядом с a, ı, o, u. k рядом с e, i, ö, ü | qara, qız. kel-, kün |
@@ -1704,7 +1705,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 | iki | два | iki | iki | iki | ikki | ikki | екі | эки | ике | ике |
 | ağız | рот | ağız | ağız | agyz | ogʻiz | éghiz | ауыз | ооз | авыз | ауыҙ |
 | ağır | тяжёлый | ağır | ağır | agyr | ogʻir | éghir | ауыр | оор | авыр | ауыр |
-| yañı | новый | yeni | yeni | (täze) | yangi | yéngi | жаңа | жаңы | яңа | яңы |
+| yeñi | новый | yeni | yeni | (täze) | yangi | yéngi | жаңа | жаңы | яңа | яңы |
 | deñiz | море | deniz | dəniz | deňiz | dengiz | déngiz | теңіз | деңиз | диңгез | диңгеҙ |
 | soñ | после | son | son | soň | soʻng | (kéyin) | соң | соң | соң | һуң |
 | bala | ребёнок | (çocuk) | bala | (çaga) | bola | bala | бала | бала | бала | бала |
@@ -1859,7 +1860,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 
 Слова, которые в Orta Türk звучат совсем иначе. Слева слово исходного языка, справа Orta Türk. Похожих слов здесь нет, их узнаешь сам.
 
-abgor = yoqsul (faqır). aksiyalarini = aktsiya. amaki = ata qardaşı. amma = ata qız qardaşı. ancha = çoq (bek). armiya = ordu (armiya). asal = bal. ashula = yır (şarqı). ayiq = ayuv. ayol = qadın (ayal). ayollar = qadın (ayal). aytmoq = de- (ayt-). barg = yapraq. berk = yapıq (qapalı). bet = yanaq. bilak = qol. biroz = bir az. bitim = añlaşma (kelişim). bo'lak = ülüş (pay). bormoq = ket- (bar-). bugun = bu kün. buloq = menbe (qaynaq). buva = büyük ata (dede). buvi = büyük ana (nene). chalishmoq = tırış- (çalış-). chang = toz (çañ). charm = teri. chek = çet (qıraq). cho'tlamoq = sana-. chumoli = qarınca (qumursqa). dam = ruh. daraxt = ağaç. deraza = pencere (tereze). dushanba = düşembe (pazartesi). ekin = uruq (tohum). elka = omuz (iyin). elpimoq = es-. emas = -ma, -me. engak = iyek (çene). ensiz = tar. erinchak = yalqav (tembel). es = hatıra. eshik = qapı (eşik). firmasi = şirket. g'am = qayğı. gap = söhbet. go'sht = et. gul = çiçek. hali = tağı (daha). hamkorlik = iş birligi (hemkarlıq). harb = uruş (savaş). hargiz = hiç vaqıt. hayot = ömür (hayat). hayotiy = tiri (canlı). hozirgina = endi. hujjatlarga = hüccet (belge). hujum = hücum. hurkmoq = qorq-. ijtimoiy = sotsial (cemaat). ikkinchi = ikinçi. ilon = yılan. inak = sıyır (inek). iqtidor = hakimiyet (iktidar). iqtisodiy = ekonomika (iqtisat). issiq = ılıq (yılı). istamoq = tile- (iste-). jamiyat = cemiyet (toplum). janub = cenup (güney). jarimaga = ceza (cerime). juma = cuma. kasal = hasta (ağrıq). kasallanmoq = hastalan-. kasallik = hastalıq (ağrıq). kecha = dün (keçe). kichkintoy = bala (çocuq). kimyoviy = himiyalıq (kimyevi). ko'ylak = kömlek. ko'zgu = ayna (közgü). kompaniya = şirket. loyihasi = proyekt (layiha). mahalliy = yerli. maktub = hat (mektup). mamlakat = ülke. manglay = alın. mayin = ince. mehmon = qonaq (mihman). mijimoq = yala-. miqdor = san (miqdar). miya = beyin (miy). mo'yna = teri. moy = yağ (may). mugiz = buynuz. muz = buz. nam = ıslaq (höl). narxlar = baha (fiyat). navqiron = yaş (genç). nega = ne üçün. o'rgatmoq = öyret-. o'rindiq = oturğuç (stul). o'tmoq = keç-. og'riq = hastalıq (ağrıq). ogohlantirdi = habardar et- (eskert-). olam = dünya. orol = ada (aral). osmon = kök (asman). ovoz = ses (avaz). oxir = soñ (ahır). oxirgi = soñğı. ozoda = temiz (taza). par = tük. pashsha = çibin (sinek). payshanba = perşembe. poylamoq = küt- (bekle-). pul = aqça (pul). qancha = neçe. qanday = neçik (qanday). qilmoq = et- (qıl-). qo'shmoq = birleştir-. qoldirmoq = taşla- (terk et-). qoloq = artqa (geri). quvvatli = küçlü. quyosh = küneş (kün). rafiqa = hatun (ayal). raqamlamoq = sana-. saboh = tañ (sabah). sabza = ot. salmoqli = ağır. saodat = baht. seshanba = seşembe (salı). sezmoq = his et-. shanba = şembe (cumartesi). shartnoma = kontrakt. shifokor = doktor (hekim). shirin = tatlı. shoshmoq = aşıq- (acele et-). so'zlamoq = söyle- (ayt-). sobiq = evvelki (sabıq). sohil = yaqa (sahil). solmoq = qur-. sovuq = soğuq. soya = kölege. soz = yahşı (iyi). sud = mahkeme (sud). suzmoq = yüz-. tashlamoq = at-. tekis = tüz (tegis). termoq = yırt-. tirkamoq = qoş- (ekle-). to'r = şebeke (tor). tomoq = aş (yemek). tovush = ses (avaz). tub = tamır. tun = kece (tün). tuxum = yumurta. tuyilmoq = körün-. urchimoq = art-. vazir = ministr (bakan). xafa = qayğılı. xaloyiq = adam (kişi). xazon = küz. xitoy = Qıtay (Çin). xola = ata qız qardaşı. xom = çiy. yangilik = haber. yig'moq = topla- (yığ-). yiqilmoq = tüş-. yirik = iri (büyük). yo'qotmoq = yoğalt- (yitir-). yog'och = ağaç. yolg'on = yalan. yomg'ir = yağmur. yon = taraf (yaq). yoqalashmoq = uruş-. yuksaltirmoq = kötür-. yumaloq = yumru. zangori = kök (mavi). ziyon = zarar.
+abgor = yoqsul (faqır). aksiyalarini = aktsiya. amaki = ata qardaşı. amma = ata qız qardaşı. ancha = köp (çoq). armiya = ordu (armiya). asal = bal. ashula = yır (şarqı). ayiq = ayuv. ayol = qadın (ayal). ayollar = qadın (ayal). aytmoq = de- (ayt-). barg = yapraq. berk = yapıq (qapalı). bet = yanaq. bilak = qol. biroz = bir az. bitim = añlaşma (kelişim). bo'lak = ülüş (pay). bormoq = ket- (bar-). bugun = bu kün. buloq = menbe (qaynaq). buva = büyük ata (dede). buvi = büyük ana (nene). chalishmoq = tırış- (çalış-). chang = toz (çañ). charm = teri. chek = çet (qıraq). cho'tlamoq = sana-. chumoli = qarınca (qumursqa). dam = ruh. daraxt = ağaç. deraza = pencere (tereze). dushanba = düşembe (pazartesi). ekin = uruq (tohum). elka = omuz (iyin). elpimoq = es-. emas = -ma, -me. engak = iyek (çene). ensiz = tar. erinchak = yalqav (tembel). es = hatıra. eshik = qapı (eşik). firmasi = şirket. g'am = qayğı. gap = söhbet. go'sht = et. gul = çiçek. hali = tağı (daha). hamkorlik = iş birligi (hemkarlıq). harb = uruş (savaş). hargiz = hiç vaqıt. hayot = ömür (hayat). hayotiy = tiri (canlı). hozirgina = endi (şimdi). hujjatlarga = hüccet (belge). hujum = hücum. hurkmoq = qorq-. ijtimoiy = sotsial (cemaat). ikkinchi = ikinçi. ilon = yılan. inak = sıyır (inek). iqtidor = hakimiyet (iktidar). iqtisodiy = ekonomika (iqtisat). issiq = ılıq (yılı). istamoq = tile- (iste-). jamiyat = cemiyet (toplum). janub = cenup (güney). jarimaga = ceza (cerime). juma = cuma. kasal = hasta (ağrıq). kasallanmoq = hastalan-. kasallik = hastalıq (ağrıq). kecha = dün (keçe). kichkintoy = bala (çocuq). kimyoviy = himiyalıq (kimyevi). ko'ylak = kömlek. ko'zgu = ayna (közgü). kompaniya = şirket. loyihasi = proyekt (layiha). mahalliy = yerli. maktub = hat (mektup). mamlakat = ülke. manglay = alın. mayin = ince. mehmon = qonaq (mihman). mijimoq = yala-. miqdor = san (miqdar). miya = beyin (miy). mo'yna = teri. moy = yağ (may). mugiz = buynuz. muz = buz. nam = ıslaq (höl). narxlar = baha (fiyat). navqiron = yaş (genç). nega = ne üçün. o'rgatmoq = öyret-. o'rindiq = oturğuç (stul). o'tmoq = keç-. og'riq = hastalıq (ağrıq). ogohlantirdi = habardar et- (eskert-). olam = dünya. orol = ada (aral). osmon = kök (asman). ovoz = ses (avaz). oxir = soñ (ahır). oxirgi = soñğı. ozoda = temiz (taza). par = tük. pashsha = çibin (sinek). payshanba = perşembe. poylamoq = küt- (bekle-). pul = aqça (pul). qancha = neçe. qanday = neçik (qanday). qilmoq = et- (qıl-). qo'shmoq = birleştir-. qoldirmoq = taşla- (terk et-). qoloq = artqa (geri). qurol = silah (qural). quvvatli = küçlü. quyosh = küneş (kün). rafiqa = hatun (ayal). raqamlamoq = sana-. saboh = tañ (sabah). sabza = ot. salmoqli = ağır. saodat = baht. seshanba = seşembe (salı). sezmoq = his et-. shanba = şembe (cumartesi). shartnoma = kontrakt. shifokor = doktor (hekim). shirin = tatlı. shoshmoq = aşıq- (acele et-). so'zlamoq = söyle- (ayt-). sobiq = evvelki (sabıq). sohil = yaqa (sahil). solmoq = qur-. sovuq = soğuq. soya = kölege. soz = yahşı (iyi). sud = mahkeme (sud). suzmoq = yüz-. tashlamoq = at-. tekis = tüz (tegis). termoq = yırt-. tirkamoq = qoş- (ekle-). to'r = şebeke (tor). tomoq = aş (yemek). tovush = ses (avaz). tub = tamır (kök). tun = kece (tün). tuxum = yumurta. tuyilmoq = körün-. urchimoq = art-. vazir = ministr (bakan). xafa = qayğılı. xaloyiq = adam (kişi). xazon = küz. xitoy = Qıtay (Çin). xola = ata qız qardaşı. xom = çiy. yangilik = haber. yig'moq = topla- (yığ-). yiqilmoq = tüş-. yirik = iri (büyük). yo'qotmoq = yoğalt- (yitir-). yog'och = ağaç. yolg'on = yalan. yomg'ir = yağmur. yon = taraf (yaq). yoqalashmoq = uruş-. yuksaltirmoq = kötür- (qaldır-). yumaloq = yumru. zangori = kök (mavi). ziyon = zarar.
 
 ---
 
@@ -2033,9 +2034,9 @@ Orta Türk. **Men üyge (evge) kelgende anam aş (yemek) pişirmekde edi.**
 
 Ответ.
 
-> Kitaphanada bir yañı kompyuter bar (var).
+> Kitaphanada bir yeñi (yañı) kompyuter bar (var).
 >
-> Yañı sözler.
+> Yeñi sözler.
 > kitaphana «библиотека». Построено из kitap и -hana. Понятно всем, кто знает слово kitap.
 
 ---

@@ -1,5 +1,5 @@
 слово,значение,Orta Türk,запасное,источник
-altında,под,astında,,NorthEuraLex
+altında,под,astında,altında,NorthEuraLex
 ancak,только,tek,,NorthEuraLex
 anlam,смысл,mena,,NorthEuraLex
 aramak,искать,izle-,ara-,NorthEuraLex
@@ -26,7 +26,7 @@ beyaz,белый,aq,,NorthEuraLex
 beygir,лошадь,at,,NorthEuraLex
 bilgi,информация,malumat,bilgi,X-WMT
 bilmek,мочь,-a bil-,,NorthEuraLex
-bin,тысяча,miñ,,NorthEuraLex
+bin,тысяча,miñ,bin,NorthEuraLex
 biraz,немного,bir az,,NorthEuraLex
 birlikte,вместе,birge,,NorthEuraLex
 bisikletler,велосипед,velosiped,,X-WMT
@@ -67,7 +67,7 @@ düşünmek,думать,oyla-,tüşün-,NorthEuraLex
 ebeveyn,родители,ata-ana,,NorthEuraLex
 ekin,семя,uruq,tohum,NorthEuraLex
 eklemek,добавить,qoş-,ekle-,NorthEuraLex
-ekmek,хлеб,nan,ekmek,NorthEuraLex
+ekmek,хлеб,nan,çörek,NorthEuraLex
 enerji,энергия,energiya,,X-WMT
 enli,широкий,keñ,,NorthEuraLex
 eski,бывший,evvelki,sabıq,X-WMT
@@ -75,7 +75,7 @@ ev,дом,üy,ev,NorthEuraLex
 fakir,бедный,yoqsul,faqır,NorthEuraLex
 fare,мышь,sıçqan,fare,NorthEuraLex
 farklı,разный,türlü,,NorthEuraLex
-gayet,очень,çoq,bek,NorthEuraLex
+gayet,очень,köp,çoq,NorthEuraLex
 gelişmek,расти,ös-,büyü-,NorthEuraLex
 genç,молодой,yaş,genç,NorthEuraLex
 gerdan,шея,boyun,,NorthEuraLex
@@ -112,7 +112,7 @@ isim,имя,ad,isim,NorthEuraLex
 iskemle,стул,oturğuç,stul,NorthEuraLex
 istemek,хотеть,tile-,iste-,NorthEuraLex
 kafa,голова,baş,,NorthEuraLex
-kaldırmak,поднимать,kötür-,,NorthEuraLex
+kaldırmak,поднимать,kötür-,qaldır-,NorthEuraLex
 kalp,сердце,yürek,,NorthEuraLex
 kapalı,закрытый,yapıq,qapalı,NorthEuraLex
 karaciğer,печень,bağır,ciger,NorthEuraLex
@@ -138,7 +138,7 @@ kurt,волк,böri,qurt,NorthEuraLex
 kuvvet,сила,küç,,NorthEuraLex
 kuvvetli,сильный,küçlü,,NorthEuraLex
 kuzey,север,şimal,kuzey,NorthEuraLex
-kök,корень,tamır,,NorthEuraLex
+kök,корень,tamır,kök,NorthEuraLex
 köpek,собака,it,köpek,NorthEuraLex
 kötü,плохой,yaman,kötü,NorthEuraLex
 kırmızı,красный,qızıl,,NorthEuraLex
@@ -171,7 +171,7 @@ pak,чистый,temiz,taza,NorthEuraLex
 para,деньги,aqça,pul,NorthEuraLex
 pazar,воскресенье,yekşembe,bazar,NorthEuraLex
 pazartesi,понедельник,düşembe,pazartesi,NorthEuraLex
-pek,очень,çoq,bek,NorthEuraLex
+pek,очень,köp,çoq,NorthEuraLex
 pençe,коготь,tırnaq,,NorthEuraLex
 pis,грязный,kirli,,NorthEuraLex
 piyasa,рынок,bazar,,X-WMT
@@ -195,7 +195,6 @@ sağ,правый,oñ,sağ,NorthEuraLex
 sene,год,yıl,,NorthEuraLex
 seçim,выборы,saylav,seçim,X-WMT
 sicim,верёвка,ip,,NorthEuraLex
-silah,оружие,qural,silah,X-WMT
 sinek,муха,çibin,sinek,NorthEuraLex
 siyah,чёрный,qara,,NorthEuraLex
 sonbahar,осень,küz,,NorthEuraLex
@@ -269,5 +268,5 @@ zengin,богатый,bay,zengin,NorthEuraLex
 ısırmak,кусать,tişle-,,NorthEuraLex
 ışık,свет,yarıq,ışıq,NorthEuraLex
 şekerli,сладкий,tatlı,,NorthEuraLex
-şimdi,сейчас,endi,,NorthEuraLex
+şimdi,сейчас,endi,şimdi,NorthEuraLex
 şurada,там,o yerde,,NorthEuraLex

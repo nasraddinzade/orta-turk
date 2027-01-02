@@ -31,7 +31,7 @@
 | v в начале | b | var bar, ver- ber-, var- bar- |
 | ol- | bol- | oldu boldu, olacak bolacaq |
 | b перед носовым | m | ben men, bin miñ, bana maña |
-| n на месте старого ñ | ñ | deniz deñiz, yeni yañı, son soñ, senin seniñ, sana saña, en eñ, anla- añla-, ön öñ |
+| n на месте старого ñ | ñ | deniz deñiz, yeni yeñi, son soñ, senin seniñ, sana saña, en eñ, anla- añla-, ön öñ |
 | ğ после e, i, ö, ü | g или y | değil degil, eğer eger, öğren- öyren-, öğret- öyret- |
 | â | a | hâl hal |
 
@@ -122,7 +122,7 @@
 - yaz это ВЕСНА, в Orta Türk bahar. yay это ЛЕТО, в Orta Türk yaz. payız это küz.
 - sabah это «завтра», erteñ (yarın). «Утром» это səhər, tañ (sabah).
 - Окончание -ını, -ini и -dığını, -diyini значит и «его», и «твой». Если в той же фразе обращаются к «ты», обе формы значат «твой». Nə dediyini eşitmədim, təkrar edə bilərsən? это Ne söylegeniñni eşitmedim, yene söyleye bilersen mi?
-- təzə это yañı. bağça «детский сад».
+- təzə это yeñi. bağça «детский сад».
 
 Письмо латинское. Буквы ə и x в Orta Türk не используются.
 
@@ -138,7 +138,7 @@
 | v в начале | b | var bar, ver- ber- |
 | ol- | bol- | oldu boldu |
 | нет y в начале | y | il yıl, ürək yürek, ulduz yulduz, üz yüz |
-| n на месте ñ | ñ | dəniz deñiz, yeni yañı, son soñ, mənə maña |
+| n на месте ñ | ñ | dəniz deñiz, yeni yeñi, son soñ, mənə maña |
 | звонкий в конце | глухой | kitab kitap, dörd tört, süd süt, cavab cevap, ağac ağaç |
 
 Окончания и служебные слова.
@@ -215,7 +215,7 @@
 
 - ata это ДЕД по отцу. Atam geldi «пришёл мой дед» это Büyük atam (dedem) keldi, а не Atam keldi. Отец это kaka, в Orta Türk ata.
 - gelmänkä это -mazdan evvel. -er, -ar у туркмен часто будущее, тогда -acaq.
-- täze это yañı. tomus это yaz «лето», ýaz это bahar «весна».
+- täze это yeñi. tomus это yaz «лето», ýaz это bahar «весна».
 - Названия мест с g в начале это q. Garagum это Qaraqum.
 
 Письмо латинское, но буквы читаются иначе.
@@ -297,7 +297,7 @@
 | kaka | ata | |
 | oba | avul (köy) | |
 | gürle- | söyle- (ayt-) | |
-| täze | yañı | |
+| täze | yeñi | |
 
 Как туркмен прочтёт Orta Türk неверно.
 
@@ -435,7 +435,7 @@
 | x | h |
 | j | c |
 | w | v |
-| é | e или i по слову. kél- kel-, yéngi yañı |
+| é | e или i по слову. kél- kel-, yéngi yeñi |
 | e | e, в арабских словах иногда a |
 
 Сужение гласных не переносится. balisi это balası, éghiz это ağız, éti это atı.
@@ -535,7 +535,7 @@
 
 | В казахском | В Orta Türk | Примеры |
 |---|---|---|
-| ж в начале тюркского корня | y | жол yol, жыл yıl, жер yer, жақсы yahşı, жоқ yoq, жаңа yañı, жүрек yürek, жеті yedi, жаз- yaz- |
+| ж в начале тюркского корня | y | жол yol, жыл yıl, жер yer, жақсы yahşı, жоқ yoq, жаңа yeñi, жүрек yürek, жеті yedi, жаз- yaz- |
 | ж в заимствованиях | c | жауап cevap |
 | ш в тюркском корне | ç | үш üç, аш- aç-, шық- çıq-, ағаш ağaç, күш küç, шай çay, қаш- qaç- |
 | с на месте общего ş | ş | бас baş, тас taş, бес beş, қыс qış, кісі kişi, жас yaş, іс iş, ас aş, тіс tiş |
@@ -648,7 +648,7 @@
 
 | В киргизском | В Orta Türk | Примеры |
 |---|---|---|
-| ж в начале тюркского корня | y | жол yol, жыл yıl, жер yer, жакшы yahşı, жок yoq, жаңы yañı, жети yedi |
+| ж в начале тюркского корня | y | жол yol, жыл yıl, жер yer, жакшы yahşı, жок yoq, жаңы yeñi, жети yedi |
 | ж в заимствованиях | c | жооп cevap |
 | долгий гласный на месте ağ, av | ağ, av | тоо tağ, ооз ağız, оор ağır, боор bağır, суу su, жооп cevap |
 | губная гармония | a, e во втором слоге | жүрөк yürek, жолдош yoldaş, көздөр közler, колдор qollar, өлкөдө ülkede |

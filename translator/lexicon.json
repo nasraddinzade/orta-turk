@@ -2,7 +2,7 @@
  "meta": {
   "language": "Orta Türk",
   "version": "0.2",
-  "count": 1125,
+  "count": 1126,
   "pair_rule": {
    "always": "запасное слово в скобках каждый раз",
    "first": "запасное слово в скобках при первом появлении в тексте"
@@ -1281,11 +1281,11 @@
   {
    "meaning_ru": "новый",
    "meaning_en": "new",
-   "word": "yañı",
-   "spare": "",
-   "pair": "",
+   "word": "yeñi",
+   "spare": "yañı",
+   "pair": "first",
    "section": "базовый",
-   "note": "[форма] yeni, yangi, jaña, yaña, yañı"
+   "note": "[форма] yeni, yangi, jaña, yaña, yañı. Уйгурское yéngi совпадает. yañı без носового звука турок и азербайджанец слышат как yani, yəni «то есть»"
   },
   {
    "meaning_ru": "ночь",
@@ -5574,7 +5574,7 @@
   {
    "meaning_ru": "обновлять",
    "meaning_en": "",
-   "word": "yañıla-",
+   "word": "yeñile-",
    "spare": "",
    "pair": "",
    "section": "глаголы",
@@ -9489,7 +9489,7 @@
   {
    "meaning_ru": "снова, ещё раз",
    "meaning_en": "",
-   "word": "yañıdan",
+   "word": "yeñiden",
    "spare": "yene",
    "pair": "first",
    "section": "время",
@@ -9786,7 +9786,7 @@
   {
    "meaning_ru": "возобновляемый",
    "meaning_en": "",
-   "word": "yañılanuvçı",
+   "word": "yeñilenüvçi",
    "spare": "",
    "pair": "",
    "section": "признаки",
@@ -10133,6 +10133,15 @@
    "pair": "",
    "section": "глаголы",
    "note": "bat-, bot- у турок, азербайджанцев, узбеков, казахов, татар. Носителями не проверено"
+  },
+  {
+   "meaning_ru": "искусственный интеллект",
+   "meaning_en": "",
+   "word": "süniy intellekt",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": "az süni intellekt, uz sunʼiy intellekt. У турок yapay zekâ. Вслух добавляй AI"
   }
  ]
 }
