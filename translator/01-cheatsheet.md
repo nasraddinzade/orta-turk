@@ -25,6 +25,8 @@ q пишется в словах с гласными a, ı, o, u. k пишетс
 
 at-lar, at-ım. qol-lar, qol-um. ev-ler, ev-im. köz-ler, köz-üm.
 
+Заимствования подчиняются тому же правилу по последнему гласному. muallim-im, muallim-ler. kitab-ım, kitap-lar. mektep-ge, mektep-ler. vaqıt-da.
+
 Ниже окончания записаны в одном варианте. Не меняются по гармонии -men, -sen, -miz, -siz, ile, üçün, kibi, degil, edi, emiş, emes.
 
 Первый согласный окончания не меняется никогда. Всегда -lar, -da, -dan, -dı, -ğa (перед e, i, ö, ü это -ge). kitapda, içdi, eşitdik, mektepge.

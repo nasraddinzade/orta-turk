@@ -75,6 +75,10 @@ def main():
     parts.append("\n\n---\n\n## Словарь\n\n"
                  "Глаголы даны основой с дефисом. Пара «постоянная» значит запасное слово в скобках каждый раз. "
                  "Пара «обычная» значит только при первом появлении в тексте.\n\n" + lexicon_table(lex) + "\n")
+    ins = (TR / "00-instructions.md").read_text(encoding="utf8")
+    m = re.search(r"## Контрольный список перед ответом\n(.*?)\n## ", ins, flags=re.S)
+    if m:
+        parts.append("\n---\n\n## Напоследок. Контрольный список перед ответом\n" + m.group(1).rstrip() + "\n")
     (TR / "PACK.md").write_text("".join(parts), encoding="utf8")
     size = (TR / "PACK.md").stat().st_size
     print(f"словарь: {len(lex)} записей, пар: {sum(1 for e in lex if e['spare'])}, "
