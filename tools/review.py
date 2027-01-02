@@ -1,0 +1,81 @@
+"""Рецензент перевода НА Orta Türk. Сравнивает исходную фразу и перевод и пишет замечания.
+
+  python3 tools/review.py kk "Мен бұл кітапты оқыған жоқпын." "Men bu kitapnı oqudum."
+  python3 tools/review.py --file пары.tsv        строки «код<TAB>язык<TAB>исходное<TAB>перевод»
+
+Проверяет: форму (check_text), потерю «не», числа, ловушки исходного языка, слова из словарика языка.
+Замечание это повод посмотреть ещё раз, а не приговор. Ответ отдай модели для второго прохода.
+"""
+import csv, re, sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+from check_text import check, fix, load_stems, low
+ROOT = Path(__file__).resolve().parent.parent
+
+NEG = {  # отрицание в исходном языке
+    "tr": r"\w+(m[ae]|m[ıiuü])(yor\w*|dı\w*|di\w*|dü\w*|du\w*|y[ae]c\w*|mış\w*|miş\w*|z|zlar|zler|y[ae]n|dan|den|k|m[ae]k)\b|\bdeğil\w*|\byok\b",
+    "az": r"\w+m(ır|ir|ur|ür)\w*|\w+m[aə](dı|di|yı|yi|z|yac|yəc|mış|miş|yan|yən|dan|dən|k|q)\w*|\bdeyil\w*|\byox\b",
+    "tk": r"\w+m(aý|eý|ad|ed|an|än|ez|az)\w*|\bdäl\b|\býok\b|\w+ok\b", "uz": r"\w+ma(y|d|g|s|ng|yd)\w*|\bemas\w*|\byoʻq\b|\byo['’‘]q\b",
+    "kk": r"\w+[мбп][ае](й|д|ст|с\b|ған|ген|у)\w*|\bемес\w*|\bжоқ\w*", "ky": r"\w+[бп][аеоө](й|д|ст|с\b|ган|ген|гон|гөн)\w*|\bэмес\w*|\bжок\w*",
+    "tt": r"\w+м[аәы](д|й|с|г|м)\w*|\w+ми\b|\bтүгел\w*|\bюк\b", "ba": r"\w+м[аә](н|й|ҫ|ғ|г|ҙ)\w*|\bтүгел\w*|\bюҡ\b",
+    "ug": r"\S+(مى|ماي|مەي|مە|ما)(د|ۋ|غ|گ|ي|س)\S*|ئەمەس|يوق"}
+NEG_OT = r"\w+m[ae](dı|di|du|dü|y|z|ğan|gen|maqda|mekde)\w*|\b(?!alma\b|kime\b)\w+m[ae]\b|\bdegil\w*|\byoq\b|\bhiç\b|\w+s[ıiuü]z\b"
+TRAPS = {
+    "ky": [(r"эртең менен", "tañda", "эртең менен это «утром», tañda (sabahda), а не «завтра»"), (r"\bапа\w*", "ana", "апа это мать"), (r"\bжаз(да|ында|ы)?\b", "bahar", "жаз это весна"), (r"\bжай(да|ында)\b", "yaz", "жай это лето")],
+    "kk": [(r"таңертең", "tañ", "это «утром»"), (r"\bата(м|сы|ң|лар)?\b", "büyük ata", "ата это дед"), (r"далада|сыртта", "tışarı", "это «на улице»"), (r"жартас\w*", "taş", "жартас это скала, камень")],
+    "tk": [(r"\bata(m|sy|ň)?\b", "büyük ata", "ata это дед"), (r"\bkaka\w*", "ata", "kaka это отец")],
+    "az": [(r"\byaz(da|ın)?\b", "bahar", "yaz это весна"), (r"\byayda\b", "yaz", "yay это лето"), (r"\bbaba(m|sı)?\b", "büyük ata", "baba это дед"), (r"\bsabah\b", "erteñ", "sabah это «завтра»"), (r"hava gəmi", "uçaq", "воздушное судно, не корабль")],
+    "tt": [(r"\bэне(м|се|ң)?\w*\b|\bэнем\w*", "qardaş", "эне это младший брат, не мама"), (r"\bапа\w*", "apa", "апа это сестра или тётя, не мать"), (r"\bяз\b(?! ?ы)", "bahar", "яз это весна"), (r"\bҗәй\w*", "yaz", "җәй это лето")],
+    "ba": [(r"\bяр(ы|ҙар|ында)\w*", "yaqa", "яр это берег"), (r"ялыу\w*", "şikayet", "ялыу это жалоба"), (r"\bапай\w*", "apa", "апай это сестра или тётя"), (r"ғәҙәттә", "adette", "это «обычно»")],
+    "uz": [(r"shuning uchun", "onıñ üçün", "это «поэтому», а не «потому что»"), (r"\bkecha\b", "dün", "kecha это «вчера»"), (r"hechqisi yo", "zararı yoq", "это «ничего страшного»")],
+    "tr": [(r"bu yüzden", "onıñ üçün", "это «поэтому»"), (r"\bbaba\w*", "ata", "baba это отец")], "ug": [(r"مېھمان", "mihman", "гостю нужна пара qonaq (mihman)")]}
+
+
+def gloss(lang):
+    p = ROOT / "translator" / "glossary" / f"{lang}.csv"
+    return list(csv.DictReader(open(p, encoding="utf8"))) if p.exists() else []
+
+
+INF = re.compile(r"(mak|mek|maq|mək|moq|ыу|еү|әү|ау|у|ү|ю)$")
+
+
+def review(lang, src, ot, stems=None):
+    stems = stems or load_stems(); out = []
+    s, t = src.lower().replace("’", "'").replace("ʻ", "'"), low(ot)
+    e, w, u = check(ot, stems)
+    out += [f"{x[1]}: {x[2]}" for x in e] + [f"{x[1]}: {x[2]}" for x in w]
+    if lang in NEG:
+        a, b = bool(re.search(NEG[lang], s)), bool(re.search(NEG_OT, t))
+        if a and not b: out.append("в исходной фразе есть отрицание, в переводе его нет. Проверь -ma, degil (emes), yoq")
+        if b and not a: out.append("в переводе есть отрицание, которого не видно в исходной фразе. Проверь")
+    na, nb = re.findall(r"\d+", src), re.findall(r"\d+", ot)
+    WORDS = dict(zip("1 2 3 4 5 6 7 8 9 10 20".split(), "bir iki üç tört beş altı yedi sekiz toquz on yigirmi".split()))
+    na = [n for n in na if not (n not in nb and n in WORDS and WORDS[n] in t)]
+    nb = [n for n in nb if n in na or n not in "1 2 3 4 5 6 7 8 9".split()]
+    if sorted(na) != sorted(nb): out.append(f"числа не совпадают: {' '.join(na) or 'нет'} и {' '.join(nb) or 'нет'}")
+    for rx, need, msg in TRAPS.get(lang, []):
+        if re.search(rx, s) and need not in t: out.append(msg + f". Жду в переводе {need}")
+    toks = re.findall(r"[^\W\d_]+(?:'[^\W\d_]+)*", s); seen = set()
+    for g in gloss(lang):
+        verb = g["Orta Türk"].endswith("-"); key = INF.sub("", g["слово"]) if verb else g["слово"]
+        if len(key) < 4: continue
+        for tok in toks:
+            if tok == key or tok.startswith(key) and len(tok) - len(key) <= 6:
+                alts = [low(x.strip("-?")) for x in (g["Orta Türk"], g["запасное"]) if x]
+                alts = [a[:-1] if a[-1] in "pqkt" and len(a) > 3 else a for a in alts]
+                if alts and not any(a in t for a in alts) and g["значение"] not in seen:
+                    seen.add(g["значение"]); out.append(f"{tok} это «{g['значение']}», в словаре {g['Orta Türk']}" + (f" ({g['запасное']})" if g["запасное"] else ""))
+                break
+    if u: out.append("слова не из словаря: " + ", ".join(u))
+    return list(dict.fromkeys(out))
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]; st = load_stems()
+    if a and a[0] == "--file":
+        for l in Path(a[1]).read_text(encoding="utf8").splitlines():
+            if l.strip():
+                c, lang, src, ot = l.split("\t"); ot = fix(ot, st); r = review(lang, src, ot, st)
+                print(f"{c} ({lang}): {src}\n  ЧЕРНОВИК: {ot}\n  ЗАМЕЧАНИЯ: " + ("; ".join(r) if r else "нет"))
+    else:
+        for r in review(a[0], a[1], fix(a[2], st), st) or ["замечаний нет"]: print("-", r)

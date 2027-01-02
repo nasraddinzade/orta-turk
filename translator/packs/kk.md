@@ -87,10 +87,10 @@
 
 1. Переведи.
 2. Прогони через `python3 tools/check_text.py --fix`, потом через `python3 tools/check_text.py`.
-3. Возьми исходную фразу, свой перевод и замечания программы и исправь перевод. Отдельно проверь три вещи, которых программа не видит. Кто кому принадлежит, какое время, не потеряно ли «не».
+3. Запусти рецензента `python3 tools/review.py <код языка> "исходная фраза" "перевод"`. Он видит потерянное «не», числа, ловушки языка и слова из словарика. Исправь перевод по его замечаниям. Отдельно проверь три вещи, которых программа не видит. Кто кому принадлежит, какое время, не потеряно ли «не».
 4. Повторяй, пока программа не покажет ноль ошибок.
 
-Если выполнять код нельзя, сделай второй проход сам. Сверь каждое слово перевода со списком запретов и словарём и исправь.
+Если выполнять код нельзя, сделай второй проход сам. Сверь каждое слово перевода со списком запретов, словарём и словариком языка. Потом сравни с исходной фразой. Есть ли «не», те же ли числа, то же ли время, кто чей.
 
 ### Контрольный список перед ответом
 
@@ -459,10 +459,11 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 бросать = at-
 буква = harf
 бумага = qağıt
-бывший = sabıq (evvelki)
+бывший = evvelki (sabıq)
 бык = öküz
 быстро = tez
 быть, стать = bol-
+в начале (года) = başında
 в этом году = bu yıl
 в, на (место) = -da, -de
 важный = mühim (mañızlı)
@@ -500,7 +501,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 волосы = saç
 вопрос = soraq (sual)
 вопросительная частица = mı
-воскресенье = yedinçi kün (bazar küni)
+воскресенье = yekşembe (bazar)
 восток = şarq (doğu)
 вошь = bit
 впервые = birinçi defa
@@ -514,7 +515,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 встретиться = uçraş- (körüş-)
 встреча = uçraşma (körüşme)
 встречаться = uçraş- (rastlaş-)
-вторник = ekinçi kün
+вторник = seşembe (salı)
 второй = ikinçi
 входить = kir-
 вчера = dün (keçe) ВСЕГДА ПАРОЙ
@@ -594,6 +595,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 дно = tüp
 до (предел) = qadar (deyin)
 до свидания, будь здоров = sağ bol. sağ ol, saw bol, sog‘ bo‘l, sag bol. Понятно всем, значит и «спасибо», и «прощай»
+добавить (сказать ещё), прибавить = qoş- (ekle-)
 добавлять = qoş-
 добираться, доходить = yet-
 доброе утро = hayırlı tañ
@@ -781,7 +783,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 кровать = yataq (töşek)
 кровь = qan
 круглый = yumru
-крупный, огромный = bek büyük
+крупный, огромный = iri (büyük)
 крыло = qanat
 кто? = kim
 кубок = kubok
@@ -974,7 +976,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 остров = ada (aral)
 острый = keskin (ötkir)
 ответ = cevap
-ответственность = mesuliyet
+ответственность = mesuliyet (cevaplılıq)
 отвечать = cevap ber-
 отдельный, особый = ayrı
 отдыхать = dem al- (dinlen-)
@@ -997,10 +999,10 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 память = hatıra
 парламент = parlament
 партия = partiya
-партнёр, совместный = ortaq
+партнёр, совместный = ortaq (şerik)
 пассажир = yolçu
 пена = köpük
-первый = birinçi
+первый = birinçi (ilk)
 переводить (на язык) = terceme et-
 переговоры = müzakere
 перед = aldında (öñünde)
@@ -1073,7 +1075,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 помогать = yardım et-
 помочь = yardım et-
 помощь = yardım
-понедельник = birinçi kün
+понедельник = düşembe (pazartesi)
 понимать = añla-. anla-, angla-, añla-. У казахов añda- «замечать»
 попасть, упасть = tüş-
 после = soñ
@@ -1097,7 +1099,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 предложение = teklif
 председатель = reis (başqan)
 представитель = vekil
-предупредить = habardar et-
+предупредить = habardar et- (eskert-)
 президент = prezident
 премьер-министр = baş ministr (başbakan)
 преступление = cinayet
@@ -1112,7 +1114,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 приходить = kel-
 приходить = kel-
 причина = sebep
-проблема = problema (mesele)
+проблема = mesele (problema)
 пробовать = sına-
 проверять = tekşir-
 проводить, провести (мероприятие) = ötker- (keçir-)
@@ -1141,7 +1143,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 путешествие = sayahat
 пыль = toz (çañ)
 пытаться, стараться = tırış- (çalış-)
-пятница = beşinçi kün (cuma)
+пятница = cuma
 пять = beş
 работа = iş
 работать = işle-
@@ -1160,7 +1162,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 раненый = yaralı
 рано = erte. только «рано», не «завтра»
 раньше, до = evvel
-расследование = tahqiqat
+расследование = tahqiqat (tekşirüv)
 рассматривать = baq- (qara-)
 расти = ös- (büyü-)
 расти, увеличиваться (цены) = art-. bahalar artdı «цены выросли»
@@ -1210,7 +1212,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 свободный = azat (erkin)
 свой, собственный = öz
 связывать = bağla-
-связь = bağlanış
+связь = alaqa (bağlanış)
 сделать, провести (что-то) = et- (qıl-)
 север = şimal (kuzey)
 сегодня = bu kün
@@ -1231,7 +1233,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 ситуация = vaziyet (hal)
 сказать = de- (ayt-)
 сказать правду, правда = haqıqat
-сказать, рассказать, добавить (в речи) = ayt- (söyle-)
+сказать, рассказать = ayt- (söyle-)
 сказка = ertegi (masal)
 сколько = neçe
 скоро, недавно = yaqında
@@ -1290,7 +1292,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 способ, метод = usul
 спрашивать = sora-
 сразу = derhal
-среда = üçünçü kün
+среда = çarşembe
 средство = vasıta
 стабильный = stabil
 стадион = stadion
@@ -1310,7 +1312,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 строить = qur-
 студент = student (talebe)
 стул = oturğuç (stul)
-суббота = altınçı kün
+суббота = şembe (cumartesi)
 суд = mahkeme (sud)
 сумма = summa
 суп = çorba
@@ -1424,13 +1426,14 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 чай = çay
 час = saat
 часто = tez-tez (sık)
+часть = qısım (bölek)
 человек = adam (kişi)
 человек (вообще) = insan
 чемпион = çempion
 чемпионат = çempionat
 червь = qurt
 чесать = qaşı-
-четверг = törtünçü kün
+четверг = perşembe
 четыре = tört
 чиновник, служащий = memur
 чистить = temizle- (tazala-)
@@ -1446,7 +1449,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 широкий = keñ
 шить = tik-
 школа = mektep
-штраф, наказание = ceza
+штраф, наказание = ceza (cerime)
 щека = yanaq
 экзамен = imtihan (sınav)
 экономика = ekonomika (iqtisat)
@@ -1802,6 +1805,14 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | muamele | обращение | мәміле «сделка» |
 
 ---
+
+---
+
+## Словарик языка
+
+Слова, которые в Orta Türk звучат совсем иначе. Слева слово исходного языка, справа Orta Türk. Похожих слов здесь нет, их узнаешь сам.
+
+аза = qayğı. аздаған = bir az. азырақ = bir az. азғантай = bir az. айдынды = keñ. аймақ = ülke. айту = de- (ayt-). айуан = hayvan. айыппұл = ceza (cerime). айғыз = kirli. алау = od (ateş). алмақ = al-. алпамсадай = büyük (ulu). алыс = uzaq (yıraq). алыспақ = küreş (mücadele). алыстағы = uzaq (yıraq). алысу = uruş-. алғашқы = birinçi (ilk). алқым = boğaz. анда = o yerde. арада = arasında. арал = ada (aral). аспан = kök (asman). астанасы = paytaht (başkent). аулау = avla-. ауру = hastalıq (ağrıq). ауруханада = hastahana (şifahana). ауырады = ağrı-. ауыру = ağrı-. аязды = soğuq. ағасы = qardaş. ақпарат = malumat (bilgi). ақылды = aqıllı. бару = ket- (bar-). бастау = başla-. батыс = ğarp (batı). бауыр = bağır (ciger). бағалы = qımmat (pahalı). бақыт = baht. бақыттылық = baht. бейсенбі = perşembe. бейсенбіде = perşembe. белес = töpe. бике = qadın (ayal). былайғы = başqa. білекті = küçlü. білу = -a bil-. бірлесіп = birge. бірнеше = bir neçe. біріктіру = birleştir-. бүгін = bu kün. бүйір = taraf (yaq). бұнда = bu yerde. бұрын = evvel. бұрынғы = evvelki (sabıq). бөлшек = ülüş (pay). гүл = çiçek. дарақ = ağaç. дауыс = ses (avaz). дақсыз = temiz (taza). дене = beden. денсаулык = sağlıq. домалақ = yumru. дыбыс = ses (avaz). дүйсенбі = düşembe (pazartesi). дүйім = bütün (barça). дұшпан = düşman. дәрігер = doktor (hekim). дәулетсіз = yoqsul (faqır). емес = -ma, -me. ертеп = ertegi (masal). ерін = dudaq (erin). еріншек = yalqav (tembel). ес = hatıra. есік = qapı (eşik). етене = yaqın. ешуақытта = hiç vaqıt. еңбек = iş. еңбектену = işle-. жабулы = yapıq (qapalı). жады = hatıra. жазу = hat (mektup). жалыну = iltimas et- (rica et-). жамбас = but. жанды = tiri (canlı). жантапсыру = öl-. жануар = hayvan. жануарларды = hayvan. жанұя = aile. жарты = yarım. жасау = et- (qıl-). жау = düşman. жаурау = toñ-. жақ = taraf (yaq). жақсы = yahşı (iyi). жаңалық = haber. жаңбыр = yağmur. жеделдену = aşıq- (acele et-). жейде = kömlek. жергілікті = yerli. жету = kel-. жетік = aqıllı. жиһан = dünya. жоғарыда = üstünde. жоғарылау = çıq-. жылау = yığla- (ağla-). жылы = ılıq (yılı). жылқы = at. жыю = topla- (yığ-). жығылу = tüş-. жібу = eri-. жілік = süyek (kemik). жіп = ip. жіңішке = ince. жүмысшы = işçi. жұлу = yırt-. жұма = cuma. жұртшылық = cemiyet (toplum). жұқа = ince. зайып = hatun (ayal). зақым = yara. зиян = zarar. иек = iyek (çene). илану = işan- (inan-). иық = omuz (iyin). иістену = çürü-. калай = neçik (qanday). кедей = yoqsul (faqır). кейде = bazen. кейін = soñ. кейінгі = soñğı. керегекөз = şebeke (tor). кеселдену = hastalan-. кеселді = hasta (ağrıq). кеспелтек = qısqa. кеуде = kökrek (kögüs). кеше = dün (keçe). киім = kiyim. кісілер = adam (kişi). күллі = bütün (barça). күлше = nan (ekmek). күлісу = kül-. күншығыс = şarq (doğu). кәллә = baş. көбею = art-. көже = çorba. көке = ata qardaşı. көктем = bahar. көлеңке = kölege. көн = teri. көріну = peyda bol-. көтерілу = çıq-. лақтыру = at-. леп = ruh. малды = bay (zengin). малту = yüz-. мағына = mena. маңдай = alın. маңында = astında. мейман = qonaq (mihman). мекиен = tavuq. мемлекет = devlet (memleket). ми = beyin (miy). мойын = boyun. мүйіз = buynuz. мұз = buz. мұнтаздай = temiz (taza). мұрын = burun. мұғалім = muallim. мөлшер = san (miqdar). нану = işan- (inan-). нарық = bazar. науша = yaş (genç). нағыз = haqıqi. немесе = ya. неғып = ne üçün. ой = fikir. опат = ölüm. орасан = bek. орындық = oturğuç (stul). осында = bu yerde. отбасы = aile. оқыту = öyret-. оңдау = tüzet-. оңтүстік = cenup (güney). патша = qıral (patşa). перзент = bala (çocuq). пұл = aqça (pul). пәруардігер = Alla (Tañrı). рас = haqıqat. салмақты = ağır. сатпақ = kirli. саусақ = barmaq. сақсыну = qorq-. сақтау = saqla-. сезу = his et-. сезіну = his et-. сейсенбі = seşembe (salı). сенбі = şembe (cumartesi). серіксіз = yalñız. сескену = qorq-. сиыр = sıyır (inek). сойыл = tayaq. солтүстік = şimal (kuzey). сопақ = uzun. сорайған = uzun. сот = mahkeme (sud). соғу = ur-. соғыс = uruş (savaş). сурет = resim (suret). сырқаттану = hastalan-. сүйрік = keskin (ötkir). сүрек = ağaç. сұлу = güzel (sulu). тамашалау = baq- (qara-). тамақтану = ye- (aşa-). тастау = taşla- (terk et-). тауық = tavuq. тергеу = tahqiqat (tekşirüv). терезе = pencere (tereze). терістік = şimal (kuzey). типыл = tüz (tegis). тосу = küt- (bekle-). тынығу = dem al- (dinlen-). тыңдау = tıñla- (diñle-). тікұшақ = vertolyot (helikopter). тіршілік = ömür (hayat). тістеу = tişle-. түбір = tamır. түн = kece (tün). түп = astında. түрегелу = bol-. тұрғызу = qur-. тұтату = yarıq (ışıq). тұяқ = barmaq. тұқым = uruq (tohum). тәте = ata qız qardaşı. тәтті = tatlı. тәңірі = Alla (Tañrı). төмендеу = tüş-. уақыт = vaqıt (zaman). хабар = bildiriş. шаң = toz (çañ). шебер = usta. шешім = qarar. шикі = çiy. шомбал = qalın. шұғыла = yarıq (ışıq). ылғи = tez-tez (sık). іздеу = izle- (ara-). істеу = et- (qıl-). ғана = tek. ғылыми = ilmi. қабу = tişle-. қадия = hediye. қазір = endi. қайратсыз = küçsüz. қайтыс = öl-. қала = şehir. қаламұш = tük. қалау = tile- (iste-). қалықтау = yüz-. қанша = neçe. қапа = qayğılı. қаптесер = sıçqan (fare). қаріп = harf. қарғадай = kiçik. қарқын = küç. қасырет = qayğı. қасқыр = böri (qurt). қаталық = hata. қауым = cemiyet (toplum). қауіпсіздік = havfsızlıq (güvenlik). қауіптену = qorq-. қаңылтақ = ince. қобу = çıq-. қожалық = hakimiyet (iktidar). қораз = horaz. қуат = küç. қыл = saç. қымбат = qımmat (pahalı). қысым = basım. қысық = tar. қүмырска = qarınca (qumursqa). құбылу = özger- (degiş-). құдай = Alla (Tañrı). құлау = tüş-. құнды = qımmat (pahalı). құны = baha (fiyat). үйрек = ördek. үн = ses (avaz). үстел = masa (üstel). үстеу = qoş- (ekle-). үңгу = qaz-. ұл = oğul. ұлы = oğul. ұрт = yanaq. ұрттау = iç-. ұстау = tut-. әбес = hata. әже = büyük ana (nene). әжей = büyük ana (nene). әйелдер = qadın (ayal). әке = ata. әлде = ya. әлем = dünya. әлеуметтік = sotsial (cemaat). әлсіз = küçsüz. әлі = tağı (daha). ән = yır (şarqı). әтеш = horaz. әуе = hava. әуен = ses (avaz). әңгіме = söhbet. өзге = başqa. өзен = derya (nehir). өкімет = hakimiyet (iktidar). өнебойы = her vaqıt. өнерпаз = usta. өткен = evvelki (sabıq). өту = keç-. өтіну = iltimas et- (rica et-). өтірік = yalan.
 
 ---
 

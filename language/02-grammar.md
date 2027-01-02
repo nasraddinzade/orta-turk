@@ -301,7 +301,7 @@ Biz köp (çoq) kitap oqurmiz. Köp adam bu kitapnı bilmez.
 
 Даты. 2-nçi yanvar 2027-nçi yıl. Месяцы в общеупотребительной международной форме. yanvar, fevral, mart, aprel, may, iyun, iyul, avgust, sentyabr, oktyabr, noyabr, dekabr.
 
-Дни недели. Счётом от понедельника. birinçi kün, ikinçi kün и так далее до yedinçi kün. Так говорят в азербайджанском, и это понятно всем без перевода.
+Дни недели. düşembe (pazartesi), seşembe (salı), çarşembe, perşembe, cuma, şembe (cumartesi), yekşembe (bazar). Общие персидские и арабские названия, их пишут переводчики в турецком, узбекском, казахском, киргизском, азербайджанском. В версии 0.2 дни назывались счётом, это изменено.
 
 ## 12. Сложные предложения
 

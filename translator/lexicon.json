@@ -2,7 +2,7 @@
  "meta": {
   "language": "Orta Türk",
   "version": "0.2",
-  "count": 1070,
+  "count": 1073,
   "pair_rule": {
    "always": "запасное слово в скобках каждый раз",
    "first": "запасное слово в скобках при первом появлении в тексте"
@@ -3811,19 +3811,19 @@
    "meaning_ru": "первый",
    "meaning_en": "",
    "word": "birinçi",
-   "spare": "",
-   "pair": "",
+   "spare": "ilk",
+   "pair": "first",
    "section": "числа",
-   "note": "порядковое окончание -ınçı"
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "понедельник",
    "meaning_en": "",
-   "word": "birinçi kün",
-   "spare": "",
-   "pair": "",
+   "word": "düşembe",
+   "spare": "pazartesi",
+   "pair": "first",
    "section": "время",
-   "note": "[сост] дни недели счётом от понедельника, как в азербайджанском"
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "месяц (название)",
@@ -6429,11 +6429,11 @@
   {
    "meaning_ru": "проблема",
    "meaning_en": "",
-   "word": "problema",
-   "spare": "mesele",
+   "word": "mesele",
+   "spare": "problema",
    "pair": "first",
    "section": "понятия",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "свобода",
@@ -7129,7 +7129,7 @@
    "note": ""
   },
   {
-   "meaning_ru": "сказать, рассказать, добавить (в речи)",
+   "meaning_ru": "сказать, рассказать",
    "meaning_en": "",
    "word": "ayt-",
    "spare": "söyle-",
@@ -7159,10 +7159,10 @@
    "meaning_ru": "предупредить",
    "meaning_en": "",
    "word": "habardar et-",
-   "spare": "",
-   "pair": "",
+   "spare": "eskert-",
+   "pair": "first",
    "section": "речь",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "публиковать, опубликовать",
@@ -8122,10 +8122,10 @@
    "meaning_ru": "расследование",
    "meaning_en": "",
    "word": "tahqiqat",
-   "spare": "",
-   "pair": "",
+   "spare": "tekşirüv",
+   "pair": "first",
    "section": "власть и общество",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "правило",
@@ -8149,10 +8149,10 @@
    "meaning_ru": "штраф, наказание",
    "meaning_en": "",
    "word": "ceza",
-   "spare": "",
-   "pair": "",
+   "spare": "cerime",
+   "pair": "first",
    "section": "власть и общество",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "налог",
@@ -8428,10 +8428,10 @@
    "meaning_ru": "партнёр, совместный",
    "meaning_en": "",
    "word": "ortaq",
-   "spare": "",
-   "pair": "",
+   "spare": "şerik",
+   "pair": "first",
    "section": "экономика",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "пользователь",
@@ -8485,7 +8485,7 @@
    "spare": "pay",
    "pair": "first",
    "section": "экономика",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "матч",
@@ -8679,11 +8679,11 @@
   {
    "meaning_ru": "связь",
    "meaning_en": "",
-   "word": "bağlanış",
-   "spare": "",
-   "pair": "",
+   "word": "alaqa",
+   "spare": "bağlanış",
+   "pair": "first",
    "section": "понятия",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "отношение",
@@ -8869,10 +8869,10 @@
    "meaning_ru": "ответственность",
    "meaning_en": "",
    "word": "mesuliyet",
-   "spare": "",
-   "pair": "",
+   "spare": "cevaplılıq",
+   "pair": "first",
    "section": "понятия",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "вид, тип",
@@ -9111,11 +9111,11 @@
   {
    "meaning_ru": "бывший",
    "meaning_en": "",
-   "word": "sabıq",
-   "spare": "evvelki",
+   "word": "evvelki",
+   "spare": "sabıq",
    "pair": "first",
    "section": "признаки и наречия",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "главный",
@@ -9138,11 +9138,11 @@
   {
    "meaning_ru": "крупный, огромный",
    "meaning_en": "",
-   "word": "bek büyük",
-   "spare": "",
-   "pair": "",
+   "word": "iri",
+   "spare": "büyük",
+   "pair": "first",
    "section": "признаки и наречия",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "настоящий, подлинный",
@@ -9390,56 +9390,56 @@
   {
    "meaning_ru": "вторник",
    "meaning_en": "",
-   "word": "ekinçi kün",
-   "spare": "",
-   "pair": "",
+   "word": "seşembe",
+   "spare": "salı",
+   "pair": "first",
    "section": "дни",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "среда",
    "meaning_en": "",
-   "word": "üçünçü kün",
+   "word": "çarşembe",
    "spare": "",
    "pair": "",
    "section": "дни",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "четверг",
    "meaning_en": "",
-   "word": "törtünçü kün",
+   "word": "perşembe",
    "spare": "",
    "pair": "",
    "section": "дни",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "пятница",
    "meaning_en": "",
-   "word": "beşinçi kün",
-   "spare": "cuma",
-   "pair": "first",
+   "word": "cuma",
+   "spare": "",
+   "pair": "",
    "section": "дни",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "суббота",
    "meaning_en": "",
-   "word": "altınçı kün",
-   "spare": "",
-   "pair": "",
+   "word": "şembe",
+   "spare": "cumartesi",
+   "pair": "first",
    "section": "дни",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "воскресенье",
    "meaning_en": "",
-   "word": "yedinçi kün",
-   "spare": "bazar küni",
+   "word": "yekşembe",
+   "spare": "bazar",
    "pair": "first",
    "section": "дни",
-   "note": ""
+   "note": "проверено по переводам X-WMT"
   },
   {
    "meaning_ru": "хозяин, владелец",
@@ -9638,6 +9638,33 @@
    "pair": "",
    "section": "понятия",
    "note": ""
+  },
+  {
+   "meaning_ru": "часть",
+   "meaning_en": "",
+   "word": "qısım",
+   "spare": "bölek",
+   "pair": "first",
+   "section": "по корпусу",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "в начале (года)",
+   "meaning_en": "",
+   "word": "başında",
+   "spare": "",
+   "pair": "",
+   "section": "по корпусу",
+   "note": "проверено по переводам X-WMT"
+  },
+  {
+   "meaning_ru": "добавить (сказать ещё), прибавить",
+   "meaning_en": "",
+   "word": "qoş-",
+   "spare": "ekle-",
+   "pair": "first",
+   "section": "по корпусу",
+   "note": "проверено по переводам X-WMT"
   }
  ]
 }

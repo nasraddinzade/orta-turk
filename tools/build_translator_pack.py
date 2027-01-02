@@ -128,6 +128,12 @@ def main():
         n = [notes[name]] + [notes[b] for b in BASE.get(code, [])]
         chunks = [read("00-instructions.md"), read("01-cheatsheet.md"), lexicon, read("02-word-building.md"), corr,
                   "# Заметки по языку\n\n" + notes_lead.split("\n", 1)[1].strip() + "\n\n" + "\n\n".join([n[0]] + [READ_ONLY + x for x in n[1:]])]
+        gl = TR / "glossary" / f"{code}.csv"
+        if gl.exists():
+            rows_ = list(csv.DictReader(open(gl, encoding="utf8")))
+            chunks.append("# Словарик языка\n\nСлова, которые в Orta Türk звучат совсем иначе. Слева слово исходного языка, справа Orta Türk. "
+                          "Похожих слов здесь нет, их узнаешь сам.\n\n" + ". ".join(
+                              f"{r['слово']} = {r['Orta Türk']}" + (f" ({r['запасное']})" if r["запасное"] else "") for r in rows_) + ".")
         if name in small:
             chunks.append("# Образцы на этом языке\n\n" + small_lead.split("\n", 1)[1].strip() + "\n\n" + small[name])
         chunks.append(read("05-examples.md"))
