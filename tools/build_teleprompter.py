@@ -90,12 +90,12 @@ function start() {
 const toggle = () => (playing || timer) ? pause() : start();
 function step(now) {
   if (!playing) return;
-  const dt = Math.min((now - last) / 1000, .1); last = now;
+  const dt = Math.max(0, Math.min((now - last) / 1000, .1)); last = now;
   const total = end() + ps[ps.length - 1].offsetHeight;
   let next = pos + total / seconds * dt;
   const t = tops();
   if ($("stop").checked) {
-    const b = t.find(y => y > pos);
+    const b = t.find(y => y > pos + .001);
     if (b !== undefined && next >= b) { pos = b; pause(); return; }
   }
   if (next >= end()) { pos = end(); pause(); return; }
