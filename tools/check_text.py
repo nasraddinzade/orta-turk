@@ -207,6 +207,8 @@ def check(text, stems=None):
             v = set(tok) & (BACK | FRONT)
             if "k" in tok and v and v <= BACK and not t["cap"] and not known(tok, stems):
                 warns.append((ln, t["raw"], "k в слове с задними гласными. В тюркском корне здесь q"))
+            if re.search(r"[eiöü][^aeıioöuü]*ı", tok):
+                warns.append((ln, t["raw"], "ı после переднего гласного. По гармонии здесь i или ü"))
             if "q" in tok and v and v <= FRONT:
                 warns.append((ln, t["raw"], "q в слове с передними гласными. В тюркском корне здесь k"))
             if not t["cap"] and not known(tok, stems):
