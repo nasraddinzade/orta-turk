@@ -1,4 +1,4 @@
-# Orta Türk 0.1. Образцы текста
+# Orta Türk 0.2. Образцы текста
 
 Все тексты здесь написаны для этого проекта. Запасные слова даны в скобках при первом появлении, как требует правило пары.
 
@@ -9,17 +9,17 @@
 | Ayşe | Selam! Seniñ adıñ ne? | Привет! Как тебя зовут? |
 | Timur | Selam! Meniñ adım Timur. Seniñ adıñ ne? | Привет! Меня зовут Тимур. А тебя? |
 | Ayşe | Meniñ adım Ayşe. Sen ne yerden keldiñ? | Меня зовут Айше. Откуда ты приехал? |
-| Timur | Men Taşkentden keldim. Sen ne yerde yaşarsen? | Я приехал из Ташкента. А ты где живёшь? |
-| Ayşe | Men Bakuda yaşarmen. Sen bu yerge ne üçün keldiñ? | Я живу в Баку. Зачем ты сюда приехал? |
+| Timur | Men Taşkentden keldim. Sen ne yerde yaşamaqdasen? | Я приехал из Ташкента. А ты где живёшь? |
+| Ayşe | Men Bakuda yaşamaqdamen. Sen bu yerge ne üçün keldiñ? | Я живу в Баку. Зачем ты сюда приехал? |
 | Timur | Men bu yerge işlemek üçün keldim. Men muallimmen. | Я приехал сюда работать. Я учитель. |
 | Ayşe | Bek yahşı! Sen türk tillerini bilersen mi? | Очень хорошо! Ты знаешь тюркские языки? |
 | Timur | Men özbek tilini bilermen. Azerbaycan tilini köp (çoq) añlarmen, amma söyley bilmezmen. | Я знаю узбекский. Азербайджанский во многом понимаю, но говорить не могу. |
-| Ayşe | Endi biz birge söylermiz. Sağ bol! | Теперь мы поговорим вместе. Будь здоров! |
-| Timur | Sağ bol! Erte körüşeyik. | Будь здоров! Давай увидимся завтра. |
+| Ayşe | Endi biz birge söyleyecekmiz. Sağ bol! | Теперь мы поговорим вместе. Будь здоров! |
+| Timur | Sağ bol! Erteñ (yarın) körüşeyik. | Будь здоров! Давай увидимся завтра. |
 
 ## 2. Гость
 
-Aqşam bizniñ üyümüze (evimize) bir qonaq keldi. O uzaq yoldan kelgen edi ve bek aç edi. Atam oña «Hayırlı aqşam, üyge kiriñiz» deyip aytdı. Anam çay ve nan (ekmek) keltirdi. Qonaq çay içdi ve bizge öz şehiri haqqında söyledi. Onıñ şehiri deñizniñ yanında, o yerde qış bek soğuq bolmaz. Biz onı tañğa qadar eşitdik. Erte o ketecek, amma biz onı unutmazmiz.
+Aqşam bizniñ üyümüze (evimize) bir qonaq keldi. O uzaq (yıraq) yoldan kelgen edi ve bek aç edi. Atam oña «Hayırlı aqşam, üyge (evge) kiriñiz» deyip aytdı. Anam çay ve nan (ekmek) keltirdi. Qonaq çay içdi ve bizge öz şehiri haqqında söyledi. Onıñ şehiri deñizniñ yanında, o yerde qış bek soğuq bolmaz. Biz onı tañğa qadar eşitdik. Erteñ (yarın) o ketecek, amma biz onı unutmayacaqmiz.
 
 Перевод. Вечером к нам в дом пришёл гость. Он пришёл издалека и был очень голоден. Отец сказал ему: «Добрый вечер, входите в дом». Мать принесла чай и хлеб. Гость выпил чаю и рассказал нам о своём городе. Его город у моря, зима там не очень холодная. Мы слушали его до рассвета. Завтра он уйдёт, но мы его не забудем.
 
@@ -65,12 +65,12 @@ Aqşam bizniñ üyümüze (evimize) bir qonaq keldi. O uzaq yoldan kelgen edi ve
 | tañğa | tana | dana | tongga | tañğa | tañğa |
 | qadar | kadar | qədər | qadar | deyin | qädär |
 | eşitdik | işittik | eşitdik | eshitdik | estidik | işettek |
-| erte | yarın | sabah | ertaga | erteñ | irtägä |
+| erteñ (yarın) | yarın | sabah | ertaga | erteñ | irtägä |
 | ketecek | gidecek | gedəcək | ketadi | ketedi | kitäçäk |
 | amma | ama | amma | ammo | biraq | ämma |
-| unutmazmiz | unutmayız | unutmarıq | unutmaymiz | umıtpaymız | onıtmabız |
+| unutmayacaqmiz | unutmayacağız | unutmayacağıq | unutmaymiz | umıtpaymız | onıtmayaçaqbız |
 
-Что видно из таблицы. Почти в каждой строке слово Orta Türk узнаётся во всех пяти языках. Самые слабые места. Слово bek для азербайджанца и узбека. Слово erte для азербайджанца. Слово qadar для казаха. Слова nan и ekmek, поэтому они идут парой.
+Что видно из таблицы. Почти в каждой строке слово Orta Türk узнаётся во всех пяти языках. Самые слабые места. Слово bek для азербайджанца и узбека. Слово «завтра», поэтому оно идёт постоянной парой erteñ (yarın). Слово qadar для казаха. Слова nan и ekmek, поэтому они идут парой.
 
 ## 3. Первая статья Всеобщей декларации прав человека
 
@@ -86,13 +86,13 @@ Bütün insanlar azat (erkin) toğar, olar qadirde ve haqlarda teñ. Olarda aqı
 
 Левый столбец это не цитаты. Это фразы, которые я построил сам по грамматическим признакам, замеченным в текстах Ortaq türkçe (настоящее на -adı, bile, emes, dep, hazır, burun, -a al-, qayda). Автор проекта мог бы сказать иначе.
 
-| Смысл | По признакам Ortaq türkçe | Orta Türk 0.1 |
+| Смысл | По признакам Ortaq türkçe | Orta Türk 0.2 |
 |---|---|---|
-| Он говорит, что придёт с другом | «Men dostum bile kelemin» dep aytadı | «Men dostum ile kelermen» deyip aytar |
-| Это не моя книга | Bu menim kitabım emes | Bu meniñ kitabım degil |
+| Он говорит, что придёт с другом | «Men dostum bile kelemin» dep aytadı | «Men dostum ile kelecekmen» deyip aytmaqda |
+| Это не моя книга | Bu menim kitabım emes | Bu meniñ kitabım degil (emes) |
 | Сейчас я читаю | Hazır men oquymın | Endi men oqumaqdamen |
 | Раньше он не мог прийти | Burun o kele almadı | Evvel o kele bilmedi |
-| Где ты живёшь? | Sen qayda yaşaysıñ? | Sen ne yerde yaşarsen? |
+| Где ты живёшь? | Sen qayda yaşaysıñ? | Sen ne yerde yaşamaqdasen? |
 
 Что увидит турок или азербайджанец в левом столбце.
 
@@ -104,12 +104,12 @@ Bütün insanlar azat (erkin) toğar, olar qadirde ve haqlarda teñ. Olarda aqı
 
 Что увидит казах или узбек в правом столбце.
 
-1. ile не узнает, но ни с чем не спутает. deyip разберёт как de- с окончанием. aytar поймёт как «скажет, говорит».
-2. degil казах сблизит с tügil, узбек может не узнать. Это самое слабое место правого столбца.
+1. ile не узнает, но ни с чем не спутает. deyip разберёт как de- с окончанием. aytmaqda разберёт как «в говорении», то есть говорит.
+2. degil не узнает, но рядом в скобках стоит родное emes.
 3. oqumaqdamen узбек узнает сразу (o‘qimoqdaman). Казах разберёт по частям.
 4. evvel узнают оба (avval, äwel). kele bilmedi поймут как «не сумел прийти».
 5. ne yerde поймут оба.
 
-Вывод. В левом столбце у огуза четыре ложных прочтения на пять фраз. В правом столбце у казаха и узбека ложных прочтений нет, есть два незнакомых слова (ile, degil), которые не вводят в заблуждение. Это и есть цель проекта. Незнакомое лучше ложно понятного.
+Вывод. В левом столбце у огуза четыре ложных прочтения на пять фраз. В правом столбце у казаха и узбека есть незнакомые слова (ile, degil), но для degil рядом стоит запасное emes. Имитация чтения позже показала, что без запасного слова degil читается как «скажи», поэтому в версии 0.2 пара стала постоянной.
 
 Это рассуждение, а не замер. Оно показывает, что именно надо проверить на людях. План проверки в `validation/test-plan.md`.
