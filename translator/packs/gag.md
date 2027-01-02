@@ -87,7 +87,8 @@
 
 1. После каждого degil стоит (emes). После каждого üy стоит (ev) с тем же окончанием. То же для kece (tün), dün (keçe), erteñ (yarın), qapa- (yap-), rahmet (teşekkür).
 2. У каждого слова, у которого в словаре есть запасное, оно дано в скобках при первом появлении. Проверь хотя бы самые частые. köp (çoq), ket- (bar-), bala (çocuq), adam (kişi), yahşı (iyi), yaman (kötü), büyük (ulu), sebebi (çünki), küt- (bekle-), tile- (iste-), söyle- (ayt-), tañ (sabah), aqşam (keç), aqça (pul), nan (ekmek).
-3. Слово в скобках несёт то же окончание, что и главное, и по своей собственной гармонии. hatıñnı (mektubuñnu), yaqasında (sahilinde), bahalar (fiyatlar), eşikni, а не eşiğini. Окончание не ставится после скобки.
+3. В тексте нет ни одного дефиса из словаря. Не küt- (bekle-)dik, а kütdik (bekledik).
+   Слово в скобках несёт то же окончание, что и главное, и по своей собственной гармонии. hatıñnı (mektubuñnu), yaqasında (sahilinde), bahalar (fiyatlar), eşikni, а не eşiğini. Окончание не ставится после скобки.
 4. Нет ни одного слова из списка запретов.
 5. Действие «сейчас» стоит в -maqda, обычное в -ar, будущее в -acaq.
 6. «Твой» и «его» не перепутаны. И «твой» не добавлен там, где его нет. «Родной язык» это ana tili, ana tilini. adamıñnı «твоего», adamını «его». Винительный после -ım, -ıñ это -nı.
@@ -380,6 +381,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | bizim, sizim | | bizniñ, sizniñ |
 | dava в значении «лекарство» | турок читает «судебный иск» | derman (darı) |
 | qat в значении «раз» | значит «слой» | defa (marta) |
+| ket- (bar-)ar, söyle- (ayt-)medi | в тексте нет основ с дефисом. Каждое слово пары пишется целиком, с полным окончанием | keter (barar), söylemedi (aytmadı) |
 | avul (köy)da | окончание ставится до скобки и внутри неё | avulda (köyde) |
 | dil, dağ, göz, gel- (огузское озвончение) | см. правило начального согласного | til, tağ, köz, kel- |
 
@@ -928,6 +930,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 одежда = kiyim
 один = bir
 ожидать = küt- (bekle-)
+ожог = küyük (yanıq)
 озеро = köl
 окно = pencere (tereze)
 он, она = o
@@ -1014,6 +1017,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 подключаться = bağlan-. internetge bağlanıñız «подключитесь к интернету»
 поднимать = kötür-
 подниматься, выходить = çıq-
+подозреваемый = şübheli
 подписать, заключить (договор) = imzala-
 подтвердить = tasdıqla-
 поезд = poyezd (tren)
@@ -1225,6 +1229,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 снижаться, уменьшаться = azal- (kemi-)
 снизить, сократить = azalt-
 снова = yene
+снова, ещё раз = yañıdan (yene)
 собака = it (köpek)
 собирать = topla- (yığ-)
 собрать = topla- (yığ-)
@@ -1260,6 +1265,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 сразу = derhal
 среда = üçünçü kün
 средство = vasıta
+стабильный = stabil
 стадион = stadion
 старшая сестра = apa (abla). opa, әпкә, апа. У киргизов apa «мать»
 старший брат = büyük qardaş (ağa)
@@ -1372,8 +1378,10 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 фильм, кино = film (kino). film kör- «смотреть фильм»
 финансы = maliye (finans)
 хвост = quyruq
+химический = himiyalıq (kimyevi)
 хлеб = nan (ekmek)
 ходить = yür-
+хозяин, владелец = iye (sahip)
 холм = töpe
 холодный = soğuq
 хороший = yahşı (iyi)
@@ -1818,6 +1826,8 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 
 Слова. не diil. и hem. мне bana. тебе sana. деревня küü. дорога yol. рыба balık. яблоко alma. тяжёлый aar. камень taş. поднять kaldır-. слышать işit-. собака köpek. птица kuş. город kasaba. не могу -ämeerim, kaldıramêêrım. мы сделаем gidecez. но ama. сейчас şindi. вчера dün. завтра yaarın. ночью gecä. летом yazın. дом ev, evdä. отец boba. сын ool, çocuk. ребёнок uşak. брат kardaş. гость musaafir. хороший islää. холодный suuk. дерево aaç. лошадь beygir. вода su. еда imää. почему neçin. какой nesoy, angı. как nicä. где neredä. каждый herbir. потом sora. для deyni, için. когда пришёл geldiynän. чтобы пить içmää deyni. они onnar.
 
+Ещё слова. спать uyu-. больной hasta. друг dost. свадьба düün. ничего hiç bişey. дать ver-. строить kur-. закончить bitir-. открыться açıl-. узнавать tanı-. видеть gör-. читать oku-. сидеть otur-. есть iy-. рука el. голова baş. работа iş. человек adam. женщина karı. девушка kız. молоко süt. хлеб ekmek. соль tuz. дверь kapu. окно pençerä. улица sokak. маленький küçük. большой büük. длинный uzun. старый eski. чёрный kara. белый biyaz. красный kırmızı. быстро çabuk. здесь burada. там orada. мало az. новый eni. бывает oler. открыть aç-. «Когда» в вопросе ne zaman, açan. «Моего отца» bobamın. «Не видели» görmädik. «Откроется» açılacek. «На свадьбу» düünä. «Твоя мать» senin anan.
+
 Формы глагола и имени.
 
 | | я | ты | он | мы | вы | они |
@@ -2028,7 +2038,8 @@ Orta Türk. **Men üyge (evge) kelgende anam aş (yemek) pişirmekde edi.**
 
 1. После каждого degil стоит (emes). После каждого üy стоит (ev) с тем же окончанием. То же для kece (tün), dün (keçe), erteñ (yarın), qapa- (yap-), rahmet (teşekkür).
 2. У каждого слова, у которого в словаре есть запасное, оно дано в скобках при первом появлении. Проверь хотя бы самые частые. köp (çoq), ket- (bar-), bala (çocuq), adam (kişi), yahşı (iyi), yaman (kötü), büyük (ulu), sebebi (çünki), küt- (bekle-), tile- (iste-), söyle- (ayt-), tañ (sabah), aqşam (keç), aqça (pul), nan (ekmek).
-3. Слово в скобках несёт то же окончание, что и главное, и по своей собственной гармонии. hatıñnı (mektubuñnu), yaqasında (sahilinde), bahalar (fiyatlar), eşikni, а не eşiğini. Окончание не ставится после скобки.
+3. В тексте нет ни одного дефиса из словаря. Не küt- (bekle-)dik, а kütdik (bekledik).
+   Слово в скобках несёт то же окончание, что и главное, и по своей собственной гармонии. hatıñnı (mektubuñnu), yaqasında (sahilinde), bahalar (fiyatlar), eşikni, а не eşiğini. Окончание не ставится после скобки.
 4. Нет ни одного слова из списка запретов.
 5. Действие «сейчас» стоит в -maqda, обычное в -ar, будущее в -acaq.
 6. «Твой» и «его» не перепутаны. И «твой» не добавлен там, где его нет. «Родной язык» это ana tili, ana tilini. adamıñnı «твоего», adamını «его». Винительный после -ım, -ıñ это -nı.

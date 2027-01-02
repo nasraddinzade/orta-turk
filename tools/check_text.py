@@ -217,10 +217,42 @@ def reharmonize(tok, stems, single=2):
     return tok
 
 
+def attach(stem, suf):
+    """Присоединяет окончание: гармония, стечение гласных, озвончение q и k."""
+    st, suf = low(stem), low(suf)
+    V = BACK | FRONT
+    if st[-1] in V and suf[0] in V:
+        suf = suf[1:] if re.fullmatch(r"[ae]r\w*|[ıiuü]p|[ıiuü]n?\w{0,2}", suf) else "y" + suf
+    elif suf[0] in V and st[-1] in "qk" and len(st) > 2:
+        st = st[:-1] + SOFT[st[-1]]
+    prev = [c for c in st if c in V][-1]
+    out, inv = "", next((i for i in INVARIANT if suf.endswith(i) and suf != "siz"), "")
+    body = suf[:len(suf) - len(inv)] if inv else suf
+    for c in body:
+        if c in "ıiuü":
+            c = HIGH[prev]
+        elif c in "ae":
+            c = "a" if prev in BACK else "e"
+        elif c in "qk":
+            c = "q" if prev in BACK else "k"
+        elif c in "ğg":
+            c = "ğ" if prev in BACK else "g"
+        if c in V:
+            prev = c
+        out += c
+    res = st + out + inv
+    return res[0].upper() + res[1:] if stem[0].isupper() else res
+
+
 def fix(text, stems=None):
     """Безопасные исправления: апостроф перед окончанием, гармония, кетти -> кетди. Смысл не трогает."""
     stems = load_stems() if stems is None else stems
     text = re.sub(r"(?<=[^\W\d_])['’ʼ](?=[^\W\d_])", "", text)
+
+    # ket- (bar-)ar -> keter (barar). avul (köy)da -> avulda (köyde)
+    L = r"[^\W\d_]"
+    text = re.sub(rf"({L}+)-? \(({L}+)-?\)-?({L}+)", lambda m: f"{attach(m[1], m[3])} ({attach(m[2], m[3])})", text)
+    text = re.sub(rf"({L}+)-({L}+) \(({L}+)-\2\)", lambda m: f"{attach(m[1], m[2])} ({attach(m[3], m[2])})", text)
 
     def one(m):
         w = m.group(0)
@@ -356,7 +388,7 @@ SELF_TEST = [
 ]
 SELF_TEST_WARN = [("Sözüñni kördim.", 2), ("Sözüñnü kördüm, üyüñ (eviñ) güzel.", 0), ("Bu yerde çekmek bolmez.", 1), ("Balalar oynamaqdaler.", 1), ("Eger bolseñ, kel.", 1),
                   ("Balalar oynamaqdalar, biz baqacaqmiz, olar keterler, sen hastasen.", 0)]
-SELF_TEST_UNKNOWN = ("Anam fabrikada işlemekde, prezident kitaphanağa keldi.", ["fabrikada"])
+SELF_TEST_UNKNOWN = ("Anam laboratoriyada işlemekde, prezident kitaphanağa keldi.", ["laboratoriyada"])
 
 
 def self_test():
@@ -385,6 +417,11 @@ def self_test():
 
 
 SELF_TEST_FIX = [
+    ("O her kün işge ket- (bar-)ar.", "O her kün işge keter (barar)."),
+    ("O maña hiç ne söyle- (ayt-)medi.", "O maña hiç ne söylemedi (aytmadı)."),
+    ("Biz olarnı küt- (bekle-)dik.", "Biz olarnı kütdük (bekledik)."),
+    ("Anam dükan (magazin)dan süt aldı.", "Anam dükandan (magazinden) süt aldı."),
+    ("Biz erteñ (yarın) qayt- (dön-)acaqmiz.", "Biz erteñ (yarın) qaytacaqmiz (dönecekmiz)."),
     ("Men onı kördim, o ketti.", "Men onı kördüm, o ketdi."),
     ("Bu yerde çekmek bolmez, resmiñnı, oyunı.", "Bu yerde çekmek bolmaz, resmiñni, oyunu."),
     ("Balalar oynamaqdaler, biz baqacaqmiz.", "Balalar oynamaqdalar, biz baqacaqmiz."),

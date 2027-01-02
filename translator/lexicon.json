@@ -2,7 +2,7 @@
  "meta": {
   "language": "Orta Türk",
   "version": "0.2",
-  "count": 1048,
+  "count": 1054,
   "pair_rule": {
    "always": "запасное слово в скобках каждый раз",
    "first": "запасное слово в скобках при первом появлении в тексте"
@@ -9439,6 +9439,60 @@
    "spare": "bazar küni",
    "pair": "first",
    "section": "дни",
+   "note": ""
+  },
+  {
+   "meaning_ru": "хозяин, владелец",
+   "meaning_en": "",
+   "word": "iye",
+   "spare": "sahip",
+   "pair": "first",
+   "section": "общество",
+   "note": "ega, ие, ия, eye. У турок и азербайджанцев sahip"
+  },
+  {
+   "meaning_ru": "ожог",
+   "meaning_en": "",
+   "word": "küyük",
+   "spare": "yanıq",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "химический",
+   "meaning_en": "",
+   "word": "himiyalıq",
+   "spare": "kimyevi",
+   "pair": "first",
+   "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "подозреваемый",
+   "meaning_en": "",
+   "word": "şübheli",
+   "spare": "",
+   "pair": "",
+   "section": "признаки",
+   "note": "общее арабское"
+  },
+  {
+   "meaning_ru": "стабильный",
+   "meaning_en": "",
+   "word": "stabil",
+   "spare": "",
+   "pair": "",
+   "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "снова, ещё раз",
+   "meaning_en": "",
+   "word": "yañıdan",
+   "spare": "yene",
+   "pair": "first",
+   "section": "время",
    "note": ""
   }
  ]

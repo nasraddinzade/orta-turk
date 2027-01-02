@@ -4,6 +4,8 @@
   echo "Олар ҳәр жыл барады" | python3 tools/check_native.py nog
   python3 tools/check_native.py --self-test
 
+  python3 tools/check_native.py nog --fix файл.txt   исправить чужие буквы и слова
+
 Ловит только подмену соседним языком. Смысл и все окончания не проверяет.
 Если рядом собраны анализаторы Apertium (см. tools/README-morph.md), флаг --morph
 добавляет список слов, которых не знает морфологический анализатор.
@@ -69,6 +71,37 @@ def check(lang, text):
     return out
 
 
+MAP = {
+    "nog": [("ңъ", "нъ"), ("ң", "нъ"), ("қ", "к"), ("ғ", "г"), ("ҳ", ""), ("ә", "аь"), ("ө", "оь"), ("ү", "уь"), ("ў", "в"), ("і", "и"), ("ауы", "авы"), ("p", "п")],
+    "kum": [("ң", "нг"), ("қ", "къ"), ("ғ", "гъ"), ("ҳ", "гь"), ("ө", "оь"), ("ү", "уь"), ("ә", "е"), ("ҷ", "ч")],
+    "krc": [("ң", "нг"), ("қ", "къ"), ("ғ", "гъ"), ("ҳ", "х"), ("ө", "ё"), ("ү", "ю")],
+    "crh": [("ı̇", "i"), ("w", "v")], "gag": [("ğ", ""), ("ñ", "n")],
+    "kaa": [("ñ", "ń"), ("ğ", "ǵ"), ("ö", "ó"), ("ü", "ú"), ("y ", "y ")],
+}
+SWAP = {
+    "nog": {"маган": "мага", "саган": "сага", "меган": "мага", "хазир": "аьли", "амма": "ама", "емес": "тувыл", "ушын": "уьшин", "менен": "мен", "эмиш": "экен", "анангъ": "ананъ"},
+    "kum": {"сага": "сагъа", "мага": "магъа", "су": "сув", "хазир": "гьали", "онынг": "ону", "атамнынг": "атамны", "сенинг": "сени", "менинг": "мени", "бериңиз": "беригиз", "көрмедик": "гёрмедик", "ишлейман": "ишлеймен", "билмейман": "билмеймен"},
+    "krc": {"амма": "алай а", "онынг": "аны", "сенинг": "сени", "менинг": "мени", "олар": "ала", "балалар": "сабийле", "янгы": "джангы", "янгъы": "джангы"},
+    "crh": {"her": "er", "sonra": "soñ", "sana": "saña", "bana": "maña", "denizge": "deñizge", "deniz": "deñiz", "su": "suv", "soğuq": "suvuq", "benim": "menim", "meniñ": "menim", "ağrıya": "ağıra", "kapalı": "qapalı", "ister": "istey"},
+    "gag": {"yeni": "eni", "baba": "boba", "değil": "diil", "iyi": "islää", "haçan": "açan", "anañ": "anan", "bobanın": "bobamın", "oğlum": "oolum", "ben": "bän", "sen": "sän", "onlar": "onnar", "şimdi": "şindi", "yarın": "yaarın"},
+    "kaa": {"kelesen": "keleseń"},
+}
+
+
+def fix(lang, text):
+    """Чужие буквы и самые частые чужие слова. Грамматику не трогает."""
+    def one(m):
+        w = m.group(0); lw = low(w, lang)
+        if lw not in SWAP.get(lang, {}):
+            for a, b in MAP.get(lang, []):
+                lw = lw.replace(a, b)
+        new = SWAP.get(lang, {}).get(lw, lw)
+        if new == low(w, lang):
+            return w
+        return new[0].upper() + new[1:] if w[0].isupper() else new
+    return re.sub(r"[^\W\d_]+", one, text)
+
+
 def morph(lang, text):
     d = Path(os.environ.get("TURKIC_MORPH", str(Path.home() / "morph")))
     sys.path.insert(0, str(d))
@@ -91,6 +124,8 @@ if __name__ == "__main__":
         print(f"самопроверка: {len(TESTS) - bad} из {len(TESTS)}"); sys.exit(bool(bad))
     lang = a[0]; files = [x for x in a[1:] if not x.startswith("--")]
     text = Path(files[0]).read_text(encoding="utf8") if files else sys.stdin.read()
+    if "--fix" in a:
+        sys.stdout.write(fix(lang, text)); sys.exit(0)
     errs = check(lang, text)
     for n, w, m in errs: print(f"ОШИБКА строка {n}: {w}. {m}")
     if "--morph" in a: print("Анализатор не знает:", ", ".join(morph(lang, text)) or "всё узнано")
