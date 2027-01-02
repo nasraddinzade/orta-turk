@@ -191,11 +191,15 @@ def reharmonize(tok, stems, single=2):
     """Переписывает гласные окончаний по гармонии, если основа есть в словаре. Иначе возвращает слово как есть."""
     if tok in FUNCTION or tok in stems:
         return tok
+    verbs = verb_stems()
     for n in range(len(tok) - 1, 1, -1):
         pre, rest = tok[:n], tok[n:]
         cands = [pre] + [pre[:-1] + h for h, soft in SOFT.items() if soft == pre[-1]]
         if not any(c in stems for c in cands) or not _suffix_chain(rest, single=single):
             continue
+        if not any(c in verbs for c in cands):  # имя: короткие основы и глагольные суффиксы не подходят
+            if len(pre) < 3 or not _suffix_chain(rest, single=0) and not re.fullmatch(r"\w*[mñıiuüae]", rest):
+                continue
         tail = ""
         for inv in INVARIANT:
             if rest.endswith(inv) and not (inv == "siz" and rest == "siz"):
@@ -210,6 +214,8 @@ def reharmonize(tok, stems, single=2):
                 c = HIGH[prev]
             elif c in "ae":
                 c = "a" if prev in BACK else "e"
+            elif c in "qk":
+                c = "q" if prev in BACK else "k"
             if c in BACK | FRONT:
                 prev = c
             out += c
@@ -248,6 +254,8 @@ def fix(text, stems=None):
     """Безопасные исправления: апостроф перед окончанием, гармония, кетти -> кетди. Смысл не трогает."""
     stems = load_stems() if stems is None else stems
     text = re.sub(r"(?<=[^\W\d_])['’ʼ](?=[^\W\d_])", "", text)
+    text = re.sub(r"(acaq|ecek|maqda|mekde|ğan|gen)(m|s)[ıuü]z\b", r"\1\2iz", text)
+    text = re.sub(r"(acaq|ecek|maqda|mekde|ğan|gen)(m|s)an\b", r"\1\2en", text)
 
     # ket- (bar-)ar -> keter (barar). avul (köy)da -> avulda (köyde)
     L = r"[^\W\d_]"
@@ -257,6 +265,8 @@ def fix(text, stems=None):
     def one(m):
         w = m.group(0)
         t = low(w)
+        if t in ("künki", "dünki"):  # -ki не меняется
+            return w
         if set(t) - ALPHABET - {"-"} or (len(w) > 1 and w[:2].isupper()):
             return w
         m2 = re.fullmatch(r"(\w*[tkpqçş])t([ıiuü](?:m|ñ|q|k|lar|ler|ñız|ñiz)?)", t)
@@ -270,7 +280,17 @@ def fix(text, stems=None):
     return WORD.sub(one, text)
 
 
+_VERBS = None
+
+
 def verb_stems():
+    global _VERBS
+    if _VERBS is None:
+        _VERBS = _verb_stems()
+    return _VERBS
+
+
+def _verb_stems():
     path = ROOT / "translator" / "lexicon.json"
     out = set()
     if path.exists():
@@ -417,6 +437,7 @@ def self_test():
 
 
 SELF_TEST_FIX = [
+    ("Biz baracaqmız, media devlete mensüp, olar konsert beracaq.", "Biz baracaqmiz, media devlete mensüp, olar konsert berecek."),
     ("O her kün işge ket- (bar-)ar.", "O her kün işge keter (barar)."),
     ("O maña hiç ne söyle- (ayt-)medi.", "O maña hiç ne söylemedi (aytmadı)."),
     ("Biz olarnı küt- (bekle-)dik.", "Biz olarnı kütdük (bekledik)."),

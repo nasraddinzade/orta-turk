@@ -1,0 +1,44 @@
+прогон,код или номера,оценка,перевод,что не так
+бытовые 1,tk2,1,"Su ıssı boldı, çay içeyik.",гармония
+бытовые 1,uz2,1,"Balalar (çocuqlar) uyuqlamaqda, jim bol.",tınç
+бытовые 1,uz3,1,O her kün işge ket- (bar-)ar.,пара с дефисом
+бытовые 1,ug1,1,Men erteñ (yarın) bazarğa ket- (bar-)ecekmen.,пара с дефисом
+бытовые 1,kk3,1,Anam dükan (magazin)dan süt aldı.,окончание оторвано
+бытовые 1,ky2,1,O maña hiç ne söyle- (ayt-)medi.,пара с дефисом
+бытовые 1,tt2,1,Biz olarnı küt- (bekle-)dik.,пара с дефисом
+бытовые 1,tt3,0,Ana şehirde yaşamaqda.,апа «сестра» стала матерью
+бытовые 1,ba1,1,Men işimde bitirdim.,işimni
+бытовые 1,ba2,1,Biz erteñ (yarın) qayt- (dön-)acaqmiz.,пара с дефисом
+бытовые 2,tr1,1,Atam üyüme (evime) keç keldi.,üyge
+бытовые 2,uz1,1,Qızım mektepden keç qaytdı (döndi).,гармония
+бытовые 2,kk2,1,Balalar bağda (bağçada) oynamaqdalar.,tışarıda
+бытовые 2,ky1,0,Men bu kitapnı oqudum.,«не читал» стало «читал»
+бытовые 2,tt1,1,Biz erteñ (yarın) avulğa (köyge) ketecekmiz (baracaqmız).,baracaqmiz
+бытовые 2,tt2,1,Onıñ oğlı doktor (hekim).,гармония
+новости 1,tr521,1,"Toyota, Subaruda olan payını protsent (yüzde) 20-dan artıq arttıracaq dedi.","olan, согласование"
+новости 1,az137,1,İtlerini (köpeklerini) yürütmegen hayvan egelerine 2700 dollar aqça cezası alacaq.,согласование
+новости 1,az420,1,2006-nçı yılda yañıdan prezident bolıp ülkeni ziyaret etdi.,гармония
+новости 1,az568,0,"Hindistanıñ askeri (harbi) komandası (taqım) kemisi qaza (avariya) uğradı, iki adam (kişi) öldü.",воздушное судно стало кораблём
+новости 1,uz170,1,"O ciddi kuyiş yaralarından soñ ağır, amma stabil halda hastahanada.",küyük
+новости 1,uz158,1,Bu vaqıtda Qazaqıstanda 70-den 80-e qadar (deyin) proyekt (layiha) etildi.,"80-ge, связь"
+новости 1,ky280,1,İkinçi maşinanıñ (arabanıñ) içinden üç şübhelü adam (kişi) tüşgen.,şübheli
+новости 1,ba392,0,Afrika bazarında yüzlerle delfin helak bolğan.,берег стал рынком
+новости 2,kk147,0,1990-nçı yıllarnıñ başında bu tağlı infrastrukturanıñ hiç dini qatnaşı yoq deyip oyladı.,каменная стала горной
+новости 2,ky406,0,Erteñ tañda mektepge barmaqda olan oquvçılarnıñ közi aldında bunı et-iñiz.,«утром» стало «завтра утром»
+новости 2,ba719,0,"Sızıntıya qarşı, Aq saray bu söhbeti soñradan yaşırmaqda.",жалоба стала утечкой
+новости 2,остальные 10,1,,"гармония, чужие буквы, запрещённые формы"
+"новости 2, второй проход",az264,1,Videoda Pirzada bir neçe yılan ve bir timsah ile poz bergende körünğen.,körüngen
+"новости 2, второй проход",ky406,1,Erteñ tañda (sabahda) mektepge barğan mektep oquvçılarınıñ közü aldında bunı et-iñiz (qılıñız).,"лишнее erteñ, дефис"
+"новости 2, второй проход",ba719,1,"Şikayetge köre, Aq saray bu söhbeti soñradan yaşırmağa tırışdı (çalışdı).",yaşırmaqğa
+"новости 2, второй проход",az159,1,"Mütexasıslar ""elverişli investisiya mühiti ve qanunverici bazası sektornıñ ösüşine yardım etdi"" deyip söyledi (aytdı).","буква x, гармония"
+ногайский 1,"3,4,6,8,9,10,11,12,13,14,15,16",1,,"чужие буквы, мага, порядок слов"
+ногайский 2,"2,5,7,8,9",1,,"эрте, куьтип, чужие буквы"
+крымскотатарский 1,"2,3,4,6,7,9,10",1,,"keleceksiñ, yuqlay, quramız, ağıra, ola"
+крымскотатарский 2,"1,2,8,12",1,,"satın, turam, qayttı, чужая буква"
+гагаузский 1,"2,6,9,11,12,13,14",1,,"açan, bobamın, düünä, görmädik"
+гагаузский 2,"2,3,9",1,,"sabaalän, bileersin, olacan"
+кумыкский 1,"3,6,8,10,11,12,13,15",1,,"юхлай, авруй, чужие буквы"
+кумыкский 2,"1,2,3,5,7,9,10,12",1,,"хоншу, ону, сени, чужие буквы"
+карачаево-балкарский 1,"2,3,6,11,12,14,15",1,,"сабийле, ауруйду, келликсе"
+карачаево-балкарский 2,"1,11,12",1,,"хоншу, джазмады, ингирде"
+каракалпакский 1,2,1,,keleseń

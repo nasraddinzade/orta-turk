@@ -2,7 +2,7 @@
  "meta": {
   "language": "Orta Türk",
   "version": "0.2",
-  "count": 1054,
+  "count": 1070,
   "pair_rule": {
    "always": "запасное слово в скобках каждый раз",
    "first": "запасное слово в скобках при первом появлении в тексте"
@@ -9493,6 +9493,150 @@
    "spare": "yene",
    "pair": "first",
    "section": "время",
+   "note": ""
+  },
+  {
+   "meaning_ru": "на улице, снаружи",
+   "meaning_en": "",
+   "word": "tışarıda",
+   "spare": "tışqarıda",
+   "pair": "first",
+   "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "специалист",
+   "meaning_en": "",
+   "word": "mütehassis",
+   "spare": "uzman",
+   "pair": "first",
+   "section": "люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "условия, обстановка",
+   "meaning_en": "",
+   "word": "şarait",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "герой",
+   "meaning_en": "",
+   "word": "qahraman",
+   "spare": "",
+   "pair": "",
+   "section": "люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "находка",
+   "meaning_en": "",
+   "word": "tapıldıq",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "аккаунт",
+   "meaning_en": "",
+   "word": "akkaunt",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "юстиция",
+   "meaning_en": "",
+   "word": "adliye",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "остановить, заблокировать",
+   "meaning_en": "",
+   "word": "toqtat-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "запретить, запрещать",
+   "meaning_en": "",
+   "word": "yasaqla-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "разговор, беседа",
+   "meaning_en": "",
+   "word": "söhbet",
+   "spare": "",
+   "pair": "",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "мяч",
+   "meaning_en": "",
+   "word": "top",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "специальность, профессия",
+   "meaning_en": "",
+   "word": "meslek",
+   "spare": "kesip",
+   "pair": "first",
+   "section": "люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "база",
+   "meaning_en": "",
+   "word": "baza",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сектор, отрасль",
+   "meaning_en": "",
+   "word": "sektor",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "китайский, Китай",
+   "meaning_en": "",
+   "word": "Qıtay",
+   "spare": "Çin",
+   "pair": "first",
+   "section": "народы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "археология",
+   "meaning_en": "",
+   "word": "arheologiya",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
    "note": ""
   }
  ]
