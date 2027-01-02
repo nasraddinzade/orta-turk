@@ -2,7 +2,7 @@
  "meta": {
   "language": "Orta Türk",
   "version": "0.2",
-  "count": 664,
+  "count": 773,
   "pair_rule": {
    "always": "запасное слово в скобках каждый раз",
    "first": "запасное слово в скобках при первом появлении в тексте"
@@ -5984,6 +5984,987 @@
    "pair": "first",
    "section": "понятия",
    "note": "ertak, ертегі, erteki, әкият"
+  },
+  {
+   "meaning_ru": "показывать",
+   "meaning_en": "",
+   "word": "körset-",
+   "spare": "göster-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "слушать",
+   "meaning_en": "",
+   "word": "tıñla-",
+   "spare": "diñle-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "встречаться",
+   "meaning_en": "",
+   "word": "uçraş-",
+   "spare": "rastlaş-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "приглашать",
+   "meaning_en": "",
+   "word": "davet et-",
+   "spare": "çaqır-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "спасать",
+   "meaning_en": "",
+   "word": "qutqar-",
+   "spare": "qurtar-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "хранить, беречь",
+   "meaning_en": "",
+   "word": "saqla-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "У турок saklamak «прятать, хранить»"
+  },
+  {
+   "meaning_ru": "красть",
+   "meaning_en": "",
+   "word": "oğurla-",
+   "spare": "çal-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "обманывать",
+   "meaning_en": "",
+   "word": "alda-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "переводить (на язык)",
+   "meaning_en": "",
+   "word": "terceme et-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "tercüme, tarjima, тәрҗемә"
+  },
+  {
+   "meaning_ru": "помнить, вспоминать",
+   "meaning_en": "",
+   "word": "hatırla-",
+   "spare": "esle-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "считать, вычислять",
+   "meaning_en": "",
+   "word": "hisapla-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "рисовать",
+   "meaning_en": "",
+   "word": "çiz-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "платить",
+   "meaning_en": "",
+   "word": "töle-",
+   "spare": "öde-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "торопиться",
+   "meaning_en": "",
+   "word": "aşıq-",
+   "spare": "acele et-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "уставать",
+   "meaning_en": "",
+   "word": "yorul-",
+   "spare": "çarça-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "меняться",
+   "meaning_en": "",
+   "word": "özger-",
+   "spare": "degiş-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "обещать",
+   "meaning_en": "",
+   "word": "vade ber-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "исправлять, чинить",
+   "meaning_en": "",
+   "word": "tüzet-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "разрушать",
+   "meaning_en": "",
+   "word": "yıq-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "зажигать",
+   "meaning_en": "",
+   "word": "yaq-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "вешать",
+   "meaning_en": "",
+   "word": "as-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "чистить",
+   "meaning_en": "",
+   "word": "temizle-",
+   "spare": "tazala-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "измерять",
+   "meaning_en": "",
+   "word": "ölçe-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "наполнять",
+   "meaning_en": "",
+   "word": "toldur-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "жениться, выходить замуж",
+   "meaning_en": "",
+   "word": "üylen-",
+   "spare": "evlen-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "чувствовать",
+   "meaning_en": "",
+   "word": "his et-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "казаться, быть видным",
+   "meaning_en": "",
+   "word": "körün-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "решать, принимать решение",
+   "meaning_en": "",
+   "word": "qarar ber-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "соглашаться",
+   "meaning_en": "",
+   "word": "razı bol-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "выходить",
+   "meaning_en": "",
+   "word": "çıq-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "добираться, доходить",
+   "meaning_en": "",
+   "word": "yet-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "оставлять",
+   "meaning_en": "",
+   "word": "qaldır-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "просить",
+   "meaning_en": "",
+   "word": "iltimas et-",
+   "spare": "rica et-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "погибать",
+   "meaning_en": "",
+   "word": "helak bol-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "стрелять, бросать",
+   "meaning_en": "",
+   "word": "at-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "руководить",
+   "meaning_en": "",
+   "word": "başqar-",
+   "spare": "yönet-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "создавать, организовывать",
+   "meaning_en": "",
+   "word": "qur-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "производить (товар)",
+   "meaning_en": "",
+   "word": "öndür-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "бог",
+   "meaning_en": "",
+   "word": "Alla",
+   "spare": "Tañrı",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "религия",
+   "meaning_en": "",
+   "word": "din",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "душа, жизнь",
+   "meaning_en": "",
+   "word": "can",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сон (сновидение)",
+   "meaning_en": "",
+   "word": "tüş",
+   "spare": "rüya",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "память",
+   "meaning_en": "",
+   "word": "hatıra",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "смысл, значение",
+   "meaning_en": "",
+   "word": "mena",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "anlam у турок новое слово"
+  },
+  {
+   "meaning_ru": "цель",
+   "meaning_en": "",
+   "word": "maqsat",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "результат",
+   "meaning_en": "",
+   "word": "netice",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "условие",
+   "meaning_en": "",
+   "word": "şart",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "возможность",
+   "meaning_en": "",
+   "word": "imkan",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "опыт",
+   "meaning_en": "",
+   "word": "tecribe",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "проблема",
+   "meaning_en": "",
+   "word": "problema",
+   "spare": "mesele",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "свобода",
+   "meaning_en": "",
+   "word": "azatlıq",
+   "spare": "erkinlik",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "независимость",
+   "meaning_en": "",
+   "word": "müsteqillik",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "буква",
+   "meaning_en": "",
+   "word": "harf",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "игрок",
+   "meaning_en": "",
+   "word": "oyunçı",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "команда (спорт)",
+   "meaning_en": "",
+   "word": "komanda",
+   "spare": "taqım",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "победа",
+   "meaning_en": "",
+   "word": "yeñiş",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сказать правду, правда",
+   "meaning_en": "",
+   "word": "haqıqat",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "польза, выгода",
+   "meaning_en": "",
+   "word": "fayda",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "организация",
+   "meaning_en": "",
+   "word": "teşkilat",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "представитель",
+   "meaning_en": "",
+   "word": "vekil",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "глава, руководитель",
+   "meaning_en": "",
+   "word": "başçı",
+   "spare": "başlıq",
+   "pair": "first",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "партия",
+   "meaning_en": "",
+   "word": "partiya",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "развитие, рост",
+   "meaning_en": "",
+   "word": "ösüş",
+   "spare": "gelişme",
+   "pair": "first",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "торговля",
+   "meaning_en": "",
+   "word": "ticaret",
+   "spare": "savda",
+   "pair": "first",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "банк",
+   "meaning_en": "",
+   "word": "bank",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "процент",
+   "meaning_en": "",
+   "word": "protsent",
+   "spare": "yüzde",
+   "pair": "first",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "миллиард",
+   "meaning_en": "",
+   "word": "milliard",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "безопасность",
+   "meaning_en": "",
+   "word": "havfsızlıq",
+   "spare": "güvenlik",
+   "pair": "first",
+   "section": "общество",
+   "note": "xavfsizlik, қауіпсіздік, howpsuzlyk"
+  },
+  {
+   "meaning_ru": "опасность",
+   "meaning_en": "",
+   "word": "havf",
+   "spare": "tehlike",
+   "pair": "first",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "нападение, атака",
+   "meaning_en": "",
+   "word": "hücum",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "оружие",
+   "meaning_en": "",
+   "word": "qural",
+   "spare": "silah",
+   "pair": "first",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "террорист",
+   "meaning_en": "",
+   "word": "terrorçı",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "преступление",
+   "meaning_en": "",
+   "word": "cinayet",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": "[лов] у турок cinayet «убийство»"
+  },
+  {
+   "meaning_ru": "раненый",
+   "meaning_en": "",
+   "word": "yaralı",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "жертва",
+   "meaning_en": "",
+   "word": "qurban",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "газета",
+   "meaning_en": "",
+   "word": "gazeta",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сведения, информация",
+   "meaning_en": "",
+   "word": "malumat",
+   "spare": "bilgi",
+   "pair": "first",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сайт",
+   "meaning_en": "",
+   "word": "sayt",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "студент",
+   "meaning_en": "",
+   "word": "student",
+   "spare": "talebe",
+   "pair": "first",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "учёный",
+   "meaning_en": "",
+   "word": "alim",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "писатель",
+   "meaning_en": "",
+   "word": "yazuvçı",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "чиновник, служащий",
+   "meaning_en": "",
+   "word": "memur",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "регион, область",
+   "meaning_en": "",
+   "word": "vilayet",
+   "spare": "bölge",
+   "pair": "first",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "столица",
+   "meaning_en": "",
+   "word": "paytaht",
+   "spare": "başkent",
+   "pair": "first",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "центр",
+   "meaning_en": "",
+   "word": "merkez",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "север",
+   "meaning_en": "",
+   "word": "şimal",
+   "spare": "kuzey",
+   "pair": "first",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "юг",
+   "meaning_en": "",
+   "word": "cenup",
+   "spare": "güney",
+   "pair": "first",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "восток",
+   "meaning_en": "",
+   "word": "şarq",
+   "spare": "doğu",
+   "pair": "first",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "запад",
+   "meaning_en": "",
+   "word": "ğarp",
+   "spare": "batı",
+   "pair": "first",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "аэропорт",
+   "meaning_en": "",
+   "word": "aeroport",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "минута",
+   "meaning_en": "",
+   "word": "minut",
+   "spare": "daqıqa",
+   "pair": "first",
+   "section": "время",
+   "note": ""
+  },
+  {
+   "meaning_ru": "век",
+   "meaning_en": "",
+   "word": "asır",
+   "spare": "",
+   "pair": "",
+   "section": "время",
+   "note": ""
+  },
+  {
+   "meaning_ru": "каждый день",
+   "meaning_en": "",
+   "word": "her kün",
+   "spare": "",
+   "pair": "",
+   "section": "время",
+   "note": ""
+  },
+  {
+   "meaning_ru": "каждый год",
+   "meaning_en": "",
+   "word": "her yıl",
+   "spare": "",
+   "pair": "",
+   "section": "время",
+   "note": ""
+  },
+  {
+   "meaning_ru": "утром",
+   "meaning_en": "",
+   "word": "tañda",
+   "spare": "sabahda",
+   "pair": "first",
+   "section": "время",
+   "note": ""
+  },
+  {
+   "meaning_ru": "вечером",
+   "meaning_en": "",
+   "word": "aqşamda",
+   "spare": "",
+   "pair": "",
+   "section": "время",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сразу",
+   "meaning_en": "",
+   "word": "derhal",
+   "spare": "",
+   "pair": "",
+   "section": "время",
+   "note": ""
+  },
+  {
+   "meaning_ru": "важный",
+   "meaning_en": "",
+   "word": "mühim",
+   "spare": "mañızlı",
+   "pair": "first",
+   "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "интересный",
+   "meaning_en": "",
+   "word": "qızıqlı",
+   "spare": "meraqlı",
+   "pair": "first",
+   "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "разный",
+   "meaning_en": "",
+   "word": "türlü",
+   "spare": "",
+   "pair": "",
+   "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "отдельный, особый",
+   "meaning_en": "",
+   "word": "ayrı",
+   "spare": "",
+   "pair": "",
+   "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "богатый",
+   "meaning_en": "",
+   "word": "bay",
+   "spare": "zengin",
+   "pair": "first",
+   "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "бедный",
+   "meaning_en": "",
+   "word": "yoqsul",
+   "spare": "faqır",
+   "pair": "first",
+   "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "счастливый",
+   "meaning_en": "",
+   "word": "bahtlı",
+   "spare": "",
+   "pair": "",
+   "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "грустный",
+   "meaning_en": "",
+   "word": "qayğılı",
+   "spare": "",
+   "pair": "",
+   "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "тихий, спокойный",
+   "meaning_en": "",
+   "word": "tınç",
+   "spare": "",
+   "pair": "",
+   "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "похожий",
+   "meaning_en": "",
+   "word": "ohşaş",
+   "spare": "beñzer",
+   "pair": "first",
+   "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "неправильный",
+   "meaning_en": "",
+   "word": "yañlış",
+   "spare": "hata",
+   "pair": "first",
+   "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "живой",
+   "meaning_en": "",
+   "word": "tiri",
+   "spare": "canlı",
+   "pair": "first",
+   "section": "признаки",
+   "note": ""
   }
  ]
 }
