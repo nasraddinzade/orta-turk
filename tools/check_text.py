@@ -1,0 +1,268 @@
+"""Проверка текста на Orta Türk 0.2.
+
+Ловит то, что можно поймать без понимания смысла: чужие буквы, запрещённые формы,
+пропущенные постоянные пары, слова вне словаря. Смысл и выбор времени скрипт не проверяет.
+
+Запуск:
+  python3 tools/check_text.py файл.txt
+  echo "Men kitap oquymen" | python3 tools/check_text.py
+  python3 tools/check_text.py --self-test
+
+Код выхода 1, если есть ошибки. Предупреждения на код выхода не влияют.
+"""
+import json, re, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+ALPHABET = set("abcçdefgğhıijkqlmnñoöprsştuüvyz")
+BACK, FRONT = set("aıou"), set("eiöü")
+WORD = re.compile(r"[^\W\d_]+(?:-[^\W\d_]+)*", re.U)
+
+
+def low(s):
+    return s.replace("I", "ı").replace("İ", "i").lower()
+
+
+# постоянные пары: (как узнать главное слово, с чего должно начинаться слово в скобках, подпись)
+ALWAYS = [
+    (re.compile(r"^degil"), "emes", "degil (emes)"),
+    (re.compile(r"^üy(?!ren|ret)"), "ev", "üy (ev)"),
+    (re.compile(r"^kece"), "tün", "kece (tün)"),
+    (re.compile(r"^dün(ki|den|ge)?$"), "keçe", "dün (keçe)"),
+    (re.compile(r"^erteñ"), "yarın", "erteñ (yarın)"),
+    (re.compile(r"^qapa(?!q)"), "yap", "qapa- (yap-)"),
+    (re.compile(r"^rahmet"), "teşekkür", "rahmet (teşekkür)"),
+]
+
+# запрещено вне скобок: (шаблон, что писать, почему)
+FORBIDDEN = [
+    (r"^(emes|emas|tügil|tüvil|tuvıl|däl|deyil|değil)\w*$", "degil (emes)", "слово «не» пишется только парой"),
+    (r"^(bile|bilen|birlen|bilan|menen|minen|bulan)$", "ile", "турок читает как «даже» или «знающий»"),
+    (r"^(dep|dip|tip|deb|diye|deye)$", "deyip", "огузы не узнают dep, остальные не узнают diye"),
+    (r"^eken\w*$", "emiş или ничего", "турок читает как «когда»"),
+    (r"^qayda(n|ğa)?$", "ne yerde", "азербайджанец читает как «правило»"),
+    (r"^qaçan$", "ne vaqıt", "турок читает как «убегающий»"),
+    (r"^(ben|bana|benim|beni|bende|benden)$", "men, maña, meniñ", "огузская форма"),
+    (r"^(var|vardı|varmı)$", "bar", "огузская форма"),
+    (r"^yok\w*$", "yoq", "k рядом с o пишется q"),
+    (r"^ol(du|dı|maq|acaq|ğan|sa|ma|up|ıp|ur)\w*$", "bol-", "карлуки читают ol- как «умер» или «взял»"),
+    (r"^yap(dı|tı|ar|maq|acaq|ıp|ğan|maqda|ma)\w*$", "et- (qıl-)", "у большинства yap- значит «закрывать»"),
+    (r"^(çünki|çünkü)$", "sebebi (çünki)", "казахи и киргизы не знают"),
+    (r"^(şimdi|indi|häzir|hozir|qazir|azır|hezir)$", "endi", "местное слово"),
+    (r"^(nerede|nereye|nereden|harada|nirede|qayerda)$", "ne yerde, ne yerge, ne yerden", "местное слово"),
+    (r"^(için|uchun|üşin|öçen|içün)$", "üçün", "местный облик"),
+    (r"^(gibi|kimi|kebek|sıyaqtı|yimik)$", "kibi", "местный облик"),
+    (r"^(ama|lakin|biraq|biroq|emma)$", "amma", "местный облик"),
+    (r"^(evet|hayır|beli|iye|äye|ooba)$", "he, yoq", "местное слово"),
+    (r"^(ol|ul|u|al)$", "o", "местоимение «он» пишется o"),
+    (r"^(ular|alar|onlar)\w*$", "olar", "местоимение «они» пишется olar"),
+    (r"^(dil|dağ|diş|dört|göz|gel\w*|gün|gör\w*|git\w*|gece)$", "til, tağ, tiş, tört, köz, kel-, kün, kör-, ket-, kece",
+     "огузское озвончение начала слова"),
+    (r"^(jol|jıl|jer|jaqsı|joq|jaña|bas|tas|bes|üş)$", "yol, yıl, yer, yahşı, yoq, yañı, baş, taş, beş, üç", "казахский облик"),
+    (r"^(kil\w*|min|sin|biş|ike|tel|bul\w+)$", "kel-, men, sen, beş, iki, til, bol-", "татарский облик"),
+    (r"^(bola|ota|ona|yomon|bosh|tosh|non|kitob)$", "bala, ata, ana, yaman, baş, taş, nan, kitap", "узбекский облик"),
+]
+FORBIDDEN = [(re.compile(p), fix, why) for p, fix, why in FORBIDDEN]
+
+# предупреждения: может быть верно, но чаще ошибка
+WARN = [
+    (re.compile(r"^hazır\w*$"), "если смысл «сейчас», писать endi. В смысле «готов» можно"),
+    (re.compile(r"^burun$"), "если смысл «раньше», писать evvel. В смысле «нос» можно"),
+    (re.compile(r"^erte$"), "«завтра» пишется erteñ (yarın). erte читают как «рано»"),
+    (re.compile(r"^ot$"), "ot это «трава». «Огонь» пишется od"),
+    (re.compile(r"^at(ı|ım|ıñ)$"), "at это «лошадь». «Имя» пишется ad"),
+    (re.compile(r"^\w{2,}(?<!d)(adı|edi|aydı|eydi|ydı|ydi|aydu|edu)$"),
+     "похоже на настоящее время на -adı. Писать -maqda, -ar или -acaq"),
+    (re.compile(r"^\w{3,}(?<!e)(mış|miş|muş|müş)\w*$"),
+     "похоже на время на -mış. Писать -ğan, для пересказа emiş"),
+    (re.compile(r"^\w+(yor|yur|yör|yür)\w*$"), "похоже на турецкое настоящее на -yor. Писать -maqda"),
+    (re.compile(r"^\w+(yap|yatır|watidu|yär|ýar)\w*$"), "похоже на местное настоящее время. Писать -maqda"),
+    (re.compile(r"^\w{2,}(aman|emen|ymen|ymın|ymin|amın|emin|aymız|eymiz|amız|emiz|asıñ|esiñ|ysıñ|ysiñ)$"),
+     "похоже на местное настоящее время (keleman, kelemin, oquymın). Писать -maqdamen, -armen или -acaqmen"),
+    (re.compile(r"^j\w+$"), "j бывает только в заимствованиях. В тюркском корне в начале пишется y или c"),
+]
+WARN_OK = {"altmış", "yetmiş", "yemiş", "qamış", "kümüş", "tanış", "emiş", "yumuş", "edi", "qadı", "adı", "yedi"}
+
+FUNCTION = set("""men sen o biz siz olar bu şu öz kim ne meniñ seniñ onıñ bizniñ sizniñ olarnıñ meni seni onı bizni
+sizni olarnı maña saña oña bizge sizge olarğa mende sende onda bizde sizde olarda menden senden ondan bizden sizden
+olardan bular bunıñ bunı buña bunda bundan şunı şunda mı mi mu mü da de edi edim ediñ edik ediñiz ediler emiş bar yoq
+degil ve hem ya amma eger ki ile üçün kibi qadar soñ evvel endi bek tek bütün her hiç eñ he kerek birge haqqında
+yerde yerge yerden vaqıt neçe neçik qaysı sağ selam""".split())
+
+
+def load_stems():
+    stems = set()
+    path = ROOT / "translator" / "lexicon.json"
+    if not path.exists():
+        return stems
+    for e in json.loads(path.read_text(encoding="utf8"))["entries"]:
+        for field in (e["word"], e["spare"]):
+            for part in re.split(r"[,\s]+", field):
+                part = low(part.strip("-?"))
+                if len(part) >= 2 and set(part) <= ALPHABET | {"-"}:
+                    stems.add(part)
+    return stems
+
+
+SOFT = {"p": "b", "q": "ğ", "k": "g", "t": "d"}
+
+SUFFIXES = set("""lar ler nıñ niñ nuñ nüñ nı ni nu nü ğa ge da de dan den nda nde ndan nden na ne
+ım im um üm ıñ iñ uñ üñ sı si su sü ımız imiz umuz ümüz mız miz muz müz ıñız iñiz uñuz üñüz ñız ñiz ñuz ñüz
+ları leri men sen siz lıq lik luq lük lığ lig luğ lüg lı li lu lü sız suz süz çı çi çu çü daş deş ki ça çe hana
+ınçı inçi unçu ünçü nçı nçi nçu nçü maq mek maqda mekde mağ meg ar er ır ir ur ür maz mez ma me dı di du dü
+dım dim dum düm dıñ diñ duñ düñ dıq dik duq dük ğan gen acaq ecek acağ eceg yacaq yecek yacağ yeceg sa se sam sem
+sañ señ saq sek sın sin sun sün ayıq eyik yıq yik ayın eyin yın yin ıp ip up üp ğanda gende ğandan genden
+mazdan mezden ıl il ul ül ın in un ün dır dir dur dür ış iş uş üş la le lan len laş leş""".split())
+ONE = set("mñqkrnltpşyaeıiuü")
+
+
+def _suffix_chain(rest, many=5, single=2):
+    """Можно ли разобрать остаток слова на цепочку известных окончаний."""
+    if not rest:
+        return True
+    if many == 0:
+        return False
+    for n in range(min(6, len(rest)), 1, -1):
+        if rest[:n] in SUFFIXES and _suffix_chain(rest[n:], many - 1, single):
+            return True
+    return single > 0 and rest[0] in ONE and _suffix_chain(rest[1:], many - 1, single - 1)
+
+
+def known(tok, stems):
+    """Грубая проверка: слово есть в словаре или это основа из словаря с цепочкой окончаний."""
+    if tok in FUNCTION or tok in stems:
+        return True
+    for part in tok.split("-"):
+        if part != tok and not known(part, stems):
+            return False
+    if "-" in tok:
+        return True
+    for n in range(len(tok) - 1, 1, -1):
+        pre, rest = tok[:n], tok[n:]
+        cands = [pre] + [pre[:-1] + h for h, soft in SOFT.items() if soft == pre[-1]]
+        if any(c in stems for c in cands) and _suffix_chain(rest):
+            return True
+    return False
+
+
+def verb_stems():
+    path = ROOT / "translator" / "lexicon.json"
+    out = set()
+    if path.exists():
+        for e in json.loads(path.read_text(encoding="utf8"))["entries"]:
+            for field in (e["word"], e["spare"]):
+                for part in field.split():
+                    if part.endswith("-"):
+                        out.add(low(part[:-1]))
+    return out
+
+
+def tokens(text):
+    """Слова с пометкой, стоит ли слово в скобках, и номером строки."""
+    out = []
+    for ln, line in enumerate(text.splitlines(), 1):
+        depth, pos = 0, 0
+        for m in re.finditer(r"[()]|" + WORD.pattern, line):
+            s = m.group(0)
+            if s == "(":
+                depth += 1
+            elif s == ")":
+                depth = max(0, depth - 1)
+            else:
+                out.append({"raw": s, "tok": low(s), "paren": depth > 0, "line": ln,
+                            "cap": s[0].isupper() and m.start() > 0 and line[:m.start()].rstrip()[-1:] not in ".!?«\"|"})
+    return out
+
+
+def check(text, stems=None):
+    stems = load_stems() if stems is None else stems
+    verbs = verb_stems()
+    errors, warns, unknown = [], [], []
+    toks = tokens(text)
+    for i, t in enumerate(toks):
+        tok, ln = t["tok"], t["line"]
+        bad = sorted(set(tok) - ALPHABET - {"-"})
+        if bad:
+            errors.append((ln, t["raw"], f"буквы вне алфавита: {' '.join(bad)}"))
+            continue
+        if t["paren"]:
+            continue
+        for rx, fix, why in FORBIDDEN:
+            if rx.match(tok):
+                errors.append((ln, t["raw"], f"писать {fix}. Причина: {why}"))
+                break
+        else:
+            for rx, spare, label in ALWAYS:
+                if rx.match(tok):
+                    nxt = toks[i + 1] if i + 1 < len(toks) else None
+                    if not (nxt and nxt["paren"] and nxt["tok"].startswith(spare)):
+                        errors.append((ln, t["raw"], f"постоянная пара {label}: после слова нужно запасное в скобках"))
+                    break
+            past_of_known_verb = tok[-2:] in ("dı", "di", "du", "dü") and tok[:-2] in verbs
+            if tok not in WARN_OK and not past_of_known_verb:
+                for rx, msg in WARN:
+                    if rx.match(tok):
+                        warns.append((ln, t["raw"], msg))
+                        break
+            v = set(tok) & (BACK | FRONT)
+            if "k" in tok and v and v <= BACK and not t["cap"] and not known(tok, stems):
+                warns.append((ln, t["raw"], "k в слове с задними гласными. В тюркском корне здесь q"))
+            if "q" in tok and v and v <= FRONT:
+                warns.append((ln, t["raw"], "q в слове с передними гласными. В тюркском корне здесь k"))
+            if not t["cap"] and not known(tok, stems):
+                unknown.append(t["raw"])
+    return errors, warns, sorted(set(unknown), key=low)
+
+
+def report(text):
+    errors, warns, unknown = check(text)
+    for ln, w, msg in errors:
+        print(f"ОШИБКА  строка {ln}: {w}. {msg}")
+    for ln, w, msg in warns:
+        print(f"ВНИМАНИЕ строка {ln}: {w}. {msg}")
+    if unknown:
+        print("Слова вне словаря (проверь, что построены по правилам): " + ", ".join(unknown))
+    print(f"Итог: ошибок {len(errors)}, предупреждений {len(warns)}, слов вне словаря {len(unknown)}")
+    return len(errors)
+
+
+SELF_TEST = [
+    ("Men kitap oqumaqdamen.", 0),
+    ("Bu meniñ üyüm (evim) degil (emes).", 0),
+    ("Bu meniñ üyüm degil.", 2),
+    ("Men dostum bilen keldim.", 1),
+    ("Ol kitap emes.", 2),
+    ("Män wätän xalq.", 3),
+    ("Erteñ biz ketecekmiz.", 1),
+    ("Sen qayda yaşamaqdasen?", 1),
+    ("O muallim oldu.", 1),
+    ("Ben geldim.", 2),
+    ("Dün (keçe) kece (tün) yağmur yağdı.", 0),
+    ("Dünya büyük.", 0),
+]
+SELF_TEST_UNKNOWN = ("Anam hastahanada işlemekde, prezident kitaphanağa keldi.", ["hastahanada", "prezident"])
+
+
+def self_test():
+    stems = load_stems()
+    bad = 0
+    for text, want in SELF_TEST:
+        got = len(check(text, stems)[0])
+        ok = got == want
+        bad += not ok
+        print(("верно " if ok else "НЕ ТАК") + f"  ошибок {got}, ожидалось {want}: {text}")
+    text, want = SELF_TEST_UNKNOWN
+    got = check(text, stems)[2]
+    ok = got == want
+    bad += not ok
+    print(("верно " if ok else "НЕ ТАК") + f"  слова вне словаря {got}, ожидалось {want}")
+    print(f"самопроверка: {len(SELF_TEST) + 1 - bad} из {len(SELF_TEST) + 1}")
+    return bad
+
+
+if __name__ == "__main__":
+    if "--self-test" in sys.argv:
+        sys.exit(1 if self_test() else 0)
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    text = Path(args[0]).read_text(encoding="utf8") if args else sys.stdin.read()
+    sys.exit(1 if report(text) else 0)

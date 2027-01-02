@@ -1,0 +1,4072 @@
+{
+ "meta": {
+  "language": "Orta Türk",
+  "version": "0.2",
+  "pair_rule": {
+   "always": "запасное слово в скобках каждый раз",
+   "first": "запасное слово в скобках при первом появлении в тексте"
+  },
+  "count": 451
+ },
+ "entries": [
+  {
+   "meaning_ru": "ноготь",
+   "meaning_en": "(finger)nail (n.)",
+   "word": "tırnaq",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "кыргызское и уйгурское tırmaq это тот же корень"
+  },
+  {
+   "meaning_ru": "мы",
+   "meaning_en": "1PL pronoun",
+   "word": "biz",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "я",
+   "meaning_en": "1SG",
+   "word": "men",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "вы",
+   "meaning_en": "2PL pronoun",
+   "word": "siz",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "ты",
+   "meaning_en": "2SG pronoun",
+   "word": "sen",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "узбекское siz в базе это вежливая форма"
+  },
+  {
+   "meaning_ru": "он, она",
+   "meaning_en": "3SG pronoun",
+   "word": "o",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "наверху, над",
+   "meaning_en": "above",
+   "word": "üstünde",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "муравей",
+   "meaning_en": "ant (n.)",
+   "word": "qarınca",
+   "spare": "qumursqa",
+   "pair": "first",
+   "section": "базовый",
+   "note": "раскол. У узбеков и уйгуров chumoli, третье слово"
+  },
+  {
+   "meaning_ru": "рука",
+   "meaning_en": "arm / hand (n.)",
+   "word": "qol",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "зола",
+   "meaning_en": "ash (n.)",
+   "word": "kül",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "спрашивать",
+   "meaning_en": "ask (v.)",
+   "word": "sora-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "tile- значит «желать», см. дополнительный словарь"
+  },
+  {
+   "meaning_ru": "в, на (место)",
+   "meaning_en": "at",
+   "word": "-da, -de",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "показатель местного падежа"
+  },
+  {
+   "meaning_ru": "спина",
+   "meaning_en": "back (n.)",
+   "word": "arqa",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "плохой",
+   "meaning_en": "bad",
+   "word": "yaman",
+   "spare": "kötü",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[лов] у турок yaman «грозный, лихой», поэтому пара обязательна"
+  },
+  {
+   "meaning_ru": "кора",
+   "meaning_en": "bark (n.)",
+   "word": "qabıq",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "живот",
+   "meaning_en": "belly (n.)",
+   "word": "qarın",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "большой",
+   "meaning_en": "big",
+   "word": "büyük",
+   "spare": "ulu",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[пасс] ulu «великий, большой» есть во всех опорных языках. У узбеков katta, у уйгуров и кыргызов çoñ, у татар zur"
+  },
+  {
+   "meaning_ru": "птица",
+   "meaning_en": "bird (n.)",
+   "word": "quş",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "кусать",
+   "meaning_en": "bite (v.)",
+   "word": "tişle-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] у турок dişle- существует наряду с ısır-"
+  },
+  {
+   "meaning_ru": "горький",
+   "meaning_en": "bitter",
+   "word": "açı",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "чёрный",
+   "meaning_en": "black",
+   "word": "qara",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "кровь",
+   "meaning_en": "blood (n.)",
+   "word": "qan",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "дуть",
+   "meaning_en": "blow (v.)",
+   "word": "es-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] казахское esu «веять»"
+  },
+  {
+   "meaning_ru": "кость",
+   "meaning_en": "bone (n.)",
+   "word": "süyek",
+   "spare": "kemik",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[лов] турецкое sümük значит «сопли»"
+  },
+  {
+   "meaning_ru": "дно",
+   "meaning_en": "bottom (n.)",
+   "word": "tüp",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[форма] tüp, töp, dip, düýp"
+  },
+  {
+   "meaning_ru": "мозг",
+   "meaning_en": "brain (n.)",
+   "word": "beyin",
+   "spare": "miy",
+   "pair": "first",
+   "section": "базовый",
+   "note": "раскол по форме: beyin у огузов, miya, mıy, mi у остальных"
+  },
+  {
+   "meaning_ru": "ветка",
+   "meaning_en": "branch (n.)",
+   "word": "butaq",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[форма]"
+  },
+  {
+   "meaning_ru": "ломать",
+   "meaning_en": "break (v.)",
+   "word": "sındır-",
+   "spare": "qır-",
+   "pair": "first",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "грудь",
+   "meaning_en": "breast (n.) // (chest) (n.)",
+   "word": "kökrek",
+   "spare": "kögüs",
+   "pair": "first",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "дышать",
+   "meaning_en": "breathe (v.)",
+   "word": "nefes al-",
+   "spare": "dem al-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "оба слова заимствованы, но общие. nefes у огузов, узбеков, уйгуров. dem у туркмен и казахов"
+  },
+  {
+   "meaning_ru": "гореть",
+   "meaning_en": "burn (intr.) (v.)",
+   "word": "yan-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "нести, возить",
+   "meaning_en": "carry (v.)",
+   "word": "taşı-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] taşı-, tası-, daşı- есть во всех опорных языках"
+  },
+  {
+   "meaning_ru": "щека",
+   "meaning_en": "cheek (n.)",
+   "word": "yanaq",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "у казахов и кыргызов bet это ещё и «лицо»"
+  },
+  {
+   "meaning_ru": "жевать",
+   "meaning_en": "chew (v.)",
+   "word": "çayna-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "ребёнок",
+   "meaning_en": "child (kin term) (n.)",
+   "word": "bala",
+   "spare": "çocuq",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[пасс] bala знают азербайджанцы. У турок çocuk"
+  },
+  {
+   "meaning_ru": "подбородок",
+   "meaning_en": "chin (n.)",
+   "word": "iyek",
+   "spare": "çene",
+   "pair": "first",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "коготь",
+   "meaning_en": "claw (n.)",
+   "word": "tırnaq",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "облако",
+   "meaning_en": "cloud (n.)",
+   "word": "bulut",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "холодный",
+   "meaning_en": "cold",
+   "word": "soğuq",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "приходить",
+   "meaning_en": "come (v.)",
+   "word": "kel-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "кашлять",
+   "meaning_en": "cough (v.)",
+   "word": "yötel-",
+   "spare": "öksür-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "раскол"
+  },
+  {
+   "meaning_ru": "считать",
+   "meaning_en": "count (v.)",
+   "word": "sana-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "покрывать",
+   "meaning_en": "cover (v.)",
+   "word": "qapla-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[лов] yap- у турок значит «делать». qapla-, qapta-, qopla- есть везде"
+  },
+  {
+   "meaning_ru": "давить, молоть",
+   "meaning_en": "crush / grind (v.)",
+   "word": "ez-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] ez-, əz-, iz- «давить» есть везде. «Молоть» расколото"
+  },
+  {
+   "meaning_ru": "плакать",
+   "meaning_en": "cry / weep (v.)",
+   "word": "yığla-",
+   "spare": "ağla-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "раскол, формы похожи"
+  },
+  {
+   "meaning_ru": "резать",
+   "meaning_en": "cut (v.)",
+   "word": "kes-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "день",
+   "meaning_en": "day (n.)",
+   "word": "kün",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "глубокий",
+   "meaning_en": "deep",
+   "word": "tereñ",
+   "spare": "çuqur",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[форма] tereñ, tirän, derin. çuqur у всех значит «яма, глубокий»"
+  },
+  {
+   "meaning_ru": "умирать",
+   "meaning_en": "die (v.)",
+   "word": "öl-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "копать",
+   "meaning_en": "dig (v.)",
+   "word": "qaz-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "грязный",
+   "meaning_en": "dirty",
+   "word": "kirli",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] kir «грязь» есть везде"
+  },
+  {
+   "meaning_ru": "делать",
+   "meaning_en": "do (make) (v.)",
+   "word": "et-",
+   "spare": "qıl-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[пасс] et- везде работает как вспомогательный глагол. qıl- известно всем хотя бы в устойчивых выражениях. [лов] yap- не брать"
+  },
+  {
+   "meaning_ru": "собака",
+   "meaning_en": "dog (n.)",
+   "word": "it",
+   "spare": "köpek",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[лов] у турок it грубое слово"
+  },
+  {
+   "meaning_ru": "пить",
+   "meaning_en": "drink (v.)",
+   "word": "iç-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сухой",
+   "meaning_en": "dry",
+   "word": "quru",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "пыль",
+   "meaning_en": "dust",
+   "word": "toz",
+   "spare": "çañ",
+   "pair": "first",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "ухо",
+   "meaning_en": "ear (n.)",
+   "word": "qulaq",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "есть",
+   "meaning_en": "eat (v.)",
+   "word": "ye-",
+   "spare": "aşa-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "aşa- у татар, башкир, крымских татар, кумыков. aş «еда» понятно всем"
+  },
+  {
+   "meaning_ru": "край",
+   "meaning_en": "edge (n.)",
+   "word": "çet",
+   "spare": "qıraq",
+   "pair": "first",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "яйцо",
+   "meaning_en": "egg (n.)",
+   "word": "yumurta",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "глаз",
+   "meaning_en": "eye (n.)",
+   "word": "köz",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "падать",
+   "meaning_en": "fall (v.)",
+   "word": "tüş-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] düş-, tüs-, tush-, töş- есть везде, значение «падать, спускаться»"
+  },
+  {
+   "meaning_ru": "далёкий",
+   "meaning_en": "far",
+   "word": "uzaq",
+   "spare": "yıraq",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[лов] казахи, татары, башкиры читают uzaq как «долгий». yıraq у татар, башкир, у турок ırak устаревшее"
+  },
+  {
+   "meaning_ru": "жир, масло",
+   "meaning_en": "fat (n.)",
+   "word": "yağ",
+   "spare": "may",
+   "pair": "first",
+   "section": "базовый",
+   "note": "раскол"
+  },
+  {
+   "meaning_ru": "отец",
+   "meaning_en": "father (n.)",
+   "word": "ata",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] у турок ata «предок, отец», у казахов «дед, отец»"
+  },
+  {
+   "meaning_ru": "бояться",
+   "meaning_en": "fear (v.)",
+   "word": "qorq-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "перо, пух",
+   "meaning_en": "feather (n.)",
+   "word": "tük",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] tük, tüy, tuk «пух, шерсть, перо» есть везде"
+  },
+  {
+   "meaning_ru": "самка",
+   "meaning_en": "female (of an animal) (n.)",
+   "word": "tişi",
+   "spare": "urğaçı",
+   "pair": "first",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "драться, воевать",
+   "meaning_en": "fight (v.)",
+   "word": "uruş-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[форма] без огузского v-"
+  },
+  {
+   "meaning_ru": "находить",
+   "meaning_en": "find (v.)",
+   "word": "tap-",
+   "spare": "bul-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[лов] у турок tap- «поклоняться»"
+  },
+  {
+   "meaning_ru": "огонь",
+   "meaning_en": "fire (n.)",
+   "word": "od",
+   "spare": "ateş",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[лов] пишется od, чтобы не путать с ot «трава». Так различают азербайджанский и турецкий. ateş знают огузы и узбеки"
+  },
+  {
+   "meaning_ru": "дрова",
+   "meaning_en": "firewood (n.)",
+   "word": "odun",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[форма] вместе с od"
+  },
+  {
+   "meaning_ru": "рыба",
+   "meaning_en": "fish (n.)",
+   "word": "balıq",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "пять",
+   "meaning_en": "five",
+   "word": "beş",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "течь",
+   "meaning_en": "flow (v.)",
+   "word": "aq-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "цветок",
+   "meaning_en": "flower (n.)",
+   "word": "çiçek",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "муха",
+   "meaning_en": "fly (n.)",
+   "word": "çibin",
+   "spare": "sinek",
+   "pair": "first",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "летать",
+   "meaning_en": "fly (v.)",
+   "word": "uç-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "пена",
+   "meaning_en": "foam (n.)",
+   "word": "köpük",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "туман",
+   "meaning_en": "fog (n.)",
+   "word": "tuman",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[лов] у турок duman ещё и «дым», но «туман» тоже"
+  },
+  {
+   "meaning_ru": "лоб",
+   "meaning_en": "forehead (n.)",
+   "word": "alın",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "четыре",
+   "meaning_en": "four",
+   "word": "tört",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "мёрзнуть",
+   "meaning_en": "freeze (v.)",
+   "word": "toñ-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] don-, toñ-, tuñ-, to‘ng- есть везде"
+  },
+  {
+   "meaning_ru": "плод, фрукт",
+   "meaning_en": "fruit (n.)",
+   "word": "meyve",
+   "spare": "yemiş",
+   "pair": "first",
+   "section": "базовый",
+   "note": "meyve, meva, miwe, mömö общее заимствование. yemiş у турок, казахов, татар"
+  },
+  {
+   "meaning_ru": "полный",
+   "meaning_en": "full",
+   "word": "tolu",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "давать",
+   "meaning_en": "give (v.)",
+   "word": "ber-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "идти, уходить",
+   "meaning_en": "go (v.)",
+   "word": "ket-",
+   "spare": "bar-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[пасс] ket-, git-, kit- есть во всех опорных языках («идти, уходить»). bar- у неогузов, у турок var- «достигать»"
+  },
+  {
+   "meaning_ru": "хороший",
+   "meaning_en": "good",
+   "word": "yahşı",
+   "spare": "iyi",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[пасс] турки знают yahşi как устаревшее. iyi только турецкое"
+  },
+  {
+   "meaning_ru": "держать, хватать",
+   "meaning_en": "grasp (v.)",
+   "word": "tut-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "трава",
+   "meaning_en": "grass (n.)",
+   "word": "ot",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[лов] çöp у турок значит «мусор»"
+  },
+  {
+   "meaning_ru": "зелёный",
+   "meaning_en": "green",
+   "word": "yaşıl",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[форма]"
+  },
+  {
+   "meaning_ru": "расти",
+   "meaning_en": "grow (v.)",
+   "word": "ös-",
+   "spare": "büyü-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "раскол"
+  },
+  {
+   "meaning_ru": "кишки",
+   "meaning_en": "guts (n.)",
+   "word": "içek",
+   "spare": "bağırsaq",
+   "pair": "first",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "волосы",
+   "meaning_en": "hair (n.)",
+   "word": "saç",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "твёрдый",
+   "meaning_en": "hard",
+   "word": "qatı",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "голова",
+   "meaning_en": "head (n.)",
+   "word": "baş",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "слышать",
+   "meaning_en": "hear (v.)",
+   "word": "eşit-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сердце",
+   "meaning_en": "heart (n.)",
+   "word": "yürek",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "тяжёлый",
+   "meaning_en": "heavy",
+   "word": "ağır",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "здесь",
+   "meaning_en": "here",
+   "word": "bu yerde",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[сост] буквально «в этом месте»"
+  },
+  {
+   "meaning_ru": "прятать",
+   "meaning_en": "hide (v.)",
+   "word": "yaşır-",
+   "spare": "gizle-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[лов] saqla- у большинства значит «хранить»"
+  },
+  {
+   "meaning_ru": "бить",
+   "meaning_en": "hit / beat (v.)",
+   "word": "ur-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "дыра",
+   "meaning_en": "hole (n.)",
+   "word": "teşik",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] у турок deşik существует"
+  },
+  {
+   "meaning_ru": "рог",
+   "meaning_en": "horn (n.)",
+   "word": "buynuz",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[форма] boynuz, buynuz, müyiz, mögez"
+  },
+  {
+   "meaning_ru": "горячий",
+   "meaning_en": "hot",
+   "word": "ıssı",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[форма] issiq, ıssı, isti, esse. Турки узнают через ısı «тепло»"
+  },
+  {
+   "meaning_ru": "дом",
+   "meaning_en": "house (n.)",
+   "word": "üy",
+   "spare": "ev",
+   "pair": "always",
+   "section": "базовый",
+   "note": "одно слово в двух обликах. ev у турок, азербайджанцев, крымских татар. üy, öy, uy у остальных. Расчёт почти поровну. Постоянная пара"
+  },
+  {
+   "meaning_ru": "как?",
+   "meaning_en": "how?",
+   "word": "neçik",
+   "spare": "qanday",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[пасс] necə, niçek, neçik, nechuk. У турок nice устаревшее. qanday у узбеков, казахов, кыргызов"
+  },
+  {
+   "meaning_ru": "охотиться",
+   "meaning_en": "hunt (v.)",
+   "word": "avla-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "лёд",
+   "meaning_en": "ice (n.)",
+   "word": "buz",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "внутри",
+   "meaning_en": "in",
+   "word": "içinde",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "прыгать",
+   "meaning_en": "jump (v.)",
+   "word": "sekir-",
+   "spare": "atla-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[пасс] у турок sek- «скакать»"
+  },
+  {
+   "meaning_ru": "убивать",
+   "meaning_en": "kill (v.)",
+   "word": "öldür-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "колено",
+   "meaning_en": "knee (n.)",
+   "word": "tiz",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "знать",
+   "meaning_en": "know (v.)",
+   "word": "bil-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "озеро",
+   "meaning_en": "lake (n.)",
+   "word": "köl",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "смеяться",
+   "meaning_en": "laugh (v.)",
+   "word": "kül-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "лист",
+   "meaning_en": "leaf (n.)",
+   "word": "yapraq",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "левый",
+   "meaning_en": "left",
+   "word": "sol",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "нога",
+   "meaning_en": "leg // foot (n.)",
+   "word": "ayaq",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "лизать",
+   "meaning_en": "lick (v.)",
+   "word": "yala-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "лежать, ложиться",
+   "meaning_en": "lie (down) (v.)",
+   "word": "yat-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "жить",
+   "meaning_en": "live (v.)",
+   "word": "yaşa-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "печень",
+   "meaning_en": "liver (n.)",
+   "word": "bağır",
+   "spare": "ciger",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[лов] у турок bağır это «грудь». ciger, jigar понятно огузам и узбекам"
+  },
+  {
+   "meaning_ru": "длинный",
+   "meaning_en": "long",
+   "word": "uzun",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "смотреть",
+   "meaning_en": "look (v.)",
+   "word": "baq-",
+   "spare": "qara-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[пасс] baq- есть везде. У огузов и татар «смотреть», у казахов, узбеков, кыргызов «присматривать». [лов] qara ещё и «чёрный»"
+  },
+  {
+   "meaning_ru": "искать",
+   "meaning_en": "look for (v.)",
+   "word": "izle-",
+   "spare": "ara-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[лов] у турок izle- значит «смотреть, следить». iz «след» понятно всем"
+  },
+  {
+   "meaning_ru": "вошь",
+   "meaning_en": "louse (n.)",
+   "word": "bit",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "мужчина",
+   "meaning_en": "man (n.)",
+   "word": "erkek",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[лов] kişi у азербайджанцев «мужчина», у остальных «человек»"
+  },
+  {
+   "meaning_ru": "много",
+   "meaning_en": "many",
+   "word": "köp",
+   "spare": "çoq",
+   "pair": "first",
+   "section": "базовый",
+   "note": "раскол без пассивного знания. Пара обязательна"
+  },
+  {
+   "meaning_ru": "мясо",
+   "meaning_en": "meat (n.)",
+   "word": "et",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "месяц",
+   "meaning_en": "month (n.)",
+   "word": "ay",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "луна",
+   "meaning_en": "moon (n.)",
+   "word": "ay",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "мать",
+   "meaning_en": "mother (n.)",
+   "word": "ana",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "гора",
+   "meaning_en": "mountain (hill) (n.)",
+   "word": "tağ",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "рот",
+   "meaning_en": "mouth (n.)",
+   "word": "ağız",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "имя",
+   "meaning_en": "name (n.)",
+   "word": "ad",
+   "spare": "isim",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[лов] пишется ad, чтобы не путать с at «лошадь». isim, ism, esim общее заимствование"
+  },
+  {
+   "meaning_ru": "узкий",
+   "meaning_en": "narrow",
+   "word": "tar",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сопли",
+   "meaning_en": "nasal mucus (n.)",
+   "word": "sümük",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "пупок",
+   "meaning_en": "navel (n.)",
+   "word": "kindik",
+   "spare": "köbek",
+   "pair": "first",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "близкий",
+   "meaning_en": "near",
+   "word": "yaqın",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "шея",
+   "meaning_en": "neck (n.)",
+   "word": "boyun",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "новый",
+   "meaning_en": "new",
+   "word": "yañı",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[форма] yeni, yangi, jaña, yaña, yañı"
+  },
+  {
+   "meaning_ru": "ночь",
+   "meaning_en": "night (n.)",
+   "word": "kece",
+   "spare": "tün",
+   "pair": "always",
+   "section": "базовый",
+   "note": "[лов] постоянная пара. Открытая проблема. tün турок прочтёт как dün «вчера». kece казах сблизит с keşe «вчера»"
+  },
+  {
+   "meaning_ru": "нос",
+   "meaning_en": "nose (n.)",
+   "word": "burun",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "не (при глаголе)",
+   "meaning_en": "not",
+   "word": "-ma, -me",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "показатель отрицания глагола"
+  },
+  {
+   "meaning_ru": "старый (о вещи)",
+   "meaning_en": "old",
+   "word": "eski",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "один",
+   "meaning_en": "one",
+   "word": "bir",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "открывать",
+   "meaning_en": "open (v.)",
+   "word": "aç-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "другой",
+   "meaning_en": "other",
+   "word": "başqa",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "человек",
+   "meaning_en": "person (n.)",
+   "word": "adam",
+   "spare": "kişi",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[пасс] adam, odam есть во всех опорных языках. [лов] kişi у азербайджанцев «мужчина»"
+  },
+  {
+   "meaning_ru": "играть",
+   "meaning_en": "play (v.)",
+   "word": "oyna-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "тянуть",
+   "meaning_en": "pull (v.)",
+   "word": "tart-",
+   "spare": "çek-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[лов] у турок tart- «взвешивать». çek-, şek- у неогузов «курить, терпеть, тянуть»"
+  },
+  {
+   "meaning_ru": "гной",
+   "meaning_en": "pus (n.)",
+   "word": "irin",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "толкать",
+   "meaning_en": "push (v.)",
+   "word": "iter-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[лов] короткое it- совпадает с it «собака»"
+  },
+  {
+   "meaning_ru": "надевать",
+   "meaning_en": "put on (v.)",
+   "word": "kiy-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "дождь",
+   "meaning_en": "rain (n.)",
+   "word": "yağmur",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[форма]"
+  },
+  {
+   "meaning_ru": "сырой",
+   "meaning_en": "raw",
+   "word": "çiy",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[форма]"
+  },
+  {
+   "meaning_ru": "красный",
+   "meaning_en": "red",
+   "word": "qızıl",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "оставаться",
+   "meaning_en": "remain (v.)",
+   "word": "qal-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "правый",
+   "meaning_en": "right",
+   "word": "oñ",
+   "spare": "sağ",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[лов] sağ у всех ещё и «здоровый». Пара обязательна"
+  },
+  {
+   "meaning_ru": "зреть, вариться",
+   "meaning_en": "ripe (v.)",
+   "word": "piş-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] piş-, pis-, biş- «созревать, вариться» есть везде"
+  },
+  {
+   "meaning_ru": "подниматься, выходить",
+   "meaning_en": "rise (v.)",
+   "word": "çıq-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] çıq-, şıq- «выходить, подниматься» есть везде"
+  },
+  {
+   "meaning_ru": "река",
+   "meaning_en": "river (n.)",
+   "word": "derya",
+   "spare": "nehir",
+   "pair": "first",
+   "section": "базовый",
+   "note": "раскол. derya, daryo, darya у карлуков, туркмен, казахов, кыргызов. nehir у турок и азербайджанцев. [лов] у турок derya поэтическое «море»"
+  },
+  {
+   "meaning_ru": "корень",
+   "meaning_en": "root (n.)",
+   "word": "tamır",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[лов] kök занято под «небо». У турок damar «жила» родственно"
+  },
+  {
+   "meaning_ru": "верёвка, нить",
+   "meaning_en": "rope (n.)",
+   "word": "ip",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] ip, jip, cep «нить, верёвка» есть везде"
+  },
+  {
+   "meaning_ru": "круглый",
+   "meaning_en": "round",
+   "word": "yumru",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[форма] yumru, yomrı, jumır, yumaloq"
+  },
+  {
+   "meaning_ru": "бежать",
+   "meaning_en": "run (v.)",
+   "word": "yügür-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] yügür-, jügir-, yugur-, yüyür-. У турок yürü- «ходить» родственно. [лов] qoş- у всех, кроме турок, значит «добавлять»"
+  },
+  {
+   "meaning_ru": "соль",
+   "meaning_en": "salt (n.)",
+   "word": "tuz",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "песок",
+   "meaning_en": "sand (n.)",
+   "word": "qum",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сказать",
+   "meaning_en": "say (v.)",
+   "word": "de-",
+   "spare": "ayt-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "de- «сказать» общее. ayt- «говорить кому-то» у неогузов. См. söyle- в дополнительном словаре"
+  },
+  {
+   "meaning_ru": "чесать",
+   "meaning_en": "scratch (v.)",
+   "word": "qaşı-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "море",
+   "meaning_en": "sea (n.)",
+   "word": "deñiz",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "видеть",
+   "meaning_en": "see (v.)",
+   "word": "kör-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "семя",
+   "meaning_en": "seed (n.)",
+   "word": "uruq",
+   "spare": "tohum",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[лов] у узбеков tuxum значит «яйцо»"
+  },
+  {
+   "meaning_ru": "шить",
+   "meaning_en": "sew (v.)",
+   "word": "tik-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "тень",
+   "meaning_en": "shade / shadow (n.)",
+   "word": "kölege",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "острый",
+   "meaning_en": "sharp",
+   "word": "keskin",
+   "spare": "ötkir",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[пасс] keskin от kes- «резать» понятно всем"
+  },
+  {
+   "meaning_ru": "короткий",
+   "meaning_en": "short",
+   "word": "qısqa",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "плечо",
+   "meaning_en": "shoulder (n.)",
+   "word": "omuz",
+   "spare": "iyin",
+   "pair": "first",
+   "section": "базовый",
+   "note": "раскол"
+  },
+  {
+   "meaning_ru": "петь",
+   "meaning_en": "sing (v.)",
+   "word": "yırla-",
+   "spare": "şarqı söyle-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "раскол, уверенность низкая. yırla-, cırla-, jırla- у кыпчаков. У азербайджанцев oxu-, у узбеков kuyla-"
+  },
+  {
+   "meaning_ru": "сидеть",
+   "meaning_en": "sit (v.)",
+   "word": "otur-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "кожа, шкура",
+   "meaning_en": "skin (hide) (n.)",
+   "word": "teri",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "небо",
+   "meaning_en": "sky (n.)",
+   "word": "kök",
+   "spare": "asman",
+   "pair": "first",
+   "section": "базовый",
+   "note": "asman, osmon, aspan знают все, кроме турок"
+  },
+  {
+   "meaning_ru": "спать",
+   "meaning_en": "sleep (v.)",
+   "word": "uyuqla-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[сост] от uyqu «сон», которое есть везде. У турок uyukla- «дремать»"
+  },
+  {
+   "meaning_ru": "маленький",
+   "meaning_en": "small",
+   "word": "kiçik",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "чуять, ощущать",
+   "meaning_en": "smell (v.)",
+   "word": "sez-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] sez- «чувствовать» есть везде"
+  },
+  {
+   "meaning_ru": "дым",
+   "meaning_en": "smoke (n.)",
+   "word": "tütün",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[лов] у турок tütün значит «табак», слово родственное"
+  },
+  {
+   "meaning_ru": "ровный, гладкий",
+   "meaning_en": "smooth",
+   "word": "tüz",
+   "spare": "tegis",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[пасс] düz, tüz «ровный» есть везде"
+  },
+  {
+   "meaning_ru": "змея",
+   "meaning_en": "snake (n.)",
+   "word": "yılan",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "снег",
+   "meaning_en": "snow (n.)",
+   "word": "qar",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "мягкий",
+   "meaning_en": "soft",
+   "word": "yumşaq",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "земля, почва",
+   "meaning_en": "soil (earth) (n.)",
+   "word": "topraq",
+   "spare": "yer",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[пасс] topraq, tuproq, topıraq есть везде. yer это «земля, место»"
+  },
+  {
+   "meaning_ru": "кислый",
+   "meaning_en": "sour",
+   "word": "ekşi",
+   "spare": "turş",
+   "pair": "first",
+   "section": "базовый",
+   "note": "раскол, уверенность низкая"
+  },
+  {
+   "meaning_ru": "прясть",
+   "meaning_en": "spin (v.)",
+   "word": "eyir-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "плевать",
+   "meaning_en": "spit (v.)",
+   "word": "tükür-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "стоять",
+   "meaning_en": "stand (v.)",
+   "word": "tur-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "звезда",
+   "meaning_en": "star (n.)",
+   "word": "yulduz",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[форма] yıldız, ulduz, yulduz, juldız"
+  },
+  {
+   "meaning_ru": "палка",
+   "meaning_en": "stick (n.)",
+   "word": "tayaq",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] у турок dayak родственно"
+  },
+  {
+   "meaning_ru": "камень",
+   "meaning_en": "stone (rock) (n.)",
+   "word": "taş",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "прямой",
+   "meaning_en": "straight",
+   "word": "toğrı",
+   "spare": "tüz",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[пасс] doğru, to‘g‘ri, turı, tuura есть везде"
+  },
+  {
+   "meaning_ru": "сосать",
+   "meaning_en": "suck (v.)",
+   "word": "em-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "солнце",
+   "meaning_en": "sun (n.)",
+   "word": "küneş",
+   "spare": "kün",
+   "pair": "first",
+   "section": "базовый",
+   "note": "kün везде значит «день», у многих ещё и «солнце»"
+  },
+  {
+   "meaning_ru": "глотать",
+   "meaning_en": "swallow (v.)",
+   "word": "yut-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сладкий",
+   "meaning_en": "sweet",
+   "word": "tatlı",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "опухать",
+   "meaning_en": "swell (v.)",
+   "word": "şiş-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "плавать",
+   "meaning_en": "swim (v.)",
+   "word": "yüz-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "хвост",
+   "meaning_en": "tail (n.)",
+   "word": "quyruq",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "брать",
+   "meaning_en": "take (v.)",
+   "word": "al-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "высокий",
+   "meaning_en": "tall",
+   "word": "yüksek",
+   "spare": "biyik",
+   "pair": "first",
+   "section": "базовый",
+   "note": "раскол"
+  },
+  {
+   "meaning_ru": "рвать",
+   "meaning_en": "tear (v.)",
+   "word": "yırt-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "тот",
+   "meaning_en": "that",
+   "word": "o",
+   "spare": "şu",
+   "pair": "first",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "там",
+   "meaning_en": "there",
+   "word": "o yerde",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[сост] буквально «в том месте»"
+  },
+  {
+   "meaning_ru": "они",
+   "meaning_en": "they",
+   "word": "olar",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "толстый",
+   "meaning_en": "thick",
+   "word": "qalın",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "бедро",
+   "meaning_en": "thigh (n.)",
+   "word": "but",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] but, bud, bot есть везде"
+  },
+  {
+   "meaning_ru": "тонкий",
+   "meaning_en": "thin",
+   "word": "ince",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "думать",
+   "meaning_en": "think (v.)",
+   "word": "oyla-",
+   "spare": "tüşün-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[лов] у турок oyla- «голосовать». tüşün- у неогузов значит «понимать». Пара обязательна"
+  },
+  {
+   "meaning_ru": "этот",
+   "meaning_en": "this",
+   "word": "bu",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "три",
+   "meaning_en": "three",
+   "word": "üç",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "горло",
+   "meaning_en": "throat (n.)",
+   "word": "boğaz",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[лов] tamaq у казахов и узбеков ещё и «еда»"
+  },
+  {
+   "meaning_ru": "бросать",
+   "meaning_en": "throw (v.)",
+   "word": "at-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] at- «бросать, стрелять» есть везде"
+  },
+  {
+   "meaning_ru": "связывать",
+   "meaning_en": "tie (v.)",
+   "word": "bağla-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "гнить",
+   "meaning_en": "to be(come) rotten (v.)",
+   "word": "çürü-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "завтра",
+   "meaning_en": "tomorrow",
+   "word": "erteñ",
+   "spare": "yarın",
+   "pair": "always",
+   "section": "базовый",
+   "note": "[лов] постоянная пара. В версии 0.1 было erte, имитация показала, что 12 читателей из 15 читают его как «рано». erteñ значит «завтра» в казахском, кыргызском, ногайском"
+  },
+  {
+   "meaning_ru": "язык",
+   "meaning_en": "tongue (n.)",
+   "word": "til",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "зуб",
+   "meaning_en": "tooth (n.)",
+   "word": "tiş",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "дерево",
+   "meaning_en": "tree (n.)",
+   "word": "ağaç",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "истинный, верный",
+   "meaning_en": "true",
+   "word": "toğrı",
+   "spare": "çın",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[пасс] toğrı «верный, прямой» понятно всем. haqıqat см. в дополнительном словаре"
+  },
+  {
+   "meaning_ru": "поворачивать",
+   "meaning_en": "turn (v.)",
+   "word": "bur-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[пасс] bur- «крутить, поворачивать» есть везде"
+  },
+  {
+   "meaning_ru": "два",
+   "meaning_en": "two",
+   "word": "iki",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "рвать (тошнить)",
+   "meaning_en": "vomit (v.)",
+   "word": "qus-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "ходить",
+   "meaning_en": "walk (v.)",
+   "word": "yür-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "тёплый",
+   "meaning_en": "warm",
+   "word": "ılıq",
+   "spare": "yılı",
+   "pair": "first",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "мыть",
+   "meaning_en": "wash (v.)",
+   "word": "yuv-",
+   "spare": "yıqa-",
+   "pair": "first",
+   "section": "базовый",
+   "note": "у турок yıka-"
+  },
+  {
+   "meaning_ru": "вода",
+   "meaning_en": "water (n.)",
+   "word": "su",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "ткать",
+   "meaning_en": "weave (v.)",
+   "word": "toqu-",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "мокрый",
+   "meaning_en": "wet",
+   "word": "ıslaq",
+   "spare": "höl",
+   "pair": "first",
+   "section": "базовый",
+   "note": "раскол, уверенность низкая"
+  },
+  {
+   "meaning_ru": "что?",
+   "meaning_en": "what?",
+   "word": "ne",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "когда?",
+   "meaning_en": "when?",
+   "word": "ne vaqıt",
+   "spare": "qaçan",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[сост] буквально «какое время». vaqıt есть во всех опорных языках"
+  },
+  {
+   "meaning_ru": "где?",
+   "meaning_en": "where?",
+   "word": "ne yerde",
+   "spare": "qayda",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[сост] буквально «в каком месте»"
+  },
+  {
+   "meaning_ru": "какой, который?",
+   "meaning_en": "which?",
+   "word": "qaysı",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[форма] у турок hangi, у азербайджанцев hansı"
+  },
+  {
+   "meaning_ru": "белый",
+   "meaning_en": "white",
+   "word": "aq",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "кто?",
+   "meaning_en": "who?",
+   "word": "kim",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "широкий",
+   "meaning_en": "wide",
+   "word": "keñ",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "ветер",
+   "meaning_en": "wind (n.)",
+   "word": "yel",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "крыло",
+   "meaning_en": "wing (n.)",
+   "word": "qanat",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "с, вместе с",
+   "meaning_en": "with",
+   "word": "ile",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[лов] bilen турок читает как «знающий», bile как «даже». Обоснование в design/decisions.md"
+  },
+  {
+   "meaning_ru": "женщина",
+   "meaning_en": "woman (n.)",
+   "word": "qadın",
+   "spare": "ayal",
+   "pair": "first",
+   "section": "базовый",
+   "note": "[лов] у казахов qatın грубое слово. ayal, ayol, äyel у карлуков, казахов, кыргызов, туркмен"
+  },
+  {
+   "meaning_ru": "древесина",
+   "meaning_en": "wood (n.)",
+   "word": "ağaç",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "лес",
+   "meaning_en": "woods / forest (n.)",
+   "word": "orman",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "червь",
+   "meaning_en": "worm (n.)",
+   "word": "qurt",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": "[лов] у турок kurt ещё и «волк»"
+  },
+  {
+   "meaning_ru": "год",
+   "meaning_en": "year (n.)",
+   "word": "yıl",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "жёлтый",
+   "meaning_en": "yellow",
+   "word": "sarı",
+   "spare": "",
+   "pair": "",
+   "section": "базовый",
+   "note": ""
+  },
+  {
+   "meaning_ru": "вчера",
+   "meaning_en": "yesterday",
+   "word": "dün",
+   "spare": "keçe",
+   "pair": "always",
+   "section": "базовый",
+   "note": "[лов] постоянная пара. Открытая проблема, см. «ночь»"
+  },
+  {
+   "meaning_ru": "и",
+   "meaning_en": "",
+   "word": "ve",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "ve, və, va у огузов, узбеков, уйгуров. У казахов и кыргызов jäne, jana"
+  },
+  {
+   "meaning_ru": "тоже, и ... и",
+   "meaning_en": "",
+   "word": "hem",
+   "spare": "da, de",
+   "pair": "first",
+   "section": "служебные",
+   "note": "hem, ham, häm есть везде"
+  },
+  {
+   "meaning_ru": "или",
+   "meaning_en": "",
+   "word": "ya",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "двойное ya ... ya значит «либо ... либо»"
+  },
+  {
+   "meaning_ru": "но",
+   "meaning_en": "",
+   "word": "amma",
+   "spare": "lekin",
+   "pair": "first",
+   "section": "служебные",
+   "note": "оба слова общие заимствования. У казахов и кыргызов biraq"
+  },
+  {
+   "meaning_ru": "потому что",
+   "meaning_en": "",
+   "word": "sebebi",
+   "spare": "çünki",
+   "pair": "first",
+   "section": "служебные",
+   "note": "[пасс] sebep есть во всех девяти языках"
+  },
+  {
+   "meaning_ru": "если",
+   "meaning_en": "",
+   "word": "eger",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "общее заимствование. Условие выражается и одним окончанием -sa"
+  },
+  {
+   "meaning_ru": "что (союз)",
+   "meaning_en": "",
+   "word": "ki",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "у казахов и кыргызов нет, лучше строить фразу через deyip"
+  },
+  {
+   "meaning_ru": "для",
+   "meaning_en": "",
+   "word": "üçün",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "с, вместе с",
+   "meaning_en": "",
+   "word": "ile",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "[лов] вместо bilen и bile. Обоснование в решении E1"
+  },
+  {
+   "meaning_ru": "вместе",
+   "meaning_en": "",
+   "word": "birge",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "birge, birga, bergä, birgə. У турок birlikte, корень bir понятен"
+  },
+  {
+   "meaning_ru": "без",
+   "meaning_en": "",
+   "word": "-sız, -siz",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "общий суффикс"
+  },
+  {
+   "meaning_ru": "как, подобно",
+   "meaning_en": "",
+   "word": "kibi",
+   "spare": "-dey",
+   "pair": "first",
+   "section": "служебные",
+   "note": "kibi, gibi, kimi, kabi, kebek"
+  },
+  {
+   "meaning_ru": "до (предел)",
+   "meaning_en": "",
+   "word": "qadar",
+   "spare": "deyin",
+   "pair": "first",
+   "section": "служебные",
+   "note": "qadar, kadar, qədər, qädär. deyin у казахов"
+  },
+  {
+   "meaning_ru": "о, про",
+   "meaning_en": "",
+   "word": "haqqında",
+   "spare": "turalı",
+   "pair": "first",
+   "section": "служебные",
+   "note": "haqqında общее заимствование. turalı у казахов, кыргызов, татар"
+  },
+  {
+   "meaning_ru": "после",
+   "meaning_en": "",
+   "word": "soñ",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "ставится после исходного падежа. ondan soñ"
+  },
+  {
+   "meaning_ru": "раньше, до",
+   "meaning_en": "",
+   "word": "evvel",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "[лов] вместо burun, которое у турок значит «нос»"
+  },
+  {
+   "meaning_ru": "теперь, сейчас",
+   "meaning_en": "",
+   "word": "endi",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "[лов] вместо hazır, которое у турок и азербайджанцев значит «готовый»"
+  },
+  {
+   "meaning_ru": "сегодня",
+   "meaning_en": "",
+   "word": "bu kün",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "[сост]"
+  },
+  {
+   "meaning_ru": "всегда",
+   "meaning_en": "",
+   "word": "her vaqıt",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "[сост]"
+  },
+  {
+   "meaning_ru": "никогда",
+   "meaning_en": "",
+   "word": "hiç vaqıt",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "[сост]"
+  },
+  {
+   "meaning_ru": "очень",
+   "meaning_en": "",
+   "word": "bek",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "[пасс] pek, bek, bik. У азербайджанцев çox, у узбеков juda"
+  },
+  {
+   "meaning_ru": "мало",
+   "meaning_en": "",
+   "word": "az",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "ещё, более",
+   "meaning_en": "",
+   "word": "tağı",
+   "spare": "daha",
+   "pair": "first",
+   "section": "служебные",
+   "note": "tağı, tag‘in у неогузов. daha у турок и азербайджанцев. Слова родственны"
+  },
+  {
+   "meaning_ru": "снова",
+   "meaning_en": "",
+   "word": "yene",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "yine, yenə, yana, yänä"
+  },
+  {
+   "meaning_ru": "только",
+   "meaning_en": "",
+   "word": "tek",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "[пасс] tek, tək, tik. [лов] faqat у турок значит «но»"
+  },
+  {
+   "meaning_ru": "да",
+   "meaning_en": "",
+   "word": "he",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "открытая проблема O4"
+  },
+  {
+   "meaning_ru": "нет",
+   "meaning_en": "",
+   "word": "yoq",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "не (при имени)",
+   "meaning_en": "",
+   "word": "degil",
+   "spare": "emes",
+   "pair": "always",
+   "section": "служебные",
+   "note": "постоянная пара. degil не узнают карлуки и центральные кыпчаки, emes не узнают огузы"
+  },
+  {
+   "meaning_ru": "все, весь",
+   "meaning_en": "",
+   "word": "bütün",
+   "spare": "barça",
+   "pair": "first",
+   "section": "служебные",
+   "note": "[пасс] bütün, butun, bütin, böten есть везде"
+  },
+  {
+   "meaning_ru": "каждый",
+   "meaning_en": "",
+   "word": "her",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "общее заимствование"
+  },
+  {
+   "meaning_ru": "никто",
+   "meaning_en": "",
+   "word": "hiç kim",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "[сост]"
+  },
+  {
+   "meaning_ru": "ничто",
+   "meaning_en": "",
+   "word": "hiç ne",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "[сост]"
+  },
+  {
+   "meaning_ru": "сам",
+   "meaning_en": "",
+   "word": "öz",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "у турок kendi, но öz понятно"
+  },
+  {
+   "meaning_ru": "такой",
+   "meaning_en": "",
+   "word": "şunday",
+   "spare": "böyle",
+   "pair": "first",
+   "section": "служебные",
+   "note": "раскол"
+  },
+  {
+   "meaning_ru": "самый",
+   "meaning_en": "",
+   "word": "eñ",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "общее. eñ büyük «самый большой»"
+  },
+  {
+   "meaning_ru": "вопросительная частица",
+   "meaning_en": "",
+   "word": "mı",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "отдельным словом в конце"
+  },
+  {
+   "meaning_ru": "почему",
+   "meaning_en": "",
+   "word": "ne üçün",
+   "spare": "",
+   "pair": "",
+   "section": "вопросы",
+   "note": "[сост]"
+  },
+  {
+   "meaning_ru": "сколько",
+   "meaning_en": "",
+   "word": "neçe",
+   "spare": "",
+   "pair": "",
+   "section": "вопросы",
+   "note": "у турок kaç, nice устаревшее"
+  },
+  {
+   "meaning_ru": "над",
+   "meaning_en": "",
+   "word": "üstünde",
+   "spare": "",
+   "pair": "",
+   "section": "послелоги",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "под",
+   "meaning_en": "",
+   "word": "astında",
+   "spare": "",
+   "pair": "",
+   "section": "послелоги",
+   "note": "astında у кыпчаков и карлуков. У огузов altında. У турок ast «подчинённый»"
+  },
+  {
+   "meaning_ru": "внутри",
+   "meaning_en": "",
+   "word": "içinde",
+   "spare": "",
+   "pair": "",
+   "section": "послелоги",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "рядом",
+   "meaning_en": "",
+   "word": "yanında",
+   "spare": "",
+   "pair": "",
+   "section": "послелоги",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "между",
+   "meaning_en": "",
+   "word": "arasında",
+   "spare": "",
+   "pair": "",
+   "section": "послелоги",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "перед",
+   "meaning_en": "",
+   "word": "aldında",
+   "spare": "öñünde",
+   "pair": "first",
+   "section": "послелоги",
+   "note": "aldında у неогузов. öñünde у огузов"
+  },
+  {
+   "meaning_ru": "позади",
+   "meaning_en": "",
+   "word": "artında",
+   "spare": "",
+   "pair": "",
+   "section": "послелоги",
+   "note": "у турок ardında"
+  },
+  {
+   "meaning_ru": "утро",
+   "meaning_en": "",
+   "word": "tañ",
+   "spare": "sabah",
+   "pair": "first",
+   "section": "время",
+   "note": "[пасс] tañ, tan, dan, tong «рассвет, утро» есть везде"
+  },
+  {
+   "meaning_ru": "вечер",
+   "meaning_en": "",
+   "word": "aqşam",
+   "spare": "keç",
+   "pair": "first",
+   "section": "время",
+   "note": "aqşam, akşam, axşam, oqshom есть везде"
+  },
+  {
+   "meaning_ru": "неделя",
+   "meaning_en": "",
+   "word": "hafta",
+   "spare": "",
+   "pair": "",
+   "section": "время",
+   "note": "hafta, həftə, apta. У татар atna"
+  },
+  {
+   "meaning_ru": "час",
+   "meaning_en": "",
+   "word": "saat",
+   "spare": "",
+   "pair": "",
+   "section": "время",
+   "note": "общее заимствование"
+  },
+  {
+   "meaning_ru": "время",
+   "meaning_en": "",
+   "word": "vaqıt",
+   "spare": "zaman",
+   "pair": "first",
+   "section": "время",
+   "note": "оба слова есть во всех девяти языках. zaman чаще «эпоха»"
+  },
+  {
+   "meaning_ru": "весна",
+   "meaning_en": "",
+   "word": "bahar",
+   "spare": "",
+   "pair": "",
+   "section": "время",
+   "note": "[лов] вместо yaz. Открытая проблема O2"
+  },
+  {
+   "meaning_ru": "лето",
+   "meaning_en": "",
+   "word": "yaz",
+   "spare": "",
+   "pair": "",
+   "section": "время",
+   "note": "[лов] у азербайджанцев, туркмен, татар, кыргызов yaz значит «весна»"
+  },
+  {
+   "meaning_ru": "осень",
+   "meaning_en": "",
+   "word": "küz",
+   "spare": "",
+   "pair": "",
+   "section": "время",
+   "note": "güz, kuz, küz, köz. У азербайджанцев payız"
+  },
+  {
+   "meaning_ru": "зима",
+   "meaning_en": "",
+   "word": "qış",
+   "spare": "",
+   "pair": "",
+   "section": "время",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "человек (вообще)",
+   "meaning_en": "",
+   "word": "insan",
+   "spare": "",
+   "pair": "",
+   "section": "люди",
+   "note": "общее заимствование"
+  },
+  {
+   "meaning_ru": "народ",
+   "meaning_en": "",
+   "word": "halq",
+   "spare": "",
+   "pair": "",
+   "section": "люди",
+   "note": "halk, xalq, halıq, xalıq"
+  },
+  {
+   "meaning_ru": "сын",
+   "meaning_en": "",
+   "word": "oğul",
+   "spare": "",
+   "pair": "",
+   "section": "люди",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "дочь, девушка",
+   "meaning_en": "",
+   "word": "qız",
+   "spare": "",
+   "pair": "",
+   "section": "люди",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "брат, сестра (родные)",
+   "meaning_en": "",
+   "word": "qardaş",
+   "spare": "",
+   "pair": "",
+   "section": "люди",
+   "note": "[лов] у казахов qarındas значит «младшая сестра»"
+  },
+  {
+   "meaning_ru": "друг",
+   "meaning_en": "",
+   "word": "dost",
+   "spare": "",
+   "pair": "",
+   "section": "люди",
+   "note": "общее заимствование"
+  },
+  {
+   "meaning_ru": "семья",
+   "meaning_en": "",
+   "word": "aile",
+   "spare": "",
+   "pair": "",
+   "section": "люди",
+   "note": "aile, ailə, oila, ğailä. У казахов otbası, у туркмен maşgala"
+  },
+  {
+   "meaning_ru": "гость",
+   "meaning_en": "",
+   "word": "qonaq",
+   "spare": "mihman",
+   "pair": "first",
+   "section": "люди",
+   "note": "qonaq, konuk, qunaq. mihman, mehmon, meyman"
+  },
+  {
+   "meaning_ru": "учитель",
+   "meaning_en": "",
+   "word": "muallim",
+   "spare": "",
+   "pair": "",
+   "section": "люди",
+   "note": "muallim, müəllim, muğalim, möğallim есть везде. У турок слово старое, но понятное"
+  },
+  {
+   "meaning_ru": "ученик",
+   "meaning_en": "",
+   "word": "oquvçı",
+   "spare": "",
+   "pair": "",
+   "section": "люди",
+   "note": "[сост] от oqu-. У турок okuyucu «читатель»"
+  },
+  {
+   "meaning_ru": "школа",
+   "meaning_en": "",
+   "word": "mektep",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее. У турок okul, но mektep помнят"
+  },
+  {
+   "meaning_ru": "книга",
+   "meaning_en": "",
+   "word": "kitap",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "слово",
+   "meaning_en": "",
+   "word": "söz",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "письмо",
+   "meaning_en": "",
+   "word": "hat",
+   "spare": "mektup",
+   "pair": "first",
+   "section": "понятия",
+   "note": "[лов] у турок и азербайджанцев hat значит «линия»"
+  },
+  {
+   "meaning_ru": "работа",
+   "meaning_en": "",
+   "word": "iş",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "деньги",
+   "meaning_en": "",
+   "word": "aqça",
+   "spare": "pul",
+   "pair": "first",
+   "section": "понятия",
+   "note": "[лов] у турок pul значит «марка»"
+  },
+  {
+   "meaning_ru": "город",
+   "meaning_en": "",
+   "word": "şehir",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "şehir, şəhər, shahar, şähär"
+  },
+  {
+   "meaning_ru": "село",
+   "meaning_en": "",
+   "word": "avul",
+   "spare": "köy",
+   "pair": "first",
+   "section": "понятия",
+   "note": "раскол"
+  },
+  {
+   "meaning_ru": "страна, край",
+   "meaning_en": "",
+   "word": "ülke",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "ülke, ölkə, o‘lka, ölke"
+  },
+  {
+   "meaning_ru": "родина",
+   "meaning_en": "",
+   "word": "yurt",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "государство",
+   "meaning_en": "",
+   "word": "devlet",
+   "spare": "memleket",
+   "pair": "first",
+   "section": "понятия",
+   "note": "[лов] у казахов и кыргызов däwlet, döölöt значит «богатство»"
+  },
+  {
+   "meaning_ru": "мир, свет",
+   "meaning_en": "",
+   "word": "dünya",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "жизнь",
+   "meaning_en": "",
+   "word": "ömür",
+   "spare": "hayat",
+   "pair": "first",
+   "section": "понятия",
+   "note": "[пасс] ömür есть во всех девяти языках"
+  },
+  {
+   "meaning_ru": "дорога",
+   "meaning_en": "",
+   "word": "yol",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "место",
+   "meaning_en": "",
+   "word": "yer",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "вещь",
+   "meaning_en": "",
+   "word": "nerse",
+   "spare": "şey",
+   "pair": "first",
+   "section": "понятия",
+   "note": "nerse у неогузов. şey у турок и азербайджанцев"
+  },
+  {
+   "meaning_ru": "дело, вопрос",
+   "meaning_en": "",
+   "word": "mesele",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее заимствование"
+  },
+  {
+   "meaning_ru": "причина",
+   "meaning_en": "",
+   "word": "sebep",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "помощь",
+   "meaning_en": "",
+   "word": "yardım",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "yardım, yordam, järdem, yärdäm есть везде"
+  },
+  {
+   "meaning_ru": "вопрос",
+   "meaning_en": "",
+   "word": "soraq",
+   "spare": "sual",
+   "pair": "first",
+   "section": "понятия",
+   "note": "[сост] от sora-"
+  },
+  {
+   "meaning_ru": "ответ",
+   "meaning_en": "",
+   "word": "cevap",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "cevap, cavab, javob, jawap есть везде"
+  },
+  {
+   "meaning_ru": "правда",
+   "meaning_en": "",
+   "word": "haqıqat",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее заимствование"
+  },
+  {
+   "meaning_ru": "погода, воздух",
+   "meaning_en": "",
+   "word": "hava",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "лошадь",
+   "meaning_en": "",
+   "word": "at",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "овца",
+   "meaning_en": "",
+   "word": "qoyun",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "qoyun, koyun, qoy"
+  },
+  {
+   "meaning_ru": "корова",
+   "meaning_en": "",
+   "word": "sıyır",
+   "spare": "inek",
+   "pair": "first",
+   "section": "понятия",
+   "note": "раскол"
+  },
+  {
+   "meaning_ru": "хлеб",
+   "meaning_en": "",
+   "word": "nan",
+   "spare": "ekmek",
+   "pair": "first",
+   "section": "понятия",
+   "note": "nan у карлуков, казахов, кыргызов, туркмен. ekmek у турок, татар"
+  },
+  {
+   "meaning_ru": "еда",
+   "meaning_en": "",
+   "word": "aş",
+   "spare": "yemek",
+   "pair": "first",
+   "section": "понятия",
+   "note": "[пасс] aş понятно всем"
+  },
+  {
+   "meaning_ru": "молоко",
+   "meaning_en": "",
+   "word": "süt",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "чай",
+   "meaning_en": "",
+   "word": "çay",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "красивый",
+   "meaning_en": "",
+   "word": "güzel",
+   "spare": "sulu",
+   "pair": "first",
+   "section": "признаки",
+   "note": "güzel, gözəl, go‘zal, güzäl. sulu у казахов и кыргызов"
+  },
+  {
+   "meaning_ru": "молодой",
+   "meaning_en": "",
+   "word": "yaş",
+   "spare": "genç",
+   "pair": "first",
+   "section": "признаки",
+   "note": "[лов] у турок yaş значит «возраст, мокрый»"
+  },
+  {
+   "meaning_ru": "старый (о человеке)",
+   "meaning_en": "",
+   "word": "yaşlı",
+   "spare": "qart",
+   "pair": "first",
+   "section": "признаки",
+   "note": "[лов] у турок kart «жёсткий», karı «жена»"
+  },
+  {
+   "meaning_ru": "дорогой (о цене)",
+   "meaning_en": "",
+   "word": "qımmat",
+   "spare": "pahalı",
+   "pair": "first",
+   "section": "признаки",
+   "note": "qımmat, qimmat, qımbat. У турок kıymetli «ценный»"
+  },
+  {
+   "meaning_ru": "дешёвый",
+   "meaning_en": "",
+   "word": "arzan",
+   "spare": "ucuz",
+   "pair": "first",
+   "section": "признаки",
+   "note": "arzan у всех, кроме турок и азербайджанцев"
+  },
+  {
+   "meaning_ru": "лёгкий",
+   "meaning_en": "",
+   "word": "yeñil",
+   "spare": "hafif",
+   "pair": "first",
+   "section": "признаки",
+   "note": "yeñil, yengil, jeñil, yüngül"
+  },
+  {
+   "meaning_ru": "трудный",
+   "meaning_en": "",
+   "word": "qıyın",
+   "spare": "müşkül",
+   "pair": "first",
+   "section": "признаки",
+   "note": "[лов] zor у узбеков, казахов, татар значит «сильный, большой»"
+  },
+  {
+   "meaning_ru": "быть, стать",
+   "meaning_en": "",
+   "word": "bol-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "решение C2"
+  },
+  {
+   "meaning_ru": "говорить, рассказывать",
+   "meaning_en": "",
+   "word": "söyle-",
+   "spare": "ayt-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": "[пасс] söyle-, söylə-, so‘yla-, söylä- есть везде"
+  },
+  {
+   "meaning_ru": "понимать",
+   "meaning_en": "",
+   "word": "añla-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "anla-, angla-, añla-. У казахов añda- «замечать»"
+  },
+  {
+   "meaning_ru": "читать, учиться",
+   "meaning_en": "",
+   "word": "oqu-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "писать",
+   "meaning_en": "",
+   "word": "yaz-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "работать",
+   "meaning_en": "",
+   "word": "işle-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "у турок çalış-, но işle- понятно"
+  },
+  {
+   "meaning_ru": "любить",
+   "meaning_en": "",
+   "word": "sev-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "sev- у огузов и узбеков. süy-, söy- у остальных. Слово одно"
+  },
+  {
+   "meaning_ru": "желать, хотеть",
+   "meaning_en": "",
+   "word": "tile-",
+   "spare": "iste-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": "[пасс] tile-, dile-, telä-, tila- «желать» есть везде"
+  },
+  {
+   "meaning_ru": "начинать",
+   "meaning_en": "",
+   "word": "başla-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "заканчивать",
+   "meaning_en": "",
+   "word": "bitir-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "есть почти везде. У туркмен gutar-"
+  },
+  {
+   "meaning_ru": "покупать",
+   "meaning_en": "",
+   "word": "satıp al-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "[сост] буквально «продав взять». Так говорят почти все"
+  },
+  {
+   "meaning_ru": "продавать",
+   "meaning_en": "",
+   "word": "sat-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "ждать",
+   "meaning_en": "",
+   "word": "küt-",
+   "spare": "bekle-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": "küt- у неогузов. [лов] у турок güt- «пасти, преследовать»"
+  },
+  {
+   "meaning_ru": "помогать",
+   "meaning_en": "",
+   "word": "yardım et-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "[сост]"
+  },
+  {
+   "meaning_ru": "отвечать",
+   "meaning_en": "",
+   "word": "cevap ber-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "[сост]"
+  },
+  {
+   "meaning_ru": "закрывать",
+   "meaning_en": "",
+   "word": "qapa-",
+   "spare": "yap-",
+   "pair": "always",
+   "section": "глаголы",
+   "note": "[лов] постоянная пара. yap- у турок значит «делать»"
+  },
+  {
+   "meaning_ru": "входить",
+   "meaning_en": "",
+   "word": "kir-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "kir-, gir-"
+  },
+  {
+   "meaning_ru": "класть, ставить",
+   "meaning_en": "",
+   "word": "qoy-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "использовать",
+   "meaning_en": "",
+   "word": "qullan-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "kullan-, qo‘llan-, qoldan-, qullan-"
+  },
+  {
+   "meaning_ru": "учить (кого-то)",
+   "meaning_en": "",
+   "word": "öyret-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "öğret-, öyrət-, o‘rgat-, üyret-, öyrät-"
+  },
+  {
+   "meaning_ru": "учиться (чему-то)",
+   "meaning_en": "",
+   "word": "öyren-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "то же"
+  },
+  {
+   "meaning_ru": "рождаться",
+   "meaning_en": "",
+   "word": "toğ-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "doğ-, tug‘-, tw-, tu-"
+  },
+  {
+   "meaning_ru": "здравствуйте",
+   "meaning_en": "",
+   "word": "selam",
+   "spare": "",
+   "pair": "",
+   "section": "приветствия",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "спасибо",
+   "meaning_en": "",
+   "word": "rahmet",
+   "spare": "teşekkür",
+   "pair": "always",
+   "section": "приветствия",
+   "note": "[лов] постоянная пара. У турок rahmet «милость Божья», говорят об умерших"
+  },
+  {
+   "meaning_ru": "до свидания, будь здоров",
+   "meaning_en": "",
+   "word": "sağ bol",
+   "spare": "",
+   "pair": "",
+   "section": "приветствия",
+   "note": "sağ ol, saw bol, sog‘ bo‘l, sag bol. Понятно всем, значит и «спасибо», и «прощай»"
+  },
+  {
+   "meaning_ru": "доброе утро",
+   "meaning_en": "",
+   "word": "hayırlı tañ",
+   "spare": "",
+   "pair": "",
+   "section": "приветствия",
+   "note": "hayırlı, xayrli, qayırlı есть везде"
+  },
+  {
+   "meaning_ru": "добрый день",
+   "meaning_en": "",
+   "word": "hayırlı kün",
+   "spare": "",
+   "pair": "",
+   "section": "приветствия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "добрый вечер",
+   "meaning_en": "",
+   "word": "hayırlı aqşam",
+   "spare": "",
+   "pair": "",
+   "section": "приветствия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "как дела",
+   "meaning_en": "",
+   "word": "haliñiz neçik?",
+   "spare": "",
+   "pair": "",
+   "section": "приветствия",
+   "note": "hal, hol, xäl есть везде"
+  },
+  {
+   "meaning_ru": "1",
+   "meaning_en": "",
+   "word": "bir",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "2",
+   "meaning_en": "",
+   "word": "iki",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": "iki у огузов и карлуков. eki у кыпчаков"
+  },
+  {
+   "meaning_ru": "3",
+   "meaning_en": "",
+   "word": "üç",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "4",
+   "meaning_en": "",
+   "word": "tört",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": "решение A9"
+  },
+  {
+   "meaning_ru": "5",
+   "meaning_en": "",
+   "word": "beş",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "6",
+   "meaning_en": "",
+   "word": "altı",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "7",
+   "meaning_en": "",
+   "word": "yedi",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": "yedi по весам выигрывает у yeti"
+  },
+  {
+   "meaning_ru": "8",
+   "meaning_en": "",
+   "word": "sekiz",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "9",
+   "meaning_en": "",
+   "word": "toquz",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": "решение A9"
+  },
+  {
+   "meaning_ru": "10",
+   "meaning_en": "",
+   "word": "on",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "20",
+   "meaning_en": "",
+   "word": "yigirmi",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "30",
+   "meaning_en": "",
+   "word": "otuz",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "40",
+   "meaning_en": "",
+   "word": "qırq",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "50",
+   "meaning_en": "",
+   "word": "elli",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "60",
+   "meaning_en": "",
+   "word": "altmış",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "70",
+   "meaning_en": "",
+   "word": "yetmiş",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "80",
+   "meaning_en": "",
+   "word": "seksen",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "90",
+   "meaning_en": "",
+   "word": "toqsan",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "100",
+   "meaning_en": "",
+   "word": "yüz",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "1000",
+   "meaning_en": "",
+   "word": "miñ",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": ""
+  },
+  {
+   "meaning_ru": "голодный",
+   "meaning_en": "",
+   "word": "aç",
+   "spare": "",
+   "pair": "",
+   "section": "признаки",
+   "note": "aç, ac, och, aş есть везде"
+  },
+  {
+   "meaning_ru": "свободный",
+   "meaning_en": "",
+   "word": "azat",
+   "spare": "erkin",
+   "pair": "first",
+   "section": "признаки",
+   "note": "azat, azad, ozod есть везде. erkin у всех, кроме азербайджанцев"
+  },
+  {
+   "meaning_ru": "равный",
+   "meaning_en": "",
+   "word": "teñ",
+   "spare": "",
+   "pair": "",
+   "section": "признаки",
+   "note": "teñ, teng, tiñ, deň. У турок denk"
+  },
+  {
+   "meaning_ru": "забывать",
+   "meaning_en": "",
+   "word": "unut-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "unut-, umıt-, onıt- есть везде"
+  },
+  {
+   "meaning_ru": "приносить",
+   "meaning_en": "",
+   "word": "keltir-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "[сост] понудительная форма от kel-. У огузов и татар getir-, kiter-"
+  },
+  {
+   "meaning_ru": "видеться",
+   "meaning_en": "",
+   "word": "körüş-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "взаимная форма от kör-"
+  },
+  {
+   "meaning_ru": "радоваться",
+   "meaning_en": "",
+   "word": "sevin-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "sevin-, süyin-, söyen-"
+  },
+  {
+   "meaning_ru": "обходиться, поступать",
+   "meaning_en": "",
+   "word": "muamele et-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "muamele, muomala общее заимствование. У казахов слабо"
+  },
+  {
+   "meaning_ru": "достоинство",
+   "meaning_en": "",
+   "word": "qadir",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "qadir, qadr, kadir, qäder"
+  },
+  {
+   "meaning_ru": "право",
+   "meaning_en": "",
+   "word": "haq",
+   "spare": "huquq",
+   "pair": "first",
+   "section": "понятия",
+   "note": "оба слова общие заимствования"
+  },
+  {
+   "meaning_ru": "разум",
+   "meaning_en": "",
+   "word": "aqıl",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее заимствование"
+  },
+  {
+   "meaning_ru": "совесть",
+   "meaning_en": "",
+   "word": "vicdan",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "vicdan, vijdon, ujdan, wöcdan"
+  },
+  {
+   "meaning_ru": "дух",
+   "meaning_en": "",
+   "word": "ruh",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее заимствование"
+  },
+  {
+   "meaning_ru": "мысль",
+   "meaning_en": "",
+   "word": "fikir",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее заимствование"
+  },
+  {
+   "meaning_ru": "братство",
+   "meaning_en": "",
+   "word": "qardaşlıq",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "от qardaş"
+  },
+  {
+   "meaning_ru": "друг друга",
+   "meaning_en": "",
+   "word": "bir-biri",
+   "spare": "",
+   "pair": "",
+   "section": "служебные",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "миллион",
+   "meaning_en": "",
+   "word": "million",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": "международное"
+  },
+  {
+   "meaning_ru": "половина",
+   "meaning_en": "",
+   "word": "yarım",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "первый",
+   "meaning_en": "",
+   "word": "birinçi",
+   "spare": "",
+   "pair": "",
+   "section": "числа",
+   "note": "порядковое окончание -ınçı"
+  },
+  {
+   "meaning_ru": "понедельник",
+   "meaning_en": "",
+   "word": "birinçi kün",
+   "spare": "",
+   "pair": "",
+   "section": "время",
+   "note": "[сост] дни недели счётом от понедельника, как в азербайджанском"
+  },
+  {
+   "meaning_ru": "месяц (название)",
+   "meaning_en": "",
+   "word": "yanvar, fevral, mart, aprel, may, iyun, iyul, avgust, sentyabr, oktyabr, noyabr, dekabr",
+   "spare": "",
+   "pair": "",
+   "section": "время",
+   "note": "международные названия. У турок и туркмен свои"
+  },
+  {
+   "meaning_ru": "телефон",
+   "meaning_en": "",
+   "word": "telefon",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "международное"
+  },
+  {
+   "meaning_ru": "интернет",
+   "meaning_en": "",
+   "word": "internet",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "международное"
+  },
+  {
+   "meaning_ru": "компьютер",
+   "meaning_en": "",
+   "word": "kompyuter",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "международное. У турок bilgisayar"
+  },
+  {
+   "meaning_ru": "университет",
+   "meaning_en": "",
+   "word": "universitet",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "международное"
+  },
+  {
+   "meaning_ru": "язык (речь)",
+   "meaning_en": "",
+   "word": "til",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "til, dil, tel"
+  },
+  {
+   "meaning_ru": "народ тюркский",
+   "meaning_en": "",
+   "word": "türk",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "türk tili значит и «турецкий язык», и «тюркский язык». Для ясности Türkiye türkçesi и ortaq türk tili"
+  },
+  {
+   "meaning_ru": "жить (обитать)",
+   "meaning_en": "",
+   "word": "yaşa-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "приходить",
+   "meaning_en": "",
+   "word": "kel-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "знать",
+   "meaning_en": "",
+   "word": "bil-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "общее"
+  },
+  {
+   "meaning_ru": "мочь",
+   "meaning_en": "",
+   "word": "-a bil-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": "решение D14"
+  },
+  {
+   "meaning_ru": "новость",
+   "meaning_en": "",
+   "word": "haber",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее арабское. xəbər, xabar, хабар, хәбәр"
+  },
+  {
+   "meaning_ru": "история",
+   "meaning_en": "",
+   "word": "tarih",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее арабское"
+  },
+  {
+   "meaning_ru": "правительство",
+   "meaning_en": "",
+   "word": "hükümet",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее арабское. hökumət, hukumat, үкімет, өкмөт"
+  },
+  {
+   "meaning_ru": "культура",
+   "meaning_en": "",
+   "word": "medeniyet",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее арабское. У турок чаще kültür"
+  },
+  {
+   "meaning_ru": "наука",
+   "meaning_en": "",
+   "word": "ilim",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее арабское. elm, ilm, ғылым, гыйлем. У турок чаще bilim, у узбеков fan"
+  },
+  {
+   "meaning_ru": "нация",
+   "meaning_en": "",
+   "word": "millet",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "у казахов ұлт, у киргизов улут. Покрытие около 82%"
+  },
+  {
+   "meaning_ru": "закон",
+   "meaning_en": "",
+   "word": "qanun",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "у казахов заң, у киргизов мыйзам. Покрытие около 82%"
+  },
+  {
+   "meaning_ru": "узбек",
+   "meaning_en": "",
+   "word": "özbek",
+   "spare": "",
+   "pair": "",
+   "section": "народы",
+   "note": "язык özbek tili или özbekçe"
+  },
+  {
+   "meaning_ru": "казах",
+   "meaning_en": "",
+   "word": "qazaq",
+   "spare": "",
+   "pair": "",
+   "section": "народы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "киргиз",
+   "meaning_en": "",
+   "word": "qırğız",
+   "spare": "",
+   "pair": "",
+   "section": "народы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "татарин",
+   "meaning_en": "",
+   "word": "tatar",
+   "spare": "",
+   "pair": "",
+   "section": "народы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "башкир",
+   "meaning_en": "",
+   "word": "başqort",
+   "spare": "",
+   "pair": "",
+   "section": "народы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "туркмен",
+   "meaning_en": "",
+   "word": "türkmen",
+   "spare": "",
+   "pair": "",
+   "section": "народы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "азербайджанец",
+   "meaning_en": "",
+   "word": "azerbaycanlı",
+   "spare": "",
+   "pair": "",
+   "section": "народы",
+   "note": "язык azerbaycan tili"
+  },
+  {
+   "meaning_ru": "уйгур",
+   "meaning_en": "",
+   "word": "uyğur",
+   "spare": "",
+   "pair": "",
+   "section": "народы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "турок (из Турции)",
+   "meaning_en": "",
+   "word": "türkiyeli türk",
+   "spare": "",
+   "pair": "",
+   "section": "народы",
+   "note": "чтобы отличать от türk в значении «тюрк»"
+  }
+ ]
+}
