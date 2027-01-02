@@ -68,5 +68,5 @@ with sync_playwright() as p:
     b.close()
 # маска круга и кольцо
 from PIL import Image, ImageDraw
-m=Image.new("L",(1720,1720),0); ImageDraw.Draw(m).ellipse((0,0,1719,1719),fill=255); m.resize((430,430),Image.LANCZOS).save("mask.png")
-r=Image.new("RGBA",(1800,1800),(0,0,0,0)); ImageDraw.Draw(r).ellipse((8,8,1791,1791),outline=(255,179,0,255),width=48); r.resize((450,450),Image.LANCZOS).save("ring.png")
+m=Image.new("L",(1880,1880),0); ImageDraw.Draw(m).ellipse((0,0,1879,1879),fill=255); m.resize((470,470),Image.LANCZOS).save("mask.png")
+r=Image.new("RGBA",(1960,1960),(0,0,0,0)); ImageDraw.Draw(r).ellipse((8,8,1951,1951),outline=(255,179,0,255),width=48); r.resize((490,490),Image.LANCZOS).save("ring.png")

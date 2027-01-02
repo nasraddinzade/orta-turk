@@ -3,7 +3,7 @@
 import subprocess, sys, os, time
 from plan import *
 SRC="../../document_5316697963693648884.mp4"
-OUT="../../orta-turk-instagram-v2.mp4"
+OUT="../../orta-turk-instagram-v3.mp4"
 def ts(x):
     cs=int(round(x*100)); return f"{cs//360000}:{cs//6000%60:02d}:{cs//100%60:02d}.{cs%100:02d}"
 def write_ass():
@@ -36,6 +36,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 COLOR="curves=all='0/0 0.25/0.22 0.5/0.49 0.8/0.79 1/0.955',eq=saturation=1.07"
 ENC=["-c:v","libx264","-preset","fast","-crf","19","-profile:v","high","-colorspace","bt709","-color_primaries","bt709",
      "-color_trc","bt709","-c:a","pcm_s16le","-ar","48000","-ac","2"]
+CEN={1:(451,1100),2:(618,1088),4:(558,1024),5:(587,1003),6:(592,986),7:(640,1067),12:(616,1028),15:(514,1032),16:(533,1018)}
+D=1340
 def seg():
     write_ass(); begin=time.time(); P=pieces(); me=0
     for i,(a,d,s,sc) in enumerate(P):
@@ -55,8 +57,10 @@ def seg():
             cmd+=["-vf",vf,"-af",af]
         else:
             off=s-SCENES[sc][0]
-            fc=(f"[0:v]fps={FPS},setpts=PTS-STARTPTS,crop=880:880:110:500,scale=430:430:in_color_matrix=bt601:out_color_matrix=bt709,{COLOR},format=rgba[f];"
-                f"[2:v]format=gray[m];[f][m]alphamerge[c];[1:v]setpts=PTS-STARTPTS[g];[g][c]overlay=325:1215[x];[x][3:v]overlay=315:1205,format=yuv420p[v];"
+            cx,cy=CEN[i]
+            fc=(f"[0:v]fps={FPS},setpts=PTS-STARTPTS,format=yuv420p,pad=1740:1920:330:0,fillborders=left=330:right=330:mode=mirror,"
+                f"crop={D}:{D}:{max(0,min(1740-D,cx+330-D//2))}:{max(0,min(1920-D,cy-D//2))},scale=470:470:in_color_matrix=bt601:out_color_matrix=bt709,{COLOR},format=rgba[f];"
+                f"[2:v]format=gray[m];[f][m]alphamerge[c];[1:v]setpts=PTS-STARTPTS[g];[g][c]overlay=305:1205[x];[x][3:v]overlay=295:1195,format=yuv420p[v];"
                 f"[0:a]{af}[au]")
             cmd+=["-ss",f"{off:.4f}","-i",f"g_{sc}.mp4","-loop","1","-framerate",str(FPS),"-i","mask.png","-i","ring.png",
                   "-filter_complex",fc,"-map","[v]","-map","[au]"]
