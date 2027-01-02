@@ -89,7 +89,7 @@ WARN = [
      "похоже на время на -mış. Писать -ğan, для пересказа emiş"),
     (re.compile(r"^\w+(yor|yur|yör|yür)\w*$"), "похоже на турецкое настоящее на -yor. Писать -maqda"),
     (re.compile(r"^\w+(yap|yatır|watidu|yär|ýar)\w*$"), "похоже на местное настоящее время. Писать -maqda"),
-    (re.compile(r"^\w{2,}(aman|emen|ymen|ymın|ymin|amın|emin|aymız|eymiz|amız|emiz|asıñ|esiñ|ysıñ|ysiñ)$"),
+    (re.compile(r"^(?!\w+(?:maqda|mekde)(?:men|sen|miz|siz)$)\w{2,}(aman|emen|ymen|ymın|ymin|amın|emin|aymız|eymiz|amız|emiz|asıñ|esiñ|ysıñ|ysiñ)$"),
      "похоже на местное настоящее время (keleman, kelemin, oquymın). Писать -maqdamen, -armen или -acaqmen"),
     (re.compile(r"^j\w+$"), "j бывает только в заимствованиях. В тюркском корне в начале пишется y или c"),
 ]
