@@ -328,7 +328,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 
 ### Служебные слова
 
-ve «и». hem «тоже». da, de «тоже» (после слова). ya «или». amma «но». sebebi «потому что». eger «если». ile «с». birge «вместе». üçün «для». kibi «как». haqqında «о». qadar «до». soñ «после». evvel «до, раньше». endi «сейчас». bek «очень». köp (çoq) «много». az «мало». tek «только». bütün «все». her «каждый». hiç «ни». eñ «самый». he «да». yoq «нет».
+bar (var) «есть, имеется». çoq (bek) «очень». tağı (daha) «ещё». Отвлечённое «наличие, существование» не переводи через bar bolğanı, азербайджанец этого не понял. Перестрой фразу. «Если у нас есть общий язык» это Ortaq tilimiz bolsa. ve «и». hem «тоже». da, de «тоже» (после слова). ya «или». amma «но». sebebi «потому что». eger «если». ile «с». birge «вместе». üçün «для». kibi «как». haqqında «о». qadar «до». soñ «после». evvel «до, раньше». endi «сейчас». bek «очень». köp (çoq) «много». az «мало». tek «только». bütün «все». her «каждый». hiç «ни». eñ «самый». he «да». yoq «нет».
 
 Сравнение. Bu üy (ev) o üyden büyük. eñ büyük.
 
@@ -642,6 +642,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 если = eger
 если бы, жаль что не = eger ... -sa edi. Eger bu yerde bolsañ edi «Вот бы ты был здесь»
 есть = ye- (aşa-)
+есть, имеется = bar (var)
 ещё, более = tağı (daha)
 жалоба = şikayet
 ждать = küt- (bekle-)
@@ -1015,7 +1016,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 официальный = resmi
 охотиться = avla-
 очарование, привлекательность = cazibe (güzellik)
-очень = bek
+очень = çoq (bek)
 ошибка = hata
 падать = tüş-
 палец = barmaq
@@ -1777,7 +1778,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | kelgan, kelibdi | kelgen |
 | oʻqituvchiman, oʻqituvchisan, oʻqituvchimiz | muallimmen, muallimsen, muallimmiz |
 | emasman | degilmen (emes) |
-| bor, yoʻq | bar, yoq |
+| bor, yoʻq | bar (var), yoq |
 | keldingmi? | keldiñ mi? |
 | uyning, uyni, uyga, uyda, uydan | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | kelganda | kelgende |
@@ -1797,7 +1798,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | lekin, ammo, biroq | amma |
 | chunki | sebebi (çünki) |
 | hozir | endi |
-| koʻp, juda | köp (çoq), bek |
+| koʻp, juda | köp (çoq), çoq (bek) |
 | qayerda, qayerga, qayerdan, qayda | ne yerde, ne yerge, ne yerden |
 | qachon | ne vaqıt |
 | nega, nima uchun | ne üçün |

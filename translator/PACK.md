@@ -328,7 +328,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 
 ### Служебные слова
 
-ve «и». hem «тоже». da, de «тоже» (после слова). ya «или». amma «но». sebebi «потому что». eger «если». ile «с». birge «вместе». üçün «для». kibi «как». haqqında «о». qadar «до». soñ «после». evvel «до, раньше». endi «сейчас». bek «очень». köp (çoq) «много». az «мало». tek «только». bütün «все». her «каждый». hiç «ни». eñ «самый». he «да». yoq «нет».
+bar (var) «есть, имеется». çoq (bek) «очень». tağı (daha) «ещё». Отвлечённое «наличие, существование» не переводи через bar bolğanı, азербайджанец этого не понял. Перестрой фразу. «Если у нас есть общий язык» это Ortaq tilimiz bolsa. ve «и». hem «тоже». da, de «тоже» (после слова). ya «или». amma «но». sebebi «потому что». eger «если». ile «с». birge «вместе». üçün «для». kibi «как». haqqında «о». qadar «до». soñ «после». evvel «до, раньше». endi «сейчас». bek «очень». köp (çoq) «много». az «мало». tek «только». bütün «все». her «каждый». hiç «ни». eñ «самый». he «да». yoq «нет».
 
 Сравнение. Bu üy (ev) o üyden büyük. eñ büyük.
 
@@ -642,6 +642,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 если = eger
 если бы, жаль что не = eger ... -sa edi. Eger bu yerde bolsañ edi «Вот бы ты был здесь»
 есть = ye- (aşa-)
+есть, имеется = bar (var)
 ещё, более = tağı (daha)
 жалоба = şikayet
 ждать = küt- (bekle-)
@@ -1015,7 +1016,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 официальный = resmi
 охотиться = avla-
 очарование, привлекательность = cazibe (güzellik)
-очень = bek
+очень = çoq (bek)
 ошибка = hata
 падать = tüş-
 палец = barmaq
@@ -1657,7 +1658,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | gelmiş (говорят) | keldi emiş |
 | öğretmenim, öğretmensin, öğretmeniz | muallimmen, muallimsen, muallimmiz |
 | değilim | degilmen (emes) |
-| var, yok | bar, yoq |
+| var, yok | bar (var), yoq |
 | evin, evi (вин.), eve, evde, evden | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | evime, evine | üyüme, üyüne |
 | gelince, geldiğinde | kelgende |
@@ -1676,7 +1677,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | çünkü | sebebi (çünki) |
 | şimdi, şu an | endi |
 | çok (много) | köp (çoq) |
-| çok (очень) | bek |
+| çok (очень) | çoq (bek) |
 | nerede, nereye, nereden | ne yerde, ne yerge, ne yerden |
 | ne zaman | ne vaqıt |
 | neden, niçin, niye | ne üçün |
@@ -1724,7 +1725,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 
 ### Азербайджанский
 
-Сначала проверь. Əri, arvadı, anası это «её муж, его жена, его мать», окончание принадлежности обязательно: eri (qocası), hatunı, anası. Məyus это ümitsiz.
+Сначала проверь. По отзыву живого азербайджанца bar, bek и tağı без запасного слова не узнаются. Пиши bar (var), çoq (bek), tağı (daha). Əri, arvadı, anası это «её муж, его жена, его мать», окончание принадлежности обязательно: eri (qocası), hatunı, anası. Məyus это ümitsiz.
 
 - hava gəmisi это воздушное судно, uçaq (samolyot), а не корабль. cərimə это ceza.
 - baba это ДЕД. Babam gəldi «пришёл мой дед» это Büyük atam (dedem) keldi, а не Atam keldi. Отец это ata.
@@ -1762,7 +1763,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | gəlib, gəlmişdir | kelgen |
 | müəlliməm, müəllimsən, müəllimik | muallimmen, muallimsen, muallimmiz |
 | deyiləm | degilmen (emes) |
-| var, yox | bar, yoq |
+| var, yox | bar (var), yoq |
 | evin, evi, evə, evdə, evdən | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | gələndə | kelgende |
 | gəldikdən sonra | kelgenden soñ |
@@ -1778,7 +1779,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | amma, lakin | amma |
 | çünki | sebebi (çünki) |
 | indi | endi |
-| çox (много), çox (очень) | köp (çoq), bek |
+| çox (много), çox (очень) | köp (çoq), çoq (bek) |
 | harada, haraya, haradan | ne yerde, ne yerge, ne yerden |
 | nə vaxt, haçan | ne vaqıt |
 | niyə, nə üçün | ne üçün |
@@ -1862,7 +1863,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | gelipdir, gelen | kelgen |
 | men mugallym | men muallimmen |
 | däl | degil (emes) |
-| bar, ýok | bar, yoq |
+| bar, ýok | bar (var), yoq |
 | öýüň, öýi, öýe, öýde, öýden | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | gelende | kelgende |
 | gelenden soň | kelgenden soñ |
@@ -1880,7 +1881,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | emma, ýöne | amma |
 | sebäbi, çünki | sebebi |
 | häzir | endi |
-| köp, örän | köp (çoq), bek |
+| köp, örän | köp (çoq), çoq (bek) |
 | nirede, nirä, nireden | ne yerde, ne yerge, ne yerden |
 | haçan | ne vaqıt |
 | näme üçin | ne üçün |
@@ -1964,7 +1965,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | kelgan, kelibdi | kelgen |
 | oʻqituvchiman, oʻqituvchisan, oʻqituvchimiz | muallimmen, muallimsen, muallimmiz |
 | emasman | degilmen (emes) |
-| bor, yoʻq | bar, yoq |
+| bor, yoʻq | bar (var), yoq |
 | keldingmi? | keldiñ mi? |
 | uyning, uyni, uyga, uyda, uydan | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | kelganda | kelgende |
@@ -1984,7 +1985,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | lekin, ammo, biroq | amma |
 | chunki | sebebi (çünki) |
 | hozir | endi |
-| koʻp, juda | köp (çoq), bek |
+| koʻp, juda | köp (çoq), çoq (bek) |
 | qayerda, qayerga, qayerdan, qayda | ne yerde, ne yerge, ne yerden |
 | qachon | ne vaqıt |
 | nega, nima uchun | ne üçün |
@@ -2065,7 +2066,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | kelgen, kéliptu | kelgen |
 | oqutquchimen, oqutquchisen, oqutquchimiz | muallimmen, muallimsen, muallimmiz |
 | emesmen | degilmen (emes) |
-| bar, yoq | bar, yoq |
+| bar, yoq | bar (var), yoq |
 | keldingmu? | keldiñ mi? |
 | öyning, öyni, öyge, öyde, öydin | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | kelgende | kelgende |
@@ -2084,7 +2085,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | chünki | sebebi (çünki) |
 | hazir | endi |
 | köp, jiq | köp (çoq) |
-| bek, nahayiti | bek |
+| bek, nahayiti | çoq (bek) |
 | nede, qeyerde | ne yerde |
 | qachan | ne vaqıt |
 | némishqa, néme üchün | ne üçün |
@@ -2173,7 +2174,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | келетін еді | keler edi |
 | мұғаліммін, мұғалімсің, мұғалімбіз | muallimmen, muallimsen, muallimmiz |
 | емеспін | degilmen (emes) |
-| бар, жоқ | bar, yoq |
+| бар, жоқ | bar (var), yoq |
 | келдің бе? | keldiñ mi? |
 | үйдің, үйді, үйге, үйде, үйден | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | келгенде | kelgende |
@@ -2193,7 +2194,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | бірақ, алайда | amma |
 | өйткені, себебі | sebebi |
 | қазір | endi |
-| көп, өте | köp (çoq), bek |
+| көп, өте | köp (çoq), çoq (bek) |
 | қайда, қайдан | ne yerde или ne yerge, ne yerden |
 | қашан | ne vaqıt |
 | неге, не үшін | ne üçün |
@@ -2283,7 +2284,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | келчү | keler edi |
 | мугалиммин, мугалимсиң, мугалимбиз | muallimmen, muallimsen, muallimmiz |
 | эмесмин | degilmen (emes) |
-| бар, жок | bar, yoq |
+| бар, жок | bar (var), yoq |
 | келдиңби? | keldiñ mi? |
 | үйдүн, үйдү, үйгө, үйдө, үйдөн | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | келгенде | kelgende |
@@ -2302,7 +2303,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | бирок | amma |
 | анткени, себеби | sebebi |
 | азыр | endi |
-| көп, абдан, өтө | köp (çoq), bek |
+| көп, абдан, өтө | köp (çoq), çoq (bek) |
 | кайда, каерде | ne yerde |
 | качан | ne vaqıt |
 | эмне үчүн, эмнеге | ne üçün |
@@ -2393,7 +2394,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | килгән | kelgen |
 | мин укытучы, укытучымын | men muallimmen |
 | түгел | degil (emes) |
-| бар, юк | bar, yoq |
+| бар, юк | bar (var), yoq |
 | килдеңме? | keldiñ mi? |
 | өйнең, өйне, өйгә, өйдә, өйдән | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | килгәндә | kelgende |
@@ -2411,7 +2412,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | ләкин, әмма | amma |
 | чөнки | sebebi (çünki) |
 | хәзер | endi |
-| күп, бик | köp (çoq), bek |
+| күп, бик | köp (çoq), çoq (bek) |
 | кайда, кая, каян | ne yerde, ne yerge, ne yerden |
 | кайчан | ne vaqıt |
 | ни өчен, нигә | ne üçün |
@@ -2492,7 +2493,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | килгән | kelgen |
 | уҡытыусымын, уҡытыусыһың, уҡытыусыбыҙ | muallimmen, muallimsen, muallimmiz |
 | түгел | degil (emes) |
-| бар, юҡ | bar, yoq |
+| бар, юҡ | bar (var), yoq |
 | өйҙөң, өйҙө, өйгә, өйҙә, өйҙән | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | килгәндә | kelgende |
 | килгәс, килгәндән һуң | kelgenden soñ |
@@ -2508,7 +2509,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | ләкин, әммә | amma |
 | сөнки | sebebi (çünki) |
 | хәҙер | endi |
-| күп, бик | köp (çoq), bek |
+| күп, бик | köp (çoq), çoq (bek) |
 | ҡайҙа, ҡайҙан | ne yerde или ne yerge, ne yerden |
 | ҡасан | ne vaqıt |
 | ни өсөн, ниңә | ne üçün |

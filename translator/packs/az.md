@@ -328,7 +328,7 @@ bu «этот», şu «вот этот», o «тот». öz «сам, свой»
 
 ### Служебные слова
 
-ve «и». hem «тоже». da, de «тоже» (после слова). ya «или». amma «но». sebebi «потому что». eger «если». ile «с». birge «вместе». üçün «для». kibi «как». haqqında «о». qadar «до». soñ «после». evvel «до, раньше». endi «сейчас». bek «очень». köp (çoq) «много». az «мало». tek «только». bütün «все». her «каждый». hiç «ни». eñ «самый». he «да». yoq «нет».
+bar (var) «есть, имеется». çoq (bek) «очень». tağı (daha) «ещё». Отвлечённое «наличие, существование» не переводи через bar bolğanı, азербайджанец этого не понял. Перестрой фразу. «Если у нас есть общий язык» это Ortaq tilimiz bolsa. ve «и». hem «тоже». da, de «тоже» (после слова). ya «или». amma «но». sebebi «потому что». eger «если». ile «с». birge «вместе». üçün «для». kibi «как». haqqında «о». qadar «до». soñ «после». evvel «до, раньше». endi «сейчас». bek «очень». köp (çoq) «много». az «мало». tek «только». bütün «все». her «каждый». hiç «ни». eñ «самый». he «да». yoq «нет».
 
 Сравнение. Bu üy (ev) o üyden büyük. eñ büyük.
 
@@ -642,6 +642,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 если = eger
 если бы, жаль что не = eger ... -sa edi. Eger bu yerde bolsañ edi «Вот бы ты был здесь»
 есть = ye- (aşa-)
+есть, имеется = bar (var)
 ещё, более = tağı (daha)
 жалоба = şikayet
 ждать = küt- (bekle-)
@@ -1015,7 +1016,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 официальный = resmi
 охотиться = avla-
 очарование, привлекательность = cazibe (güzellik)
-очень = bek
+очень = çoq (bek)
 ошибка = hata
 падать = tüş-
 палец = barmaq
@@ -1736,7 +1737,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 
 ### Азербайджанский
 
-Сначала проверь. Əri, arvadı, anası это «её муж, его жена, его мать», окончание принадлежности обязательно: eri (qocası), hatunı, anası. Məyus это ümitsiz.
+Сначала проверь. По отзыву живого азербайджанца bar, bek и tağı без запасного слова не узнаются. Пиши bar (var), çoq (bek), tağı (daha). Əri, arvadı, anası это «её муж, его жена, его мать», окончание принадлежности обязательно: eri (qocası), hatunı, anası. Məyus это ümitsiz.
 
 - hava gəmisi это воздушное судно, uçaq (samolyot), а не корабль. cərimə это ceza.
 - baba это ДЕД. Babam gəldi «пришёл мой дед» это Büyük atam (dedem) keldi, а не Atam keldi. Отец это ata.
@@ -1774,7 +1775,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | gəlib, gəlmişdir | kelgen |
 | müəlliməm, müəllimsən, müəllimik | muallimmen, muallimsen, muallimmiz |
 | deyiləm | degilmen (emes) |
-| var, yox | bar, yoq |
+| var, yox | bar (var), yoq |
 | evin, evi, evə, evdə, evdən | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | gələndə | kelgende |
 | gəldikdən sonra | kelgenden soñ |
@@ -1790,7 +1791,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | amma, lakin | amma |
 | çünki | sebebi (çünki) |
 | indi | endi |
-| çox (много), çox (очень) | köp (çoq), bek |
+| çox (много), çox (очень) | köp (çoq), çoq (bek) |
 | harada, haraya, haradan | ne yerde, ne yerge, ne yerden |
 | nə vaxt, haçan | ne vaqıt |
 | niyə, nə üçün | ne üçün |

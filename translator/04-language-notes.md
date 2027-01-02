@@ -48,7 +48,7 @@
 | gelmiş (говорят) | keldi emiş |
 | öğretmenim, öğretmensin, öğretmeniz | muallimmen, muallimsen, muallimmiz |
 | değilim | degilmen (emes) |
-| var, yok | bar, yoq |
+| var, yok | bar (var), yoq |
 | evin, evi (вин.), eve, evde, evden | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | evime, evine | üyüme, üyüne |
 | gelince, geldiğinde | kelgende |
@@ -67,7 +67,7 @@
 | çünkü | sebebi (çünki) |
 | şimdi, şu an | endi |
 | çok (много) | köp (çoq) |
-| çok (очень) | bek |
+| çok (очень) | çoq (bek) |
 | nerede, nereye, nereden | ne yerde, ne yerge, ne yerden |
 | ne zaman | ne vaqıt |
 | neden, niçin, niye | ne üçün |
@@ -115,7 +115,7 @@
 
 ## Азербайджанский
 
-Сначала проверь. Əri, arvadı, anası это «её муж, его жена, его мать», окончание принадлежности обязательно: eri (qocası), hatunı, anası. Məyus это ümitsiz.
+Сначала проверь. По отзыву живого азербайджанца bar, bek и tağı без запасного слова не узнаются. Пиши bar (var), çoq (bek), tağı (daha). Əri, arvadı, anası это «её муж, его жена, его мать», окончание принадлежности обязательно: eri (qocası), hatunı, anası. Məyus это ümitsiz.
 
 - hava gəmisi это воздушное судно, uçaq (samolyot), а не корабль. cərimə это ceza.
 - baba это ДЕД. Babam gəldi «пришёл мой дед» это Büyük atam (dedem) keldi, а не Atam keldi. Отец это ata.
@@ -153,7 +153,7 @@
 | gəlib, gəlmişdir | kelgen |
 | müəlliməm, müəllimsən, müəllimik | muallimmen, muallimsen, muallimmiz |
 | deyiləm | degilmen (emes) |
-| var, yox | bar, yoq |
+| var, yox | bar (var), yoq |
 | evin, evi, evə, evdə, evdən | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | gələndə | kelgende |
 | gəldikdən sonra | kelgenden soñ |
@@ -169,7 +169,7 @@
 | amma, lakin | amma |
 | çünki | sebebi (çünki) |
 | indi | endi |
-| çox (много), çox (очень) | köp (çoq), bek |
+| çox (много), çox (очень) | köp (çoq), çoq (bek) |
 | harada, haraya, haradan | ne yerde, ne yerge, ne yerden |
 | nə vaxt, haçan | ne vaqıt |
 | niyə, nə üçün | ne üçün |
@@ -253,7 +253,7 @@
 | gelipdir, gelen | kelgen |
 | men mugallym | men muallimmen |
 | däl | degil (emes) |
-| bar, ýok | bar, yoq |
+| bar, ýok | bar (var), yoq |
 | öýüň, öýi, öýe, öýde, öýden | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | gelende | kelgende |
 | gelenden soň | kelgenden soñ |
@@ -271,7 +271,7 @@
 | emma, ýöne | amma |
 | sebäbi, çünki | sebebi |
 | häzir | endi |
-| köp, örän | köp (çoq), bek |
+| köp, örän | köp (çoq), çoq (bek) |
 | nirede, nirä, nireden | ne yerde, ne yerge, ne yerden |
 | haçan | ne vaqıt |
 | näme üçin | ne üçün |
@@ -355,7 +355,7 @@
 | kelgan, kelibdi | kelgen |
 | oʻqituvchiman, oʻqituvchisan, oʻqituvchimiz | muallimmen, muallimsen, muallimmiz |
 | emasman | degilmen (emes) |
-| bor, yoʻq | bar, yoq |
+| bor, yoʻq | bar (var), yoq |
 | keldingmi? | keldiñ mi? |
 | uyning, uyni, uyga, uyda, uydan | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | kelganda | kelgende |
@@ -375,7 +375,7 @@
 | lekin, ammo, biroq | amma |
 | chunki | sebebi (çünki) |
 | hozir | endi |
-| koʻp, juda | köp (çoq), bek |
+| koʻp, juda | köp (çoq), çoq (bek) |
 | qayerda, qayerga, qayerdan, qayda | ne yerde, ne yerge, ne yerden |
 | qachon | ne vaqıt |
 | nega, nima uchun | ne üçün |
@@ -456,7 +456,7 @@
 | kelgen, kéliptu | kelgen |
 | oqutquchimen, oqutquchisen, oqutquchimiz | muallimmen, muallimsen, muallimmiz |
 | emesmen | degilmen (emes) |
-| bar, yoq | bar, yoq |
+| bar, yoq | bar (var), yoq |
 | keldingmu? | keldiñ mi? |
 | öyning, öyni, öyge, öyde, öydin | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | kelgende | kelgende |
@@ -475,7 +475,7 @@
 | chünki | sebebi (çünki) |
 | hazir | endi |
 | köp, jiq | köp (çoq) |
-| bek, nahayiti | bek |
+| bek, nahayiti | çoq (bek) |
 | nede, qeyerde | ne yerde |
 | qachan | ne vaqıt |
 | némishqa, néme üchün | ne üçün |
@@ -564,7 +564,7 @@
 | келетін еді | keler edi |
 | мұғаліммін, мұғалімсің, мұғалімбіз | muallimmen, muallimsen, muallimmiz |
 | емеспін | degilmen (emes) |
-| бар, жоқ | bar, yoq |
+| бар, жоқ | bar (var), yoq |
 | келдің бе? | keldiñ mi? |
 | үйдің, үйді, үйге, үйде, үйден | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | келгенде | kelgende |
@@ -584,7 +584,7 @@
 | бірақ, алайда | amma |
 | өйткені, себебі | sebebi |
 | қазір | endi |
-| көп, өте | köp (çoq), bek |
+| көп, өте | köp (çoq), çoq (bek) |
 | қайда, қайдан | ne yerde или ne yerge, ne yerden |
 | қашан | ne vaqıt |
 | неге, не үшін | ne üçün |
@@ -674,7 +674,7 @@
 | келчү | keler edi |
 | мугалиммин, мугалимсиң, мугалимбиз | muallimmen, muallimsen, muallimmiz |
 | эмесмин | degilmen (emes) |
-| бар, жок | bar, yoq |
+| бар, жок | bar (var), yoq |
 | келдиңби? | keldiñ mi? |
 | үйдүн, үйдү, үйгө, үйдө, үйдөн | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | келгенде | kelgende |
@@ -693,7 +693,7 @@
 | бирок | amma |
 | анткени, себеби | sebebi |
 | азыр | endi |
-| көп, абдан, өтө | köp (çoq), bek |
+| көп, абдан, өтө | köp (çoq), çoq (bek) |
 | кайда, каерде | ne yerde |
 | качан | ne vaqıt |
 | эмне үчүн, эмнеге | ne üçün |
@@ -784,7 +784,7 @@
 | килгән | kelgen |
 | мин укытучы, укытучымын | men muallimmen |
 | түгел | degil (emes) |
-| бар, юк | bar, yoq |
+| бар, юк | bar (var), yoq |
 | килдеңме? | keldiñ mi? |
 | өйнең, өйне, өйгә, өйдә, өйдән | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | килгәндә | kelgende |
@@ -802,7 +802,7 @@
 | ләкин, әмма | amma |
 | чөнки | sebebi (çünki) |
 | хәзер | endi |
-| күп, бик | köp (çoq), bek |
+| күп, бик | köp (çoq), çoq (bek) |
 | кайда, кая, каян | ne yerde, ne yerge, ne yerden |
 | кайчан | ne vaqıt |
 | ни өчен, нигә | ne üçün |
@@ -883,7 +883,7 @@
 | килгән | kelgen |
 | уҡытыусымын, уҡытыусыһың, уҡытыусыбыҙ | muallimmen, muallimsen, muallimmiz |
 | түгел | degil (emes) |
-| бар, юҡ | bar, yoq |
+| бар, юҡ | bar (var), yoq |
 | өйҙөң, өйҙө, өйгә, өйҙә, өйҙән | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | килгәндә | kelgende |
 | килгәс, килгәндән һуң | kelgenden soñ |
@@ -899,7 +899,7 @@
 | ләкин, әммә | amma |
 | сөнки | sebebi (çünki) |
 | хәҙер | endi |
-| күп, бик | köp (çoq), bek |
+| күп, бик | köp (çoq), çoq (bek) |
 | ҡайҙа, ҡайҙан | ne yerde или ne yerge, ne yerden |
 | ҡасан | ne vaqıt |
 | ни өсөн, ниңә | ne üçün |
@@ -936,7 +936,7 @@
 | kelgen | kelgen |
 | ocam, ocasıñ, ocamız | muallimmen, muallimsen, muallimmiz |
 | degilim | degilmen (emes) |
-| bar, yoq | bar, yoq |
+| bar, yoq | bar (var), yoq |
 | evniñ, evni, evge, evde, evden | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
 | kelgende, kelgen soñ, kelgence | kelgende, kelgenden soñ, kelgenge qadar |
 | kele bilem | kele bilermen |
@@ -947,7 +947,7 @@
 | lâkin, amma | amma |
 | çünki | sebebi (çünki) |
 | şimdi | endi |
-| çoq, pek | köp (çoq), bek |
+| çoq, pek | köp (çoq), çoq (bek) |
 | qayda, nerede | ne yerde |
 | ne vaqıt, qaçan | ne vaqıt |
 | ne içün | ne üçün |
@@ -1006,7 +1006,7 @@
 | гелген | kelgen |
 | муаллимен, муаллимсен, муаллимбиз | muallimmen, muallimsen, muallimmiz |
 | тюгюл | degil (emes) |
-| бар, ёкъ | bar, yoq |
+| бар, ёкъ | bar (var), yoq |
 | уьйню (род. и вин.), уьйге, уьйде, уьйден | üynüñ или üynü по роли в фразе, üyge, üyde, üyden, каждый раз с (ev…) |
 | гелгенде, гелген сонг, гелгинче | kelgende, kelgenden soñ, kelgenge qadar |
 | гелип боламан | kele bilermen |
@@ -1019,7 +1019,7 @@
 | амма | amma |
 | неге тюгюл, чюнки | sebebi |
 | гьали | endi |
-| кёп, бек | köp (çoq), bek |
+| кёп, бек | köp (çoq), çoq (bek) |
 | къайда | ne yerde |
 | къачан | ne vaqıt |
 | неге, не учун | ne üçün |

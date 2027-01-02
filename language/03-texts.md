@@ -19,7 +19,7 @@
 
 ## 2. Гость
 
-Aqşam bizniñ üyümüze (evimize) bir qonaq keldi. O uzaq (yıraq) yoldan kelgen edi ve bek aç edi. Atam oña «Hayırlı aqşam, üyge (evge) kiriñiz» deyip aytdı. Anam çay ve nan (ekmek) keltirdi. Qonaq çay içdi ve bizge öz şehiri haqqında söyledi. Onıñ şehiri deñizniñ yanında, o yerde qış bek soğuq bolmaz. Biz onı tañğa qadar eşitdik. Erteñ (yarın) o ketecek, amma biz onı unutmayacaqmiz.
+Aqşam bizniñ üyümüze (evimize) bir qonaq keldi. O uzaq (yıraq) yoldan kelgen edi ve çoq (bek) aç edi. Atam oña «Hayırlı aqşam, üyge (evge) kiriñiz» deyip aytdı. Anam çay ve nan (ekmek) keltirdi. Qonaq çay içdi ve bizge öz şehiri haqqında söyledi. Onıñ şehiri deñizniñ yanında, o yerde qış çoq soğuq bolmaz. Biz onı tañğa qadar eşitdik. Erteñ (yarın) o ketecek, amma biz onı unutmayacaqmiz.
 
 Перевод. Вечером к нам в дом пришёл гость. Он пришёл издалека и был очень голоден. Отец сказал ему: «Добрый вечер, входите в дом». Мать принесла чай и хлеб. Гость выпил чаю и рассказал нам о своём городе. Его город у моря, зима там не очень холодная. Мы слушали его до рассвета. Завтра он уйдёт, но мы его не забудем.
 
@@ -38,7 +38,7 @@ Aqşam bizniñ üyümüze (evimize) bir qonaq keldi. O uzaq (yıraq) yoldan kelg
 | uzaq | uzak | uzaq | uzoq | alıs, uzaq | yıraq, ozaq |
 | yoldan | yoldan | yoldan | yo‘ldan | joldan | yuldan |
 | kelgen edi | gelmişti | gəlmişdi | kelgan edi | kelgen edi | kilgän ide |
-| bek | pek, çok | çox | juda | öte, bek | bik |
+| çoq (bek) | pek, çok | çox | juda | öte, bek | bik |
 | aç | aç | ac | och | aş | aç |
 | atam | babam, atam | atam | otam | äkem, atam | ätiem, atam |
 | oña | ona | ona | unga | oğan | aña |
