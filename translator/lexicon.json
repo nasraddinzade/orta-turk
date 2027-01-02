@@ -2,7 +2,7 @@
  "meta": {
   "language": "Orta Türk",
   "version": "0.2",
-  "count": 773,
+  "count": 790,
   "pair_rule": {
    "always": "запасное слово в скобках каждый раз",
    "first": "запасное слово в скобках при первом появлении в тексте"
@@ -6964,6 +6964,159 @@
    "spare": "canlı",
    "pair": "first",
    "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "влияние",
+   "meaning_en": "",
+   "word": "tesir",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее арабское"
+  },
+  {
+   "meaning_ru": "способ, метод",
+   "meaning_en": "",
+   "word": "usul",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "общее арабское"
+  },
+  {
+   "meaning_ru": "соревнование",
+   "meaning_en": "",
+   "word": "yarış",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "yarış, жарыс, ярыш"
+  },
+  {
+   "meaning_ru": "яд",
+   "meaning_en": "",
+   "word": "zeher",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "zehir, zəhər, zahar. отравленный zeherlengen"
+  },
+  {
+   "meaning_ru": "жеребьёвка, розыгрыш",
+   "meaning_en": "",
+   "word": "qura",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "qura atılacaq «будет жеребьёвка»"
+  },
+  {
+   "meaning_ru": "концерт",
+   "meaning_en": "",
+   "word": "konsert",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "разведка",
+   "meaning_en": "",
+   "word": "istihbarat",
+   "spare": "razvedka",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "обвиняемый, подсудимый",
+   "meaning_en": "",
+   "word": "ayıplanğan",
+   "spare": "",
+   "pair": "",
+   "section": "общество",
+   "note": "[сост]"
+  },
+  {
+   "meaning_ru": "соревноваться",
+   "meaning_en": "",
+   "word": "yarış-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "участвовать",
+   "meaning_en": "",
+   "word": "qatnaş-",
+   "spare": "qatıl-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "лечиться",
+   "meaning_en": "",
+   "word": "davalan-",
+   "spare": "tedavi bol-",
+   "pair": "first",
+   "section": "глаголы",
+   "note": "[лов] само слово dava не использовать"
+  },
+  {
+   "meaning_ru": "поддельный, фальшивый",
+   "meaning_en": "",
+   "word": "yalğan",
+   "spare": "sahte",
+   "pair": "first",
+   "section": "признаки",
+   "note": ""
+  },
+  {
+   "meaning_ru": "больше чем, свыше",
+   "meaning_en": "",
+   "word": "-dan artıq",
+   "spare": "",
+   "pair": "",
+   "section": "признаки",
+   "note": "yüz dollardan artıq"
+  },
+  {
+   "meaning_ru": "обычно",
+   "meaning_en": "",
+   "word": "adette",
+   "spare": "",
+   "pair": "",
+   "section": "время",
+   "note": "odatda, әдетте, гадәттә, âdeten"
+  },
+  {
+   "meaning_ru": "бумага",
+   "meaning_en": "",
+   "word": "qağıt",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": "kâğıt, qogʻoz, қағаз"
+  },
+  {
+   "meaning_ru": "лаять",
+   "meaning_en": "",
+   "word": "ür-",
+   "spare": "",
+   "pair": "",
+   "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "мёрзнуть (о человеке)",
+   "meaning_en": "",
+   "word": "üşü-",
+   "spare": "toñ-",
+   "pair": "first",
+   "section": "глаголы",
    "note": ""
   }
  ]

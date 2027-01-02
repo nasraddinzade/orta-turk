@@ -315,6 +315,7 @@
 
 Сначала проверь.
 
+- -adi, -ydi это НАСТОЯЩЕЕ. ishlaydi «работает» это işlemekde, а не işledi. Прошедшее это ishladi, oʻqidi.
 - При переводе на узбекский kece (tün) это tun «ночь», а не kecha. kecha это «вчера», dün (keçe).
 - shuning uchun это «поэтому», onıñ üçün. chunki это «потому что», sebebi (çünki). Не перепутай причину и следствие.
 - kecha это «вчера», dün (keçe). «Ночь» это tun, kece (tün).

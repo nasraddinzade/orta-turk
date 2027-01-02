@@ -67,7 +67,7 @@ FORBIDDEN += [
     (r"^\w{2,}[ıiuü][mñ][ıiuü]z[ıiuü]$", "-ımıznı, -ıñıznı", "«наш, ваш» в винительном с -nı"),
     (r"^(bile|kele|kete|ala|bara|qala|oquy|yaza|işley|söyley|yaşay)(sen|men|miz|siz)$", "-ersen, -armen", "bilesen вместо bilersen, пропущено -r"),
     (r"^(bizim|sizim)$", "bizniñ, sizniñ", "огузская форма"),
-    (r"^dava\w*$", "derman (darı)", "турок читает «судебный иск»"),
+    (r"^dava(nı|nıñ|ğa|da|dan|sı|lar\w*)?$", "derman (darı)", "турок читает «судебный иск»"),
     (r"^\w*[tkpqçş]t[ıiuü](m|ñ|q|k|lar|ler|ñız|ñiz)?$", "-dı", "первый согласный окончания не меняется, ketdi"),
 ]
 FORBIDDEN = [(re.compile(p), fix, why) for p, fix, why in FORBIDDEN]
@@ -293,6 +293,7 @@ SELF_TEST = [
     ("Adresiñi yaz.", 1),
     ("Adresiñni yaz.", 0),
     ("O dava keltirdi.", 1),
+    ("Davam et, davalan.", 0),
     ("Bizim avul (köy)da mektep bar.", 2),
     ("O ketti.", 1),
     ("Sen yaza bilesen mi?", 1),

@@ -58,6 +58,8 @@ def lexicon_lines(lex):
             s += f" ({e['spare']})"
         if e["pair"] == "always":
             s += " ВСЕГДА ПАРОЙ"
+        if re.fullmatch(r"\d+", e["meaning_ru"]):
+            continue  # числа есть в шпаргалке
         n = e["note"]
         if e["section"] != "базовый" and ("НЕ " in n or "«" in n) and "[лов]" not in n.replace("[лов] НЕ", "") and len(n) < 130:
             s += f". {n.replace('[сост] ', '').replace('[лов] ', '')}"
@@ -77,6 +79,12 @@ def sections(text):
     """Вступление и разделы второго уровня."""
     parts = re.split(r"^## ", text, flags=re.M)
     return parts[0].strip(), {p.split("\n", 1)[0].strip(): "## " + p.strip() for p in parts[1:]}
+
+
+def short_building():
+    """Для общего файла: без таблицы весов и разборов, они есть в файлах по языкам."""
+    t = read("02-word-building.md").split("## Три разбора")[0].strip()
+    return re.sub(r"## Веса языков\n.*?(?=^## )", "", t, flags=re.S | re.M)
 
 
 def assemble(title, lead, chunks, lex):
@@ -102,8 +110,9 @@ def main():
     full = assemble(f"Orta Türk {VERSION}. Пакет переводчика, все языки",
                     "Собран скриптом `tools/build_translator_pack.py`, руками не править. "
                     "Если язык перевода известен заранее, лучше взять короткий файл `packs/<код языка>.md`.",
-                    [read("00-instructions.md"), read("01-cheatsheet.md"), lexicon, read("02-word-building.md").split("## Три разбора")[0].strip(),
-                     read("04-language-notes.md"), read("06-small-languages.md")], lex)
+                    [read("00-instructions.md"), read("01-cheatsheet.md"), lexicon, short_building(),
+                     re.sub(r"^Как \w+ прочтёт Orta Türk неверно.*?(?=^---|^## |\Z)", "", read("04-language-notes.md"), flags=re.S | re.M),
+                     read("06-small-languages.md")], lex)
     (TR / "PACK.md").write_text(full, encoding="utf8")
     sizes = {"PACK": len(full)}
 
