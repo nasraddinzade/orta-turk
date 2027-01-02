@@ -13,6 +13,9 @@
 - [Образцы перевода](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/translator/05-examples.md)
 - [Словарь JSON](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/translator/lexicon.json)
 
+- [Образцы для малых языков](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/translator/06-small-languages.md)
+- Пакет для одного языка: https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/translator/packs/kk.md (коды tr, az, tk, uz, ug, kk, ky, tt, ba, crh, kum, gag, kaa, nog, krc)
+
 ## Язык
 
 - [Алфавит и звуки](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/language/01-alphabet-and-sounds.md)

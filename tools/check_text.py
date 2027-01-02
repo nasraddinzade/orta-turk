@@ -30,7 +30,7 @@ ALWAYS = [
     (re.compile(r"^kece"), "tün", "kece (tün)"),
     (re.compile(r"^dün(ki|den|ge)?$"), "keçe", "dün (keçe)"),
     (re.compile(r"^erteñ"), "yarın", "erteñ (yarın)"),
-    (re.compile(r"^qapa(?!q)"), "yap", "qapa- (yap-)"),
+    (re.compile(r"^qapa(?!q|l)"), "yap", "qapa- (yap-)"),
     (re.compile(r"^rahmet"), "teşekkür", "rahmet (teşekkür)"),
 ]
 
@@ -62,7 +62,15 @@ FORBIDDEN = [
     (r"^(kil\w*|min|sin|biş|ike|tel|bul\w+)$", "kel-, men, sen, beş, iki, til, bol-", "татарский облик"),
     (r"^(bola|ota|ona|yomon|bosh|tosh|non|kitob)$", "bala, ata, ana, yaman, baş, taş, nan, kitap", "узбекский облик"),
 ]
+FORBIDDEN += [
+    (r"^\w{2,}[ıiuü]ñ[ıiuü]$", "-ıñnı", "«твой» в винительном это kitabıñnı, формы kitabıñı нет"),
+    (r"^\w{2,}[ıiuü][mñ][ıiuü]z[ıiuü]$", "-ımıznı, -ıñıznı", "«наш, ваш» в винительном с -nı"),
+    (r"^(bizim|sizim)$", "bizniñ, sizniñ", "огузская форма"),
+    (r"^dava\w*$", "derman (darı)", "турок читает «судебный иск»"),
+    (r"^\w*[tkpqçş]t[ıiuü](m|ñ|q|k|lar|ler|ñız|ñiz)?$", "-dı", "первый согласный окончания не меняется, ketdi"),
+]
 FORBIDDEN = [(re.compile(p), fix, why) for p, fix, why in FORBIDDEN]
+FORBIDDEN_OK = {"alt", "astı", "üstü", "artı", "altı"}
 
 # предупреждения: может быть верно, но чаще ошибка
 WARN = [
@@ -145,6 +153,29 @@ def known(tok, stems):
     return False
 
 
+INVARIANT = ("men", "sen", "miz", "siz")
+
+
+def harmony_break(tok, stems):
+    """Окончание не того ряда: bolmez, bolseñ, oynamaqdaler. Возвращает плохое окончание или None."""
+    for n in range(len(tok) - 1, 1, -1):
+        pre, rest = tok[:n], tok[n:]
+        cands = [pre] + [pre[:-1] + h for h, soft in SOFT.items() if soft == pre[-1]]
+        if not any(c in stems for c in cands) or not _suffix_chain(rest):
+            continue
+        for inv in INVARIANT:
+            if rest.endswith(inv) and len(rest) >= len(inv) and not (inv == "siz" and rest == "siz"):
+                rest = rest[:-len(inv)]
+                break
+        vs = [c for c in pre if c in BACK | FRONT]
+        if not vs or not rest:
+            return None
+        row = BACK if vs[-1] in BACK else FRONT
+        bad = [c for c in rest if c in BACK | FRONT and c not in row]
+        return tok[n:] if bad else None
+    return None
+
+
 def verb_stems():
     path = ROOT / "translator" / "lexicon.json"
     out = set()
@@ -174,11 +205,17 @@ def tokens(text):
     return out
 
 
+TORN = re.compile(r"\([^()]*\)[a-zçğışöüñ]+", re.I)
+
+
 def check(text, stems=None):
     stems = load_stems() if stems is None else stems
     verbs = verb_stems()
     errors, warns, unknown = [], [], []
     toks = tokens(text)
+    for ln, line in enumerate(text.splitlines(), 1):
+        for m in TORN.finditer(line):
+            errors.append((ln, m.group(0), "окончание оторвано скобкой. Писать avulda (köyde)"))
     for i, t in enumerate(toks):
         tok, ln = t["tok"], t["line"]
         bad = sorted(set(tok) - ALPHABET - {"-"})
@@ -188,7 +225,7 @@ def check(text, stems=None):
         if t["paren"]:
             continue
         for rx, fix, why in FORBIDDEN:
-            if rx.match(tok):
+            if rx.match(tok) and tok not in FORBIDDEN_OK:
                 errors.append((ln, t["raw"], f"писать {fix}. Причина: {why}"))
                 break
         else:
@@ -209,6 +246,9 @@ def check(text, stems=None):
                 warns.append((ln, t["raw"], "k в слове с задними гласными. В тюркском корне здесь q"))
             if re.search(r"[eiöü][^aeıioöuü]*ı", tok):
                 warns.append((ln, t["raw"], "ı после переднего гласного. По гармонии здесь i или ü"))
+            hb = harmony_break(tok, stems) if tok not in FUNCTION and tok not in stems else None
+            if hb and not t["cap"]:
+                warns.append((ln, t["raw"], f"окончание -{hb} не по гармонии с последним гласным основы"))
             if "q" in tok and v and v <= FRONT:
                 warns.append((ln, t["raw"], "q в слове с передними гласными. В тюркском корне здесь k"))
             if not t["cap"] and not known(tok, stems):
@@ -241,8 +281,17 @@ SELF_TEST = [
     ("Ben geldim.", 2),
     ("Dün (keçe) kece (tün) yağmur yağdı.", 0),
     ("Dünya büyük.", 0),
+    ("Adresiñi yaz.", 1),
+    ("Adresiñni yaz.", 0),
+    ("O dava keltirdi.", 1),
+    ("Bizim avul (köy)da mektep bar.", 2),
+    ("O ketti.", 1),
+    ("Altı at keldi.", 0),
+    ("Yapıq qapalı qapı.", 0),
 ]
-SELF_TEST_UNKNOWN = ("Anam hastahanada işlemekde, prezident kitaphanağa keldi.", ["hastahanada", "prezident"])
+SELF_TEST_WARN = [("Bu yerde çekmek bolmez.", 1), ("Balalar oynamaqdaler.", 1), ("Eger bolseñ, kel.", 1),
+                  ("Balalar oynamaqdalar, biz baqacaqmiz, olar keterler, sen hastasen.", 0)]
+SELF_TEST_UNKNOWN = ("Anam fabrikada işlemekde, prezident kitaphanağa keldi.", ["fabrikada"])
 
 
 def self_test():
@@ -253,12 +302,16 @@ def self_test():
         ok = got == want
         bad += not ok
         print(("верно " if ok else "НЕ ТАК") + f"  ошибок {got}, ожидалось {want}: {text}")
+    for text, want in SELF_TEST_WARN:
+        got = len(check(text, stems)[1])
+        bad += got != want
+        print(("верно " if got == want else "НЕ ТАК") + f"  предупреждений {got}, ожидалось {want}: {text}")
     text, want = SELF_TEST_UNKNOWN
     got = check(text, stems)[2]
     ok = got == want
     bad += not ok
     print(("верно " if ok else "НЕ ТАК") + f"  слова вне словаря {got}, ожидалось {want}")
-    print(f"самопроверка: {len(SELF_TEST) + 1 - bad} из {len(SELF_TEST) + 1}")
+    print(f"самопроверка: {len(SELF_TEST) + len(SELF_TEST_WARN) + 1 - bad} из {len(SELF_TEST) + len(SELF_TEST_WARN) + 1}")
     return bad
 
 
