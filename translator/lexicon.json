@@ -2,7 +2,7 @@
  "meta": {
   "language": "Orta Türk",
   "version": "0.2",
-  "count": 790,
+  "count": 1048,
   "pair_rule": {
    "always": "запасное слово в скобках каждый раз",
    "first": "запасное слово в скобках при первом появлении в тексте"
@@ -7117,6 +7117,2328 @@
    "spare": "toñ-",
    "pair": "first",
    "section": "глаголы",
+   "note": ""
+  },
+  {
+   "meaning_ru": "заявлять, утверждать, отмечать, подчёркивать",
+   "meaning_en": "",
+   "word": "söyle-",
+   "spare": "ayt-",
+   "pair": "first",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сказать, рассказать, добавить (в речи)",
+   "meaning_en": "",
+   "word": "ayt-",
+   "spare": "söyle-",
+   "pair": "first",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "выступать (с речью)",
+   "meaning_en": "",
+   "word": "söz söyle-",
+   "spare": "çıqış et-",
+   "pair": "first",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "называть, назвать",
+   "meaning_en": "",
+   "word": "adlandır-",
+   "spare": "ata-",
+   "pair": "first",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "предупредить",
+   "meaning_en": "",
+   "word": "habardar et-",
+   "spare": "",
+   "pair": "",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "публиковать, опубликовать",
+   "meaning_en": "",
+   "word": "neşr et-",
+   "spare": "yayınla-",
+   "pair": "first",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "предлагать, предложить",
+   "meaning_en": "",
+   "word": "teklif et-",
+   "spare": "",
+   "pair": "",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "предложение",
+   "meaning_en": "",
+   "word": "teklif",
+   "spare": "",
+   "pair": "",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "обвинять, обвинить",
+   "meaning_en": "",
+   "word": "ayıpla-",
+   "spare": "",
+   "pair": "",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "критиковать, критика",
+   "meaning_en": "",
+   "word": "tenqit et-",
+   "spare": "",
+   "pair": "",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "требовать",
+   "meaning_en": "",
+   "word": "talep et-",
+   "spare": "",
+   "pair": "",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "требование",
+   "meaning_en": "",
+   "word": "talep",
+   "spare": "",
+   "pair": "",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "заявление, сообщение",
+   "meaning_en": "",
+   "word": "bildiriş",
+   "spare": "",
+   "pair": "",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "жалоба",
+   "meaning_en": "",
+   "word": "şikayet",
+   "spare": "",
+   "pair": "",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "мнение",
+   "meaning_en": "",
+   "word": "fikir",
+   "spare": "",
+   "pair": "",
+   "section": "речь",
+   "note": ""
+  },
+  {
+   "meaning_ru": "являться, становиться, стать",
+   "meaning_en": "",
+   "word": "bol-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "получать, получить, взять",
+   "meaning_en": "",
+   "word": "al-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "дать, передать, подать",
+   "meaning_en": "",
+   "word": "ber-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сделать, провести (что-то)",
+   "meaning_en": "",
+   "word": "et-",
+   "spare": "qıl-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "проводить, провести (мероприятие)",
+   "meaning_en": "",
+   "word": "ötker-",
+   "spare": "keçir-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "состояться, произойти, случиться, происходить, пройти (о событии)",
+   "meaning_en": "",
+   "word": "bol-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "открыть",
+   "meaning_en": "",
+   "word": "aç-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "начать",
+   "meaning_en": "",
+   "word": "başla-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "показать",
+   "meaning_en": "",
+   "word": "körset-",
+   "spare": "göster-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "отправить, направить",
+   "meaning_en": "",
+   "word": "yiber-",
+   "spare": "gönder-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "найти, обнаружить",
+   "meaning_en": "",
+   "word": "tap-",
+   "spare": "bul-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "прийти, прибыть",
+   "meaning_en": "",
+   "word": "kel-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "умереть",
+   "meaning_en": "",
+   "word": "öl-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "попасть, упасть",
+   "meaning_en": "",
+   "word": "tüş-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "остаться",
+   "meaning_en": "",
+   "word": "qal-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "находиться, располагаться",
+   "meaning_en": "",
+   "word": "yerleş-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "пытаться, стараться",
+   "meaning_en": "",
+   "word": "tırış-",
+   "spare": "çalış-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "соединить, объединить",
+   "meaning_en": "",
+   "word": "birleştir-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "присоединиться",
+   "meaning_en": "",
+   "word": "qoşul-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "достигнуть",
+   "meaning_en": "",
+   "word": "yet-",
+   "spare": "iriş-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "позволить, разрешить",
+   "meaning_en": "",
+   "word": "ruhsat ber-",
+   "spare": "izin ber-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "привести, принести",
+   "meaning_en": "",
+   "word": "keltir-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "собрать",
+   "meaning_en": "",
+   "word": "topla-",
+   "spare": "yığ-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "арестовать",
+   "meaning_en": "",
+   "word": "haps et-",
+   "spare": "qamaqqa al-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "надеяться",
+   "meaning_en": "",
+   "word": "ümit et-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "освободить",
+   "meaning_en": "",
+   "word": "azat et-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "построить, создать, установить, основать",
+   "meaning_en": "",
+   "word": "qur-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "подтвердить",
+   "meaning_en": "",
+   "word": "tasdıqla-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "помочь",
+   "meaning_en": "",
+   "word": "yardım et-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "подписать, заключить (договор)",
+   "meaning_en": "",
+   "word": "imzala-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "контролировать",
+   "meaning_en": "",
+   "word": "kontrol et-",
+   "spare": "nazaret et-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "повысить, увеличить",
+   "meaning_en": "",
+   "word": "arttır-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "снизить, сократить",
+   "meaning_en": "",
+   "word": "azalt-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "снижаться, уменьшаться",
+   "meaning_en": "",
+   "word": "azal-",
+   "spare": "kemi-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "ожидать",
+   "meaning_en": "",
+   "word": "küt-",
+   "spare": "bekle-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "изменить",
+   "meaning_en": "",
+   "word": "özgert-",
+   "spare": "degiştir-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "поддержать, поддерживать",
+   "meaning_en": "",
+   "word": "qolla-",
+   "spare": "destekle-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "отказаться",
+   "meaning_en": "",
+   "word": "vaz keç-",
+   "spare": "baş tart-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "голосовать, проголосовать",
+   "meaning_en": "",
+   "word": "ses ber-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "вызвать (стать причиной)",
+   "meaning_en": "",
+   "word": "sebep bol-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "рассматривать",
+   "meaning_en": "",
+   "word": "baq-",
+   "spare": "qara-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "встретиться",
+   "meaning_en": "",
+   "word": "uçraş-",
+   "spare": "körüş-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "заболеть",
+   "meaning_en": "",
+   "word": "hastalan-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "страдать",
+   "meaning_en": "",
+   "word": "azap çek-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "нарушать",
+   "meaning_en": "",
+   "word": "boz-",
+   "spare": "buz-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "обеспечить",
+   "meaning_en": "",
+   "word": "temin et-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "назначить",
+   "meaning_en": "",
+   "word": "tayin et-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "готовить, подготовить",
+   "meaning_en": "",
+   "word": "hazırla-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "планировать",
+   "meaning_en": "",
+   "word": "planla-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "появиться",
+   "meaning_en": "",
+   "word": "peyda bol-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "возглавить",
+   "meaning_en": "",
+   "word": "baş bol-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "признать",
+   "meaning_en": "",
+   "word": "tanı-",
+   "spare": "",
+   "pair": "",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "покинуть",
+   "meaning_en": "",
+   "word": "taşla-",
+   "spare": "terk et-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "потерять",
+   "meaning_en": "",
+   "word": "yoğalt-",
+   "spare": "yitir-",
+   "pair": "first",
+   "section": "действия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "директор",
+   "meaning_en": "",
+   "word": "direktor",
+   "spare": "müdir",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "премьер-министр",
+   "meaning_en": "",
+   "word": "baş ministr",
+   "spare": "başbakan",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "министерство",
+   "meaning_en": "",
+   "word": "ministrlik",
+   "spare": "bakanlıq",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "совет (орган)",
+   "meaning_en": "",
+   "word": "keñeş",
+   "spare": "şura",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "комитет",
+   "meaning_en": "",
+   "word": "komitet",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "член (организации)",
+   "meaning_en": "",
+   "word": "aza",
+   "spare": "üye",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "председатель",
+   "meaning_en": "",
+   "word": "reis",
+   "spare": "başqan",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "власть",
+   "meaning_en": "",
+   "word": "hakimiyet",
+   "spare": "iktidar",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "управление, руководство",
+   "meaning_en": "",
+   "word": "başqaruv",
+   "spare": "yönetim",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "политика",
+   "meaning_en": "",
+   "word": "siyaset",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "политический",
+   "meaning_en": "",
+   "word": "siyasi",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "политик",
+   "meaning_en": "",
+   "word": "siyasetçi",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "общество",
+   "meaning_en": "",
+   "word": "cemiyet",
+   "spare": "toplum",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "общий",
+   "meaning_en": "",
+   "word": "umumi",
+   "spare": "ortaq",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "общественный, социальный",
+   "meaning_en": "",
+   "word": "sotsial",
+   "spare": "cemaat",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "население",
+   "meaning_en": "",
+   "word": "ahali",
+   "spare": "halq",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "житель",
+   "meaning_en": "",
+   "word": "sakin",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сотрудник, работник",
+   "meaning_en": "",
+   "word": "hızmetker",
+   "spare": "işçi",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "служба, обслуживание",
+   "meaning_en": "",
+   "word": "hızmet",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "кандидат",
+   "meaning_en": "",
+   "word": "namzat",
+   "spare": "aday",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "агентство",
+   "meaning_en": "",
+   "word": "agentlik",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "институт",
+   "meaning_en": "",
+   "word": "institut",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "район",
+   "meaning_en": "",
+   "word": "rayon",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "территория",
+   "meaning_en": "",
+   "word": "territoriya",
+   "spare": "topraq",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "местный",
+   "meaning_en": "",
+   "word": "yerli",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "международный",
+   "meaning_en": "",
+   "word": "halqara",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "национальный",
+   "meaning_en": "",
+   "word": "milli",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "иностранный, зарубежный",
+   "meaning_en": "",
+   "word": "çet el",
+   "spare": "harici",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "государственный",
+   "meaning_en": "",
+   "word": "devlet",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "федеральный",
+   "meaning_en": "",
+   "word": "federal",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "официальный",
+   "meaning_en": "",
+   "word": "resmi",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "король",
+   "meaning_en": "",
+   "word": "qıral",
+   "spare": "patşa",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "дворец",
+   "meaning_en": "",
+   "word": "saray",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "господин",
+   "meaning_en": "",
+   "word": "efendi",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "переговоры",
+   "meaning_en": "",
+   "word": "müzakere",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "соглашение, сделка",
+   "meaning_en": "",
+   "word": "añlaşma",
+   "spare": "kelişim",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сотрудничество",
+   "meaning_en": "",
+   "word": "iş birligi",
+   "spare": "hemkarlıq",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "борьба",
+   "meaning_en": "",
+   "word": "küreş",
+   "spare": "mücadele",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "поддержка",
+   "meaning_en": "",
+   "word": "destek",
+   "spare": "qollav",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "мера (действие)",
+   "meaning_en": "",
+   "word": "çare",
+   "spare": "tedbir",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "санкция",
+   "meaning_en": "",
+   "word": "sanktsiya",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "протест",
+   "meaning_en": "",
+   "word": "protest",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "расследование",
+   "meaning_en": "",
+   "word": "tahqiqat",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "правило",
+   "meaning_en": "",
+   "word": "qayide",
+   "spare": "kural",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "документ",
+   "meaning_en": "",
+   "word": "hüccet",
+   "spare": "belge",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "штраф, наказание",
+   "meaning_en": "",
+   "word": "ceza",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "налог",
+   "meaning_en": "",
+   "word": "salıq",
+   "spare": "vergi",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "полицейский",
+   "meaning_en": "",
+   "word": "politsiyaçı",
+   "spare": "polis",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "военный",
+   "meaning_en": "",
+   "word": "askeri",
+   "spare": "harbi",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "терроризм",
+   "meaning_en": "",
+   "word": "terrorizm",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "лагерь",
+   "meaning_en": "",
+   "word": "lager",
+   "spare": "kamp",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "угроза",
+   "meaning_en": "",
+   "word": "tehdit",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "пожар",
+   "meaning_en": "",
+   "word": "yanğın",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "авария, крушение",
+   "meaning_en": "",
+   "word": "qaza",
+   "spare": "avariya",
+   "pair": "first",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "травма, рана",
+   "meaning_en": "",
+   "word": "yara",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "убийство",
+   "meaning_en": "",
+   "word": "adam öldürüş",
+   "spare": "",
+   "pair": "",
+   "section": "власть и общество",
+   "note": ""
+  },
+  {
+   "meaning_ru": "финансы",
+   "meaning_en": "",
+   "word": "maliye",
+   "spare": "finans",
+   "pair": "first",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "доллар",
+   "meaning_en": "",
+   "word": "dollar",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "тысяча",
+   "meaning_en": "",
+   "word": "miñ",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сотня",
+   "meaning_en": "",
+   "word": "yüz",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сумма",
+   "meaning_en": "",
+   "word": "summa",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "количество, число",
+   "meaning_en": "",
+   "word": "san",
+   "spare": "miqdar",
+   "pair": "first",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "стоимость",
+   "meaning_en": "",
+   "word": "baha",
+   "spare": "fiyat",
+   "pair": "first",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "акция (ценная бумага)",
+   "meaning_en": "",
+   "word": "aktsiya",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "инвестиция",
+   "meaning_en": "",
+   "word": "investitsiya",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "инвестор",
+   "meaning_en": "",
+   "word": "investor",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "контракт",
+   "meaning_en": "",
+   "word": "kontrakt",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "проект",
+   "meaning_en": "",
+   "word": "proyekt",
+   "spare": "layiha",
+   "pair": "first",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "завод",
+   "meaning_en": "",
+   "word": "zavod",
+   "spare": "fabrika",
+   "pair": "first",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "технология",
+   "meaning_en": "",
+   "word": "tehnologiya",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "энергия",
+   "meaning_en": "",
+   "word": "energiya",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "электричество",
+   "meaning_en": "",
+   "word": "elektr",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "реклама",
+   "meaning_en": "",
+   "word": "reklama",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "бизнес",
+   "meaning_en": "",
+   "word": "biznes",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сеть",
+   "meaning_en": "",
+   "word": "şebeke",
+   "spare": "tor",
+   "pair": "first",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "система",
+   "meaning_en": "",
+   "word": "sistema",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "партнёр, совместный",
+   "meaning_en": "",
+   "word": "ortaq",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "пользователь",
+   "meaning_en": "",
+   "word": "qullanuvçı",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "потребитель",
+   "meaning_en": "",
+   "word": "müşteri",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "офис",
+   "meaning_en": "",
+   "word": "ofis",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "служебная обязанность, должность, задача",
+   "meaning_en": "",
+   "word": "vazife",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "жильё",
+   "meaning_en": "",
+   "word": "mesken",
+   "spare": "",
+   "pair": "",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "доля, часть",
+   "meaning_en": "",
+   "word": "ülüş",
+   "spare": "pay",
+   "pair": "first",
+   "section": "экономика",
+   "note": ""
+  },
+  {
+   "meaning_ru": "матч",
+   "meaning_en": "",
+   "word": "maç",
+   "spare": "oyun",
+   "pair": "first",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "кубок",
+   "meaning_en": "",
+   "word": "kubok",
+   "spare": "",
+   "pair": "",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "чемпионат",
+   "meaning_en": "",
+   "word": "çempionat",
+   "spare": "",
+   "pair": "",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "чемпион",
+   "meaning_en": "",
+   "word": "çempion",
+   "spare": "",
+   "pair": "",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "турнир",
+   "meaning_en": "",
+   "word": "turnir",
+   "spare": "",
+   "pair": "",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "стадион",
+   "meaning_en": "",
+   "word": "stadion",
+   "spare": "",
+   "pair": "",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "спорт",
+   "meaning_en": "",
+   "word": "sport",
+   "spare": "",
+   "pair": "",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "спортсмен",
+   "meaning_en": "",
+   "word": "sportçı",
+   "spare": "",
+   "pair": "",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сезон",
+   "meaning_en": "",
+   "word": "sezon",
+   "spare": "",
+   "pair": "",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "участник",
+   "meaning_en": "",
+   "word": "qatnaşuvçı",
+   "spare": "iştirakçı",
+   "pair": "first",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "участие",
+   "meaning_en": "",
+   "word": "qatnaşuv",
+   "spare": "iştirak",
+   "pair": "first",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "противник, соперник",
+   "meaning_en": "",
+   "word": "reqip",
+   "spare": "",
+   "pair": "",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "награда, премия",
+   "meaning_en": "",
+   "word": "mükafat",
+   "spare": "",
+   "pair": "",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "пассажир",
+   "meaning_en": "",
+   "word": "yolçu",
+   "spare": "",
+   "pair": "",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "автор",
+   "meaning_en": "",
+   "word": "müellif",
+   "spare": "avtor",
+   "pair": "first",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "капитан",
+   "meaning_en": "",
+   "word": "kapitan",
+   "spare": "",
+   "pair": "",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "секретарь",
+   "meaning_en": "",
+   "word": "sekretar",
+   "spare": "",
+   "pair": "",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "родители",
+   "meaning_en": "",
+   "word": "ata-ana",
+   "spare": "",
+   "pair": "",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "девочка",
+   "meaning_en": "",
+   "word": "qız",
+   "spare": "",
+   "pair": "",
+   "section": "спорт и люди",
+   "note": ""
+  },
+  {
+   "meaning_ru": "момент",
+   "meaning_en": "",
+   "word": "an",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "источник",
+   "meaning_en": "",
+   "word": "menbe",
+   "spare": "qaynaq",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "связь",
+   "meaning_en": "",
+   "word": "bağlanış",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "отношение",
+   "meaning_en": "",
+   "word": "münasebet",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "состав",
+   "meaning_en": "",
+   "word": "terkip",
+   "spare": "quram",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "качество",
+   "meaning_en": "",
+   "word": "sıfat",
+   "spare": "keyfiyet",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "действие",
+   "meaning_en": "",
+   "word": "hareket",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "деятельность",
+   "meaning_en": "",
+   "word": "faaliyet",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "группа",
+   "meaning_en": "",
+   "word": "grup",
+   "spare": "top",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "уровень",
+   "meaning_en": "",
+   "word": "derece",
+   "spare": "seviye",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "сторона",
+   "meaning_en": "",
+   "word": "taraf",
+   "spare": "yaq",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "исследование",
+   "meaning_en": "",
+   "word": "tedqiqat",
+   "spare": "araştırma",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "изменение",
+   "meaning_en": "",
+   "word": "özgeriş",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "случай, событие",
+   "meaning_en": "",
+   "word": "hadise",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "контроль",
+   "meaning_en": "",
+   "word": "kontrol",
+   "spare": "nazaret",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "режим",
+   "meaning_en": "",
+   "word": "rejim",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "начало",
+   "meaning_en": "",
+   "word": "başlanış",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "конец",
+   "meaning_en": "",
+   "word": "soñ",
+   "spare": "ahır",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "выход",
+   "meaning_en": "",
+   "word": "çıqış",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "встреча",
+   "meaning_en": "",
+   "word": "uçraşma",
+   "spare": "körüşme",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "ситуация",
+   "meaning_en": "",
+   "word": "vaziyet",
+   "spare": "hal",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "роль",
+   "meaning_en": "",
+   "word": "rol",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "успех",
+   "meaning_en": "",
+   "word": "muvaffaqiyet",
+   "spare": "başarı",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "ответственность",
+   "meaning_en": "",
+   "word": "mesuliyet",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "вид, тип",
+   "meaning_en": "",
+   "word": "tür",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "подготовка",
+   "meaning_en": "",
+   "word": "hazırlıq",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "запись",
+   "meaning_en": "",
+   "word": "yazı",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "счёт",
+   "meaning_en": "",
+   "word": "hisap",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "риск",
+   "meaning_en": "",
+   "word": "risk",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "средство",
+   "meaning_en": "",
+   "word": "vasıta",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "климат",
+   "meaning_en": "",
+   "word": "iqlim",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "смерть",
+   "meaning_en": "",
+   "word": "ölüm",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "итог",
+   "meaning_en": "",
+   "word": "netice",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "поездка",
+   "meaning_en": "",
+   "word": "sefer",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "внимание",
+   "meaning_en": "",
+   "word": "diqqat",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "давление",
+   "meaning_en": "",
+   "word": "basım",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "период, эпоха",
+   "meaning_en": "",
+   "word": "devir",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "инициатива",
+   "meaning_en": "",
+   "word": "teşebbüs",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "прошлое",
+   "meaning_en": "",
+   "word": "keçmiş",
+   "spare": "ötken",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "песня",
+   "meaning_en": "",
+   "word": "yır",
+   "spare": "şarqı",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "метр",
+   "meaning_en": "",
+   "word": "metr",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "километр",
+   "meaning_en": "",
+   "word": "kilometr",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "медицина",
+   "meaning_en": "",
+   "word": "tibbiyet",
+   "spare": "meditsina",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "мусор",
+   "meaning_en": "",
+   "word": "çöp",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "велосипед",
+   "meaning_en": "",
+   "word": "velosiped",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "вертолёт",
+   "meaning_en": "",
+   "word": "vertolyot",
+   "spare": "helikopter",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "кофе",
+   "meaning_en": "",
+   "word": "qahve",
+   "spare": "kofe",
+   "pair": "first",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "кризис",
+   "meaning_en": "",
+   "word": "krizis",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "транспорт",
+   "meaning_en": "",
+   "word": "transport",
+   "spare": "",
+   "pair": "",
+   "section": "понятия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "свой, собственный",
+   "meaning_en": "",
+   "word": "öz",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "бывший",
+   "meaning_en": "",
+   "word": "sabıq",
+   "spare": "evvelki",
+   "pair": "first",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "главный",
+   "meaning_en": "",
+   "word": "baş",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "основной",
+   "meaning_en": "",
+   "word": "esas",
+   "spare": "negiz",
+   "pair": "first",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "крупный, огромный",
+   "meaning_en": "",
+   "word": "bek büyük",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "настоящий, подлинный",
+   "meaning_en": "",
+   "word": "haqıqi",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "необходимый",
+   "meaning_en": "",
+   "word": "kerekli",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "серьёзный",
+   "meaning_en": "",
+   "word": "ciddi",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "известный, популярный",
+   "meaning_en": "",
+   "word": "meşhur",
+   "spare": "belgili",
+   "pair": "first",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "современный",
+   "meaning_en": "",
+   "word": "zamanaviy",
+   "spare": "modern",
+   "pair": "first",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "полезный",
+   "meaning_en": "",
+   "word": "faydalı",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "исторический",
+   "meaning_en": "",
+   "word": "tarihi",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "научный",
+   "meaning_en": "",
+   "word": "ilmi",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "центральный",
+   "meaning_en": "",
+   "word": "merkezi",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "дополнительный",
+   "meaning_en": "",
+   "word": "qoşma",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "любой",
+   "meaning_en": "",
+   "word": "her qaysı",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "некоторые",
+   "meaning_en": "",
+   "word": "bazı",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "несколько",
+   "meaning_en": "",
+   "word": "bir neçe",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "второй",
+   "meaning_en": "",
+   "word": "ikinçi",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "третий",
+   "meaning_en": "",
+   "word": "üçünçü",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "впервые",
+   "meaning_en": "",
+   "word": "birinçi defa",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "уже",
+   "meaning_en": "",
+   "word": "artıq",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "пока, всё ещё",
+   "meaning_en": "",
+   "word": "hali",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "назад, обратно",
+   "meaning_en": "",
+   "word": "artqa",
+   "spare": "geri",
+   "pair": "first",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "тому назад, ранее",
+   "meaning_en": "",
+   "word": "evvel",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "почти, около",
+   "meaning_en": "",
+   "word": "-ğa yaqın",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "особенно",
+   "meaning_en": "",
+   "word": "hususan",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "полностью",
+   "meaning_en": "",
+   "word": "tamamen",
+   "spare": "tolu",
+   "pair": "first",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "действительно",
+   "meaning_en": "",
+   "word": "haqıqatdan",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "слишком",
+   "meaning_en": "",
+   "word": "hadden artıq",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "меньше, менее",
+   "meaning_en": "",
+   "word": "tağı az",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "нужно, должен",
+   "meaning_en": "",
+   "word": "kerek",
+   "spare": "",
+   "pair": "",
+   "section": "признаки и наречия",
+   "note": ""
+  },
+  {
+   "meaning_ru": "вторник",
+   "meaning_en": "",
+   "word": "ekinçi kün",
+   "spare": "",
+   "pair": "",
+   "section": "дни",
+   "note": ""
+  },
+  {
+   "meaning_ru": "среда",
+   "meaning_en": "",
+   "word": "üçünçü kün",
+   "spare": "",
+   "pair": "",
+   "section": "дни",
+   "note": ""
+  },
+  {
+   "meaning_ru": "четверг",
+   "meaning_en": "",
+   "word": "törtünçü kün",
+   "spare": "",
+   "pair": "",
+   "section": "дни",
+   "note": ""
+  },
+  {
+   "meaning_ru": "пятница",
+   "meaning_en": "",
+   "word": "beşinçi kün",
+   "spare": "cuma",
+   "pair": "first",
+   "section": "дни",
+   "note": ""
+  },
+  {
+   "meaning_ru": "суббота",
+   "meaning_en": "",
+   "word": "altınçı kün",
+   "spare": "",
+   "pair": "",
+   "section": "дни",
+   "note": ""
+  },
+  {
+   "meaning_ru": "воскресенье",
+   "meaning_en": "",
+   "word": "yedinçi kün",
+   "spare": "bazar küni",
+   "pair": "first",
+   "section": "дни",
    "note": ""
   }
  ]

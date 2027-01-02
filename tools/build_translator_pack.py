@@ -107,12 +107,18 @@ def main():
     notes_lead, notes = sections(read("04-language-notes.md"))
     small_lead, small = sections(read("06-small-languages.md"))
 
-    full = assemble(f"Orta Türk {VERSION}. Пакет переводчика, все языки",
+    small_only = {"Гагаузский", "Каракалпакский", "Ногайский", "Карачаево-балкарский", "Кумыкский", "Крымскотатарский"}
+    big = [notes[n] for n in notes if n not in small_only]
+    pointer = ("# Малые языки\n\nДля гагаузского, кумыкского, ногайского, карачаево-балкарского, каракалпакского и крымскотатарского "
+               "нужен отдельный файл. `packs/gag.md`, `packs/kum.md`, `packs/nog.md`, `packs/krc.md`, `packs/kaa.md`, `packs/crh.md`. "
+               "Адрес https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/translator/packs/nog.md и так далее. "
+               "Если его нет под рукой, всё равно переводи по своему знанию языка и предупреди, что перевод ненадёжен.\n\n"
+               + small["Татарский"] + "\n\n" + small["Башкирский"])
+    full = assemble(f"Orta Türk {VERSION}. Пакет переводчика, большие языки",
                     "Собран скриптом `tools/build_translator_pack.py`, руками не править. "
-                    "Если язык перевода известен заранее, лучше взять короткий файл `packs/<код языка>.md`.",
+                    "Если язык известен заранее, лучше взять короткий файл `packs/<код языка>.md`.",
                     [read("00-instructions.md"), read("01-cheatsheet.md"), lexicon, short_building(),
-                     re.sub(r"^Как \w+ прочтёт Orta Türk неверно.*?(?=^---|^## |\Z)", "", read("04-language-notes.md"), flags=re.S | re.M),
-                     read("06-small-languages.md")], lex)
+                     "# Заметки по языкам\n\n" + notes_lead.split("\n", 1)[1].strip() + "\n\n" + "\n\n".join(big), pointer], lex)
     (TR / "PACK.md").write_text(full, encoding="utf8")
     sizes = {"PACK": len(full)}
 

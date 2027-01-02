@@ -1,6 +1,6 @@
-# Orta Türk 0.2. Пакет переводчика, все языки
+# Orta Türk 0.2. Пакет переводчика, большие языки
 
-Собран скриптом `tools/build_translator_pack.py`, руками не править. Если язык перевода известен заранее, лучше взять короткий файл `packs/<код языка>.md`.
+Собран скриптом `tools/build_translator_pack.py`, руками не править. Если язык известен заранее, лучше взять короткий файл `packs/<код языка>.md`.
 
 
 ---
@@ -397,10 +397,15 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 
 Значение, слово, в скобках запасное. Глаголы даны основой с дефисом. Запасное пишется в скобках при первом появлении в тексте, а с пометкой ВСЕГДА ПАРОЙ каждый раз.
 
+авария, крушение = qaza (avariya)
 автобус = avtobus
 автомобиль = maşina (araba)
+автор = müellif (avtor)
+агентство = agentlik
 адрес = adres
 азербайджанец = azerbaycanlı
+акция (ценная бумага) = aktsiya
+арестовать = haps et- (qamaqqa al-)
 армия = ordu (armiya)
 аэропорт = aeroport
 бабушка = büyük ana (nene)
@@ -414,6 +419,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 белый = aq
 берег = yaqa (sahil)
 библиотека = kitaphana
+бизнес = biznes
 билет = bilet
 бить = ur-
 близкий = yaqın
@@ -426,6 +432,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 больше чем, свыше = -dan artıq
 большой = büyük (ulu)
 борода = saqal
+борьба = küreş (mücadele)
 бояться = qorq-
 брат, сестра (родные) = qardaş
 братство = qardaşlıq
@@ -434,6 +441,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 бросать = at-
 буква = harf
 бумага = qağıt
+бывший = sabıq (evvelki)
 бык = öküz
 быстро = tez
 быть, стать = bol-
@@ -441,7 +449,9 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 в, на (место) = -da, -de
 важный = mühim (mañızlı)
 век = asır
+велосипед = velosiped
 верить = işan- (inan-)
+вертолёт = vertolyot (helikopter)
 верёвка, нить = ip
 весна = bahar
 ветер = yel
@@ -450,15 +460,20 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 вечером = aqşamda
 вешать = as-
 вещь = nerse (şey)
+вид, тип = tür
 видеть = kör-
 видеться = körüş-
+власть = hakimiyet (iktidar)
 влияние = tesir
 вместе = birge
+внимание = diqqat
 внутри = içinde
 внутри = içinde
 внутрь = içine
 вода = su
+военный = askeri (harbi)
 возвращаться = qayt- (dön-)
+возглавить = baş bol-
 возможность = imkan
 возраст = yaş
 война = uruş (savaş)
@@ -467,8 +482,10 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 волосы = saç
 вопрос = soraq (sual)
 вопросительная частица = mı
+воскресенье = yedinçi kün (bazar küni)
 восток = şarq (doğu)
 вошь = bit
+впервые = birinçi defa
 враг = düşman
 врач = doktor (hekim)
 вред = zarar
@@ -476,17 +493,25 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 все люди, все = hemme. hamma, hemme, һәммә, hamı, hepsi. «Всё будет хорошо» Hemme yahşı bolacaq
 все, весь = bütün (barça)
 всегда = her vaqıt
+встретиться = uçraş- (körüş-)
+встреча = uçraşma (körüşme)
 встречаться = uçraş- (rastlaş-)
+вторник = ekinçi kün
+второй = ikinçi
 входить = kir-
 вчера = dün (keçe) ВСЕГДА ПАРОЙ
 вы = siz
 выбирать = sayla- (seç-)
 выборы = saylav (seçim)
+вызвать (стать причиной) = sebep bol-
 высокий = yüksek (biyik)
+выступать (с речью) = söz söyle- (çıqış et-)
+выход = çıqış
 выходить = çıq-
 газета = gazeta
 где? = ne yerde (qayda)
 глава, руководитель = başçı (başlıq)
+главный = baş
 глаз = köz
 глотать = yut-
 глубокий = tereñ (çuqur)
@@ -497,6 +522,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 голова = baş
 голодный = aç
 голос, звук = ses (avaz)
+голосовать, проголосовать = ses ber-
 гора = tağ
 горе = qayğı
 гореть = yan-
@@ -504,14 +530,18 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 город = şehir
 горький = açı
 горячий = ıssı
+господин = efendi
 гостиница = qonaqhana (otel)
 гость = qonaq (mihman)
+государственный = devlet
 государство = devlet (memleket)
 готовить еду, варить = pişir-
+готовить, подготовить = hazırla-
 готовый = hazır. только «готов», не «сейчас»
 гражданин = vatandaş
 граница = çegara (sınır)
 грудь = kökrek (kögüs)
+группа = grup (top)
 грустный = qayğılı
 грязный = kirli
 губа = dudaq (erin)
@@ -519,10 +549,16 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 да = he
 давать = ber-
 давить, молоть = ez-
+давление = basım
 далёкий = uzaq (yıraq)
+дать, передать, подать = ber-
 два = iki
 дверь = qapı (eşik)
+дворец = saray
+девочка = qız
 дед, дедушка = büyük ata (dede). чоң ата, уллу ата, katta ota, büyükbaba. У казахов и туркмен ata само значит «дед», поэтому их ata переводится так
+действие = hareket
+действительно = haqıqatdan
 делать = et- (qıl-)
 делить = böl-
 дело, вопрос = mesele
@@ -532,6 +568,8 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 дерево = ağaç
 держать, хватать = tut-
 дешёвый = arzan (ucuz)
+деятельность = faaliyet
+директор = direktor (müdir)
 длинный = uzun
 для = üçün
 дно = tüp
@@ -544,9 +582,14 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 добрый день = hayırlı kün
 договор = añlaşma
 дождь = yağmur
+документ = hüccet (belge)
+доллар = dollar
+доля, часть = ülüş (pay)
 дом = üy (ev) ВСЕГДА ПАРОЙ
+дополнительный = qoşma
 дорога = yol
 дорогой (о цене) = qımmat (pahalı). qımmat, qimmat, qımbat. У турок kıymetli «ценный»
+достигнуть = yet- (iriş-)
 достоинство = qadir
 дочь, девушка = qız
 драться, воевать = uruş-
@@ -569,6 +612,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 если бы, жаль что не = eger ... -sa edi. Eger bu yerde bolsañ edi «Вот бы ты был здесь»
 есть = ye- (aşa-)
 ещё, более = tağı (daha)
+жалоба = şikayet
 ждать = küt- (bekle-)
 жевать = çayna-
 желать, хотеть = tile- (iste-). [пасс] tile-, dile-, telä-, tila- «желать» есть везде
@@ -582,11 +626,15 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 живот = qarın
 животное = hayvan
 жизнь = ömür (hayat)
+жильё = mesken
 жир, масло = yağ (may)
+житель = sakin
 жить = yaşa-
 жить (обитать) = yaşa-
 жёлтый = sarı
+заболеть = hastalan-
 забывать = unut-
+завод = zavod (fabrika)
 завтра = erteñ (yarın) ВСЕГДА ПАРОЙ
 зажигать = yaq-
 заканчивать = bitir-
@@ -594,8 +642,11 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 закрывать = qapa- (yap-) ВСЕГДА ПАРОЙ
 закрытый = yapıq (qapalı)
 запад = ğarp (batı)
+запись = yazı
 запрещено = yasaq. çekmek yasaq «курить запрещено»
 защищать = qorğa- (qoru-)
+заявление, сообщение = bildiriş
+заявлять, утверждать, отмечать, подчёркивать = söyle- (ayt-)
 заяц = qoyan (tavşan)
 звать, вызывать = çaqır-
 звезда = yulduz
@@ -620,18 +671,30 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 игрок = oyunçı
 идти (о дожде, снеге) = yağ-
 идти, уходить = ket- (bar-)
+известный, популярный = meşhur (belgili)
 извините = keçiriñiz (afv etiñiz)
+изменение = özgeriş
+изменить = özgert- (degiştir-)
 измерять = ölçe-
 или = ya. двойное ya ... ya значит «либо ... либо»
 имя = ad (isim)
+инвестиция = investitsiya
+инвестор = investor
+инициатива = teşebbüs
 иногда = bazen
+иностранный, зарубежный = çet el (harici)
+институт = institut
 интересный = qızıqlı (meraqlı)
 интернет = internet
 искать = izle- (ara-)
 использовать = qullan-
 исправлять, чинить = tüzet-
+исследование = tedqiqat (araştırma)
 истинный, верный = toğrı (çın)
+исторический = tarihi
 история = tarih
+источник = menbe (qaynaq)
+итог = netice
 каждый = her
 каждый год = her yıl
 каждый день = her kün
@@ -642,16 +705,21 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 как? = neçik (qanday)
 какой, который? = qaysı
 камень = taş
+кандидат = namzat (aday)
+капитан = kapitan
 капля = tamçı
 картина, снимок = resim (suret)
 картофель = kartoşka (patates)
+качество = sıfat (keyfiyet)
 кашлять = yötel- (öksür-)
 квартира = daire (kvartira)
+километр = kilometr
 кипеть = qayna-
 киргиз = qırğız
 кислый = ekşi (turş)
 кишки = içek (bağırsaq)
 класть, ставить = qoy-
+климат = iqlim
 ключ = açqıç
 книга = kitap
 когда? = ne vaqıt (qaçan)
@@ -659,35 +727,48 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 кожа, шкура = teri
 коза = keçi (eçki)
 колено = tiz
+количество, число = san (miqdar)
 кольцо = yüzük
 команда (спорт) = komanda (taqım)
+комитет = komitet
 комната = otaq (bölme)
 компания, фирма = şirket
 компьютер = kompyuter
+конец = soñ (ahır)
 конечно = albette
+контракт = kontrakt
+контролировать = kontrol et- (nazaret et-)
+контроль = kontrol (nazaret)
 концерт = konsert
 копать = qaz-
 кора = qabıq
 корабль = kemi
 корень = tamır
 корова = sıyır (inek)
+король = qıral (patşa)
 короткий = qısqa
 кость = süyek (kemik)
 котёл = qazan
+кофе = qahve (kofe)
 кошка = mışıq (kedi)
 край = çet (qıraq)
 красивый = güzel (sulu)
 красный = qızıl
 красть = oğurla- (çal-)
+кризис = krizis
+критиковать, критика = tenqit et-
 кровать = yataq (töşek)
 кровь = qan
 круглый = yumru
+крупный, огромный = bek büyük
 крыло = qanat
 кто? = kim
+кубок = kubok
 культура = medeniyet
 курить = tütün çek-
 курица = tavuq
 кусать = tişle-
+лагерь = lager (kamp)
 лаять = ür-
 левый = sol
 лежать, ложиться = yat-
@@ -711,6 +792,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 луна = ay
 любить = sev-
 любовь = sevgi (muhabbet)
+любой = her qaysı
 лёгкий = yeñil (hafif)
 лёд = buz
 магазин = dükan (magazin)
@@ -719,23 +801,32 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 мальчик, парень = oğlan
 масло сливочное = may (yağ)
 мастер = usta
+матч = maç (oyun)
 мать = ana
 медведь = ayuv
+медицина = tibbiyet (meditsina)
 медленно = yavaş (asta)
 между = arasında
+международный = halqara
+меньше, менее = tağı az
 меняться = özger- (degiş-)
+мера (действие) = çare (tedbir)
+местный = yerli
 место = yer
 месяц = ay
 месяц (название) = yanvar, fevral, mart, aprel, may, iyun, iyul, avgust, sentyabr, oktyabr, noyabr, dekabr
+метр = metr
 мечеть = mescit
 миллиард = milliard
 миллион = million
+министерство = ministrlik (bakanlıq)
 министр = ministr (bakan)
 минута = minut (daqıqa)
 мир (не война), спокойствие = tınçlıq (barış)
 мир, свет = dünya
 младшая сестра = kiçik qız qardaş
 младший брат = kiçik qardaş (ini)
+мнение = fikir
 много = köp (çoq)
 может быть = belki
 можно, возможно = mümkün
@@ -743,6 +834,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 мокрый = ıslaq (höl)
 молодой = yaş (genç)
 молоко = süt
+момент = an
 море = deñiz
 морковь = sebzi (havuç). sabzi, сәбіз, сабиз. НЕ sebze «овощи»
 мост = köprü
@@ -751,6 +843,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 мужчина = erkek
 мука = un
 муравей = qarınca (qumursqa)
+мусор = çöp
 муха = çibin (sinek)
 мы = biz
 мысль = fikir
@@ -762,24 +855,42 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 мёрзнуть = toñ-
 мёрзнуть (о человеке) = üşü- (toñ-)
 наверху, над = üstünde
+награда, премия = mükafat
 над = üstünde
 надевать = kiy-
 надежда = ümit
+надеяться = ümit et-
+назад, обратно = artqa (geri)
+назначить = tayin et-
+называть, назвать = adlandır- (ata-)
+найти, обнаружить = tap- (bul-)
+налог = salıq (vergi)
 нападение, атака = hücum
 наполнять = toldur-
 народ = halq
 народ тюркский = türk. türk tili значит и «турецкий язык», и «тюркский язык». Для ясности Türkiye türkçesi и ortaq türk tili
+нарушать = boz- (buz-)
+население = ahali (halq)
+настоящий, подлинный = haqıqi
 наука = ilim
+научный = ilmi
 находить = tap- (bul-)
+находиться, располагаться = yerleş-
+национальный = milli
 нация = millet
+начало = başlanış
+начать = başla-
 начинать = başla-
 не (при глаголе) = -ma, -me
 не (при имени) = degil (emes) ВСЕГДА ПАРОЙ
 небо = kök (asman)
 неделя = hafta
 независимость = müsteqillik
+некоторые = bazı
 немного = bir az
+необходимый = kerekli
 неправильный = yañlış (hata)
+несколько = bir neçe
 нести, возить = taşı-
 нет = yoq
 нефть = neft
@@ -795,14 +906,20 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 нож = pıçaq
 нос = burun
 ночь = kece (tün) ВСЕГДА ПАРОЙ
+нужно, должен = kerek
 о, про = haqqında (turalı)
 обвиняемый, подсудимый = ayıplanğan
+обвинять, обвинить = ayıpla-
+обеспечить = temin et-
 обещать = vade ber-
 облако = bulut
 обманывать = alda-
 обновлять = yañıla-
 обувь = ayaq kiyimi
 обходиться, поступать = muamele et-
+общественный, социальный = sotsial (cemaat)
+общество = cemiyet (toplum)
+общий = umumi (ortaq)
 объявлять, сообщать = bildir-
 обычно = adette
 овощи = sebze
@@ -810,6 +927,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 огонь = od (ateş)
 одежда = kiyim
 один = bir
+ожидать = küt- (bekle-)
 озеро = köl
 окно = pencere (tereze)
 он, она = o
@@ -819,20 +937,31 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 опыт = tecribe
 организация = teşkilat
 оружие = qural (silah)
+освободить = azat et-
 осень = küz
+основной = esas (negiz)
+особенно = hususan
 оставаться = qal-
 оставлять = qaldır-
 останавливаться = toqta-
+остаться = qal-
 остров = ada (aral)
 острый = keskin (ötkir)
 ответ = cevap
+ответственность = mesuliyet
 отвечать = cevap ber-
 отдельный, особый = ayrı
 отдыхать = dem al- (dinlen-)
 отец = ata
+отказаться = vaz keç- (baş tart-)
 открывать = aç-
 открытый = açıq
+открыть = aç-
+отношение = münasebet
+отправить, направить = yiber- (gönder-)
 отправлять = yiber- (gönder-)
+офис = ofis
+официальный = resmi
 охотиться = avla-
 очень = bek
 ошибка = hata
@@ -842,11 +971,16 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 память = hatıra
 парламент = parlament
 партия = partiya
+партнёр, совместный = ortaq
+пассажир = yolçu
 пена = köpük
 первый = birinçi
 переводить (на язык) = terceme et-
+переговоры = müzakere
 перед = aldında (öñünde)
+период, эпоха = devir
 перо, пух = tük
+песня = yır (şarqı)
 песок = qum
 петух = horaz
 петь = yırla- (şarqı söyle-)
@@ -857,6 +991,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 пить = iç-
 плавать = yüz-
 плакать = yığla- (ağla-)
+планировать = planla-
 платить = töle- (öde-)
 плевать = tükür-
 плечо = omuz (iyin)
@@ -866,75 +1001,120 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 победа = yeñiş
 побеждать = yeñ-
 поворачивать = bur-
+повысить, увеличить = arttır-
 погибать = helak bol-
 погода, воздух = hava
 под = astında. astında у кыпчаков и карлуков. У огузов altında. У турок ast «подчинённый»
 подарок = hediye
 подбородок = iyek (çene)
+подготовка = hazırlıq
 поддельный, фальшивый = yalğan (sahte)
+поддержать, поддерживать = qolla- (destekle-)
+поддержка = destek (qollav)
 подключаться = bağlan-. internetge bağlanıñız «подключитесь к интернету»
 поднимать = kötür-
 подниматься, выходить = çıq-
+подписать, заключить (договор) = imzala-
+подтвердить = tasdıqla-
 поезд = poyezd (tren)
+поездка = sefer
 пожалуйста (просьба) = iltimas (lütfen)
+пожар = yanğın
 позади = artında
+позволить, разрешить = ruhsat ber- (izin ber-)
 поздно = keç
+пока, всё ещё = hali
+показать = körset- (göster-)
 показывать = körset- (göster-)
+покинуть = taşla- (terk et-)
 покрывать = qapla-
 покупать = satıp al-. буквально «продав взять». Так говорят почти все
+полезный = faydalı
+политик = siyasetçi
+политика = siyaset
+политический = siyasi
+полицейский = politsiyaçı (polis)
 полиция = politsiya (polis)
+полностью = tamamen (tolu)
 полный = tolu
 половина = yarım
+получать, получить, взять = al-
 польза = fayda
 польза, выгода = fayda
+пользователь = qullanuvçı
 помнить, вспоминать = hatırla- (esle-)
 помогать = yardım et-
+помочь = yardım et-
 помощь = yardım
 понедельник = birinçi kün
 понимать = añla-. anla-, angla-, añla-. У казахов añda- «замечать»
+попасть, упасть = tüş-
 после = soñ
 последний = soñğı
+построить, создать, установить, основать = qur-
+потерять = yoğalt- (yitir-)
 потому что = sebebi (çünki)
+потребитель = müşteri
 похожий = ohşaş (beñzer)
 почему = ne üçün
+почти, около = -ğa yaqın
 поэтому = onıñ üçün
+появиться = peyda bol-
 правда = haqıqat
+правило = qayide (kural)
 правительство = hükümet
 право = haq (huquq)
 правый = oñ (sağ)
 праздник = bayram
+предлагать, предложить = teklif et-
+предложение = teklif
+председатель = reis (başqan)
 представитель = vekil
+предупредить = habardar et-
 президент = prezident
+премьер-министр = baş ministr (başbakan)
 преступление = cinayet
+привести, принести = keltir-
 приглашать = davet et- (çaqır-)
+признать = tanı-
+прийти, прибыть = kel-
 пример = misal
 приносить = keltir-
 принять на работу = işge al-
+присоединиться = qoşul-
 приходить = kel-
 приходить = kel-
 причина = sebep
 проблема = problema (mesele)
 пробовать = sına-
 проверять = tekşir-
+проводить, провести (мероприятие) = ötker- (keçir-)
 программа = programma
 продавать = sat-
 продолжать = davam et-
+проект = proyekt (layiha)
 производить (товар) = öndür-
 просить = iltimas et- (rica et-)
 просыпаться = uyan-
+протест = protest
+противник, соперник = reqip
 проходить, переходить = keç-
 процент = protsent (yüzde)
+прошлое = keçmiş (ötken)
 прошлый (год) = keçen
 прыгать = sekir- (atla-)
 прямой = toğrı (tüz)
 прясть = eyir-
 прятать = yaşır- (gizle-)
 птица = quş
+публиковать, опубликовать = neşr et- (yayınla-)
 пупок = kindik (köbek)
 пустой, свободный (место) = boş
 пустыня, степь = çöl
 путешествие = sayahat
 пыль = toz (çañ)
+пытаться, стараться = tırış- (çalış-)
+пятница = beşinçi kün (cuma)
 пять = beş
 работа = iş
 работать = işle-
@@ -947,29 +1127,37 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 разный = türlü
 разрушать = yıq-
 разум = aqıl
+район = rayon
 рана = yara
 раненый = yaralı
 рано = erte. только «рано», не «завтра»
 раньше, до = evvel
+расследование = tahqiqat
+рассматривать = baq- (qara-)
 расти = ös- (büyü-)
 расти, увеличиваться (цены) = art-. bahalar artdı «цены выросли»
 рвать = yırt-
 рвать (тошнить) = qus-
 ребёнок = bala (çocuq)
 регион, область = vilayet (bölge)
+режим = rejim
 резать = kes-
 результат = netice
 река = derya (nehir)
+реклама = reklama
 религия = din
 решать, принимать решение = qarar ber-
 решение = qarar
 рис = gürüç (pirinç)
+риск = risk
 рисовать = çiz-
 ровный, гладкий = tüz (tegis)
 рог = buynuz
 родина = yurt
+родители = ata-ana
 родник = bulaq
 рождаться = toğ-
+роль = rol
 рот = ağız
 рубашка = kömlek
 рука = qol
@@ -985,25 +1173,36 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 самка = tişi (urğaçı)
 самолёт = uçaq (samolyot)
 самый = eñ. общее. eñ büyük «самый большой»
+санкция = sanktsiya
 сахар = şeker
 свадьба = toy
 сведения, информация = malumat (bilgi)
 свет = yarıq (ışıq)
 свобода = azatlıq (erkinlik)
 свободный = azat (erkin)
+свой, собственный = öz
 связывать = bağla-
+связь = bağlanış
+сделать, провести (что-то) = et- (qıl-)
 север = şimal (kuzey)
 сегодня = bu kün
+сезон = sezon
+секретарь = sekretar
 село = avul (köy)
 семья = aile
 семя = uruq (tohum)
 сердце = yürek
+серьёзный = ciddi
+сеть = şebeke (tor)
 сидеть = otur-
 сила = küç
 сильный = küçlü
 синий = kök (mavi)
+система = sistema
+ситуация = vaziyet (hal)
 сказать = de- (ayt-)
 сказать правду, правда = haqıqat
+сказать, рассказать, добавить (в речи) = ayt- (söyle-)
 сказка = ertegi (masal)
 сколько = neçe
 скоро, недавно = yaqında
@@ -1011,18 +1210,30 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 слабый = küçsüz
 сладкий = tatlı
 следующий, будущий (год) = kelecek
+слишком = hadden artıq
 слово = söz
+служба, обслуживание = hızmet
+служебная обязанность, должность, задача = vazife
+случай, событие = hadise
 слушать = tıñla- (diñle-)
 слышать = eşit-
+смерть = ölüm
 смеяться = kül-
 смотреть = baq- (qara-)
 смысл, значение = mena
 снег = qar
+снижаться, уменьшаться = azal- (kemi-)
+снизить, сократить = azalt-
 снова = yene
 собака = it (köpek)
 собирать = topla- (yığ-)
+собрать = topla- (yığ-)
 совесть = vicdan
+совет (орган) = keñeş (şura)
+современный = zamanaviy (modern)
 соглашаться = razı bol-
+соглашение, сделка = añlaşma (kelişim)
+соединить, объединить = birleştir-
 создавать, организовывать = qur-
 солдат = asker
 солнце = küneş (kün)
@@ -1033,33 +1244,49 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 соревноваться = yarış-
 сосать = em-
 сосед = qoñşı
+состав = terkip (quram)
+состояться, произойти, случиться, происходить, пройти (о событии) = bol-
+сотня = yüz
+сотрудник, работник = hızmetker (işçi)
+сотрудничество = iş birligi (hemkarlıq)
 спасать = qutqar- (qurtar-)
 спасибо = rahmet (teşekkür) ВСЕГДА ПАРОЙ
 спать = uyuqla-
 спина = arqa
+спорт = sport
+спортсмен = sportçı
 способ, метод = usul
 спрашивать = sora-
 сразу = derhal
+среда = üçünçü kün
+средство = vasıta
+стадион = stadion
 старшая сестра = apa (abla). opa, әпкә, апа. У киргизов apa «мать»
 старший брат = büyük qardaş (ağa)
 старый (о вещи) = eski
 старый (о человеке) = yaşlı (qart)
+стоимость = baha (fiyat)
 стол = masa (üstel)
 столица = paytaht (başkent)
 столовая = aşhana
+сторона = taraf (yaq)
 стоять = tur-
+страдать = azap çek-
 страна, край = ülke
 стрелять, бросать = at-
 строить = qur-
 студент = student (talebe)
 стул = oturğuç (stul)
+суббота = altınçı kün
 суд = mahkeme (sud)
+сумма = summa
 суп = çorba
 сухой = quru
 счастливый = bahtlı
 счастье = baht
 считать = sana-
 считать, вычислять = hisapla-
+счёт = hisap
 сын = oğul
 сырой = çiy
 такой = şunday (böyle)
@@ -1071,8 +1298,11 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 тело = beden
 тень = kölege
 теперь, сейчас = endi
+территория = territoriya (topraq)
+терроризм = terrorizm
 террорист = terrorçı
 терять = yoğalt- (yitir-)
+технология = tehnologiya
 течь = aq-
 тихий, спокойный = tınç
 ткать = toqu-
@@ -1081,17 +1311,25 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 толстый = qalın
 только = tek
 только один, в одиночку = yalñız
+тому назад, ранее = evvel
 тонкий = ince
 торговля = ticaret (savda)
 торопиться = aşıq- (acele et-)
 тот = o (şu)
 трава = ot
+травма, рана = yara
+транспорт = transport
+требование = talep
+требовать = talep et-
+третий = üçünçü
 три = üç
 трудный = qıyın (müşkül)
 туман = tuman
 туркмен = türkmen
+турнир = turnir
 турок (из Турции) = türkiyeli türk. чтобы отличать от türk в значении «тюрк»
 ты = sen
+тысяча = miñ
 тяжёлый = ağır
 тянуть = tart- (çek-)
 тёмный = qarañğı
@@ -1099,29 +1337,40 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 тётя = ata qız qardaşı
 убегать = qaç-
 убивать = öldür-
+убийство = adam öldürüş
+угроза = tehdit
+уже = artıq
 узбек = özbek
 узкий = tar
 узнавать, признавать = tanı-
 уйгур = uyğur
 улица = köçe (sokak)
+умереть = öl-
 умирать = öl-
 умный = aqıllı
 университет = universitet
+управление, руководство = başqaruv (yönetim)
+уровень = derece (seviye)
 урок = ders
 условие = şart
 уснуть, заснуть = uyuqlap qal-. момент засыпания. uyuqla- это «спать»
+успех = muvaffaqiyet (başarı)
 уставать = yorul- (çarça-)
 утка = ördek
 утро = tañ (sabah). [пасс] tañ, tan, dan, tong «рассвет, утро» есть везде
 утром = tañda (sabahda)
 ухо = qulaq
 участвовать = qatnaş- (qatıl-)
+участие = qatnaşuv (iştirak)
+участник = qatnaşuvçı (iştirakçı)
 ученик = oquvçı. от oqu-. У турок okuyucu «читатель»
 учитель = muallim
 учить (кого-то) = öyret-
 учиться (чему-то) = öyren-
 учёный = alim
+федеральный = federal
 фильм, кино = film (kino). film kör- «смотреть фильм»
+финансы = maliye (finans)
 хвост = quyruq
 хлеб = nan (ekmek)
 ходить = yür-
@@ -1135,18 +1384,23 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 цель = maqsat
 цена = baha (fiyat). baho, баға, бәя, baha. НЕ qımmat, это «дорогой»
 центр = merkez
+центральный = merkezi
 чай = çay
 час = saat
 часто = tez-tez (sık)
 человек = adam (kişi)
 человек (вообще) = insan
+чемпион = çempion
+чемпионат = çempionat
 червь = qurt
 чесать = qaşı-
+четверг = törtünçü kün
 четыре = tört
 чиновник, служащий = memur
 чистить = temizle- (tazala-)
 чистый = temiz (taza)
 читать, учиться = oqu-
+член (организации) = aza (üye)
 что (союз) = ki
 что? = ne
 чувствовать = his et-
@@ -1156,13 +1410,17 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 широкий = keñ
 шить = tik-
 школа = mektep
+штраф, наказание = ceza
 щека = yanaq
 экзамен = imtihan (sınav)
 экономика = ekonomika (iqtisat)
+электричество = elektr
+энергия = energiya
 этот = bu
 юг = cenup (güney)
 я = men
 яблоко = alma
+являться, становиться, стать = bol-
 яд = zeher
 язык = til
 язык (речь) = til
@@ -1364,6 +1622,21 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | baba, anne | ata, ana | |
 | güzel, büyük, küçük | güzel (sulu), büyük (ulu), kiçik | |
 
+Как турок прочтёт Orta Türk неверно.
+
+| Слово Orta Türk | Значит | Турок может прочесть как |
+|---|---|---|
+| tap- | находить | tapmak «поклоняться» |
+| izle- | искать | izlemek «смотреть, следить» |
+| yaman | плохой | yaman «лихой, сильный» |
+| it | собака | it «пёс» как ругательство |
+| hat | письмо | hat «линия» |
+| erteñ | завтра | нет слова. Есть ertesi «следующий день» |
+| keler | приходит обычно | gelir, это верно. Но не «придёт» |
+| kelgen | пришёл | gelen «приходящий» |
+| qonaq | гость | konak «особняк» |
+| bar- | идти | varmak «достигать» |
+
 ---
 
 ### Азербайджанский
@@ -1446,6 +1719,18 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | kənd | avul (köy) | |
 | ev | üy (ev) | постоянная пара |
 | necə | neçik (qanday) | |
+
+Как азербайджанец прочтёт Orta Türk неверно.
+
+| Слово Orta Türk | Значит | Азербайджанец может прочесть как |
+|---|---|---|
+| olar | они | olar «можно, будет» |
+| yaz | лето | yaz «весна» |
+| keçe (в паре dün (keçe)) | вчера | keçə «войлок», gecə «ночь» |
+| aş | еда | aş «плов» |
+| keler | приходит обычно | gələr «наверное, придёт» |
+| kelgen | пришёл | gələn «приходящий» |
+| erteñ | завтра | нет слова. Есть ertə «рано» |
 
 ---
 
@@ -1538,6 +1823,17 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | oba | avul (köy) | |
 | gürle- | söyle- (ayt-) | |
 | täze | yañı | |
+
+Как туркмен прочтёт Orta Türk неверно.
+
+| Слово Orta Türk | Значит | Туркмен может прочесть как |
+|---|---|---|
+| bek | очень | bek «запертый, крепкий» |
+| ata | отец | ata «дед по отцу» |
+| hava | воздух | hawa «да» |
+| ekmek (запасное) | хлеб | ekmek «сеять» |
+| kişi (запасное) | человек | kişi «чужой, мужчина» |
+| keler | приходит обычно | geler «придёт» |
 
 ---
 
@@ -1636,6 +1932,18 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | pul | aqça (pul) | |
 | savol | soraq (sual) | |
 
+Как узбек прочтёт Orta Türk неверно.
+
+| Слово Orta Türk | Значит | Узбек может прочесть как |
+|---|---|---|
+| degil | не | degil «скажи-ка» |
+| keler | приходит обычно | kelar «возможно, придёт» |
+| kece | ночь | kecha «вчера» |
+| ekmek (запасное) | хлеб | ekmoq «сеять» |
+| bek | очень | bek «бек, правитель» |
+| at, ad, ot, od | лошадь, имя, трава, огонь | ot «лошадь, имя», oʻt «трава, огонь» |
+| o | он | нет слова, есть u |
+
 ---
 
 ### Уйгурский
@@ -1716,6 +2024,15 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | pul | aqça (pul) | |
 | qil- | et- (qıl-) | |
 | bar- (идти) | ket- (bar-) | |
+
+Как уйгур прочтёт Orta Türk неверно.
+
+| Слово Orta Türk | Значит | Уйгур может прочесть как |
+|---|---|---|
+| qonaq | гость | qonaq «кукуруза» |
+| degil | не | dégin «скажи» |
+| keler | приходит обычно | «придёт» |
+| o | он | нет слова, есть u |
 
 ---
 
@@ -1819,6 +2136,18 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | отбасы | aile | |
 | ел | ülke или halq | |
 
+Как казах прочтёт Orta Türk неверно.
+
+| Слово Orta Türk | Значит | Казах может прочесть как |
+|---|---|---|
+| degil | не | дегіл «скажи» |
+| keler | приходит обычно | келер «придёт» |
+| ata | отец | ата «дед» |
+| uzaq | далёкий | ұзақ «долгий» |
+| çoq (запасное) | много | жоқ «нет» |
+| od, ad | огонь, имя | от, ат |
+| muamele | обращение | мәміле «сделка» |
+
 ---
 
 ### Киргизский
@@ -1914,6 +2243,16 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | бар- (идти) | ket- (bar-) | |
 | үй-бүлө | aile | |
 | эне, апа | ana | |
+
+Как киргиз прочтёт Orta Türk неверно.
+
+| Слово Orta Türk | Значит | Киргиз может прочесть как |
+|---|---|---|
+| yaz | лето | жаз «весна» |
+| degil | не | дегиле «скажи» |
+| keler | приходит обычно | келер «придёт» |
+| çoq (запасное) | много | чок «уголёк» |
+| vicdan, muamele, qadir | совесть, обращение, достоинство | слова незнакомы |
 
 ---
 
@@ -2014,6 +2353,21 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 | әти, әни | ata, ana | |
 | ил | ülke | |
 
+Как татарин прочтёт Orta Türk неверно.
+
+| Слово Orta Türk | Значит | Татарин может прочесть как |
+|---|---|---|
+| bir | один | бир «дай» |
+| ber- | давать | бер «один» |
+| it | собака | ит «мясо» |
+| et | мясо | эт «собака» |
+| on | десять | он «мука» |
+| kül, köl | зола, озеро | күл «озеро», көл «зола» |
+| od | огонь | ут. А ot «трава» читается как ут «огонь» |
+| yaz | лето | яз «весна» |
+| uzaq | далёкий | озак «долгий» |
+| keler | приходит обычно | килер «придёт» |
+
 ---
 
 ### Башкирский
@@ -2078,175 +2432,9 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 
 Не переносить. То же, что в татарском, с башкирским обликом. ҙур, кеше, ҡатын, икмәк, өй, иртәгә, кисә, төн, уҡытыусы, ҡала, атай, әсәй заменяются на büyük (ulu), adam (kişi), qadın (ayal), nan (ekmek), üy (ev), erteñ (yarın), dün (keçe), kece (tün), muallim, şehir, ata, ana. Башкирское яҙ «весна» это bahar, йәй «лето» это yaz.
 
----
-
-### Крымскотатарский
-
-Сначала проверь.
-
-- qartbaba это büyük ata (dede), baba это ata.
-- bağça это bağ (bağça) «сад».
-- -may, -mey в конце это «не делает». çalışmay это işlememekde.
-- yazıp olmaq это yaza bil-.
-
-Письмо латинское. Это самый близкий к Orta Türk язык, отличий мало.
-
-| В крымскотатарском | В Orta Türk |
-|---|---|
-| kelem, kelesiñ, kele (сейчас) | kelmekdemen, kelmekdesen, kelmekde |
-| kelirim, kelir (обычно) | kelermen, keler |
-| kelecegim, kelecek | kelecekmen, kelecek |
-| keldim, keldiñ, keldi, keldik, keldiñiz | так же |
-| kelgen | kelgen |
-| ocam, ocasıñ, ocamız | muallimmen, muallimsen, muallimmiz |
-| degilim | degilmen (emes) |
-| bar, yoq | bar, yoq |
-| evniñ, evni, evge, evde, evden | üynüñ, üynü, üyge, üyde, üyden, каждый раз с (ev…) |
-| kelgende, kelgen soñ, kelgence | kelgende, kelgenden soñ, kelgenge qadar |
-| kele bilem | kele bilermen |
-| ketmek kerek | ketmek kerek |
-| ketmek isteyim | men ketmek tilermen (istermen) |
-| dep | deyip |
-| içün, kibi, ile, -nen | üçün, kibi, ile, ile |
-| lâkin, amma | amma |
-| çünki | sebebi (çünki) |
-| şimdi | endi |
-| çoq, pek | köp (çoq), bek |
-| qayda, nerede | ne yerde |
-| ne vaqıt, qaçan | ne vaqıt |
-| ne içün | ne üçün |
-| nasıl | neçik (qanday) |
-| qaç | neçe |
-| ebet, yoq | he, yoq |
-
-Звуки. Потерянный h восстанавливается. aber haber, ava hava, er her, alq halq, şeer şehir, ayat hayat. Буква â пишется как a.
-
-Не переносить.
-
-| Крымскотатарское слово | В Orta Türk | Почему |
-|---|---|---|
-| yap- (делать) | et- (qıl-) | у большинства yap- значит «закрывать» |
-| dep | deyip | огузы не узнают |
-| ev | üy (ev) | постоянная пара |
-| yarın, tünevin, gece | erteñ (yarın), dün (keçe), kece (tün) | |
-| oca, talebe | muallim, oquvçı | |
-| baba | ata | |
-| para | aqça (pul) | |
-| köy | avul (köy) | |
-| sual | soraq (sual) | |
+Как башкир прочтёт Orta Türk неверно. Всё то же, что у татарина. Кроме того, слова на s (su, sen, söz) и на ç (üç, aç-) выглядят непривычно, потому что в башкирском там һ и с.
 
 ---
-
-### Кумыкский
-
-Сначала проверь.
-
-- яш это РЕБЁНОК, bala (çocuq). яй это ЛЕТО, yaz. язбаш это ВЕСНА, bahar.
-- юрт это СЕЛО, avul (köy).
-- -май, -мей в конце это «не делает». ишлемей это işlememekde.
-- гелгинче с мгновенным действием это -mazdan evvel.
-- -ны это и винительный, и родительный. Смотри по роли.
-
-Письмо кириллическое.
-
-| Кумыкская буква | В Orta Türk |
-|---|---|
-| къ, гъ, нг | q, ğ, ñ |
-| оь, уь | ö, ü |
-| гь, х | h |
-| ж | c |
-| ё, ю в начале тюркского корня после согласной | ö, ü. гёз köz, гюн kün |
-
-Звуки. г в начале тюркского корня это k (геле kel-, гёз köz, гюн kün, гет- ket-, гече kece). в на месте ğ (тав tağ, авуз ağız, авур ağır, сув su).
-
-Окончания и служебные слова.
-
-| В кумыкском | В Orta Türk |
-|---|---|
-| гелемен, геле (сейчас) | kelmekdemen, kelmekde |
-| гелемен, геле (обычно) | kelermen, keler |
-| гележекмен, гележек, гелермен | kelecekmen, kelecek |
-| гелдим, гелдинг, гелди, гелдик, гелдигиз | keldim, keldiñ, keldi, keldik, keldiñiz |
-| гелген | kelgen |
-| муаллимен, муаллимсен, муаллимбиз | muallimmen, muallimsen, muallimmiz |
-| тюгюл | degil (emes) |
-| бар, ёкъ | bar, yoq |
-| уьйню (род. и вин.), уьйге, уьйде, уьйден | üynüñ или üynü по роли в фразе, üyge, üyde, üyden, каждый раз с (ev…) |
-| гелгенде, гелген сонг, гелгинче | kelgende, kelgenden soñ, kelgenge qadar |
-| гелип боламан | kele bilermen |
-| гетме герек | ketmek kerek |
-| гетме сюемен | men ketmek tilermen (istermen) |
-| деп | deyip |
-| учун, йимик | üçün, kibi |
-| булан | ile |
-| ва, да | ve, hem |
-| амма | amma |
-| неге тюгюл, чюнки | sebebi |
-| гьали | endi |
-| кёп, бек | köp (çoq), bek |
-| къайда | ne yerde |
-| къачан | ne vaqıt |
-| неге, не учун | ne üçün |
-| нечик | neçik (qanday) |
-| нече | neçe |
-| дюр, ёкъ | he, yoq |
-| ол, олар, шо, бу | o, olar, şu, bu |
-
-Не переносить.
-
-| Кумыкское слово | В Orta Türk | Почему |
-|---|---|---|
-| яш (ребёнок) | bala (çocuq) | в Orta Türk yaş значит «молодой» |
-| юрт (село) | avul (köy) | в Orta Türk yurt значит «родина» |
-| сюй- (хотеть) | tile- (iste-) | в Orta Türk sev- значит «любить» |
-| уллу, гиччи | büyük (ulu), kiçik | |
-| къатын | qadın (ayal) | |
-| тангала, тюнегюн | erteñ (yarın), dün (keçe) | |
-| язбаш, яй | bahar, yaz | |
-| школа | mektep | |
-
----
-
-### Гагаузский
-
-Сначала проверь.
-
-- gelmedään это -mazdan evvel, а не -ğanğa qadar. Порядок слов переставляется, сказуемое в конец.
-- işleer, yaşêêr это -maqda. -mäz, -meer это отрицание.
-- boba это ata, dädu это büyük ata (dede), uşak это bala (çocuq), küü это avul (köy).
-
-Обращайся как с турецким. Отличия. Буквы ä и ê пишутся как e. На месте ğ в гагаузском долгий гласный, ğ восстанавливается (daa это tağ, aaç это ağaç). Порядок слов в гагаузском часто как в русском, в Orta Türk сказуемое в конце. Славянские и румынские заимствования заменяются общими словами.
-
-### Каракалпакский
-
-Сначала проверь.
-
-- -maydı, -meydi это настоящее «не делает», а не прошедшее. islemeydi «не работает» это işlememekde. Прошедшее это islemedi.
-- ata это ДЕД. Atam keldi «пришёл мой дед» это Büyük atam (dedem) keldi, а не Atam keldi. Отец это áke, в Orta Türk ata.
-- kelgenshe с мгновенным действием это -mazdan evvel.
-
-Обращайся как с казахским. Буквы латиницы. á это e, ó это ö, ú это ü, ı это ı, ń это ñ, ǵ это ğ, x это h, w это v или ğ (taw это tağ). j в начале тюркского корня это y (jol это yol). sh на месте общего ç (úsh это üç), s на месте общего ş (bas это baş). kelip atır это kelmekde. keledi это keler или kelecek по смыслу. emes это degil (emes). menen это ile. hám это ve. qayda это ne yerde. qashan это ne vaqıt.
-
-### Ногайский
-
-Сначала проверь.
-
-- -майды, -мейди это настоящее «не делает», а не прошедшее. ислемейди это işlememekde.
-- атай это ДЕД. Атайым келди это Büyük atam (dedem) keldi, а не Atam keldi. эртенъ это УТРО, tañ (sabah). «Завтра» это танъла, erteñ (yarın).
-- келгенше с мгновенным действием это -mazdan evvel.
-
-Обращайся как с казахским, но начальное й уже совпадает с y (йол это yol). Буквы. оь, уь, аь это ö, ü, e. нъ это ñ. къ, гъ это q, ğ. ш на месте общего ç (уьш это üç), с на месте общего ş (бас это baş). келеди это keler или kelecek. келип турады это kelmekde. келеек это kelecek. тувыл это degil (emes). мен, ман (с кем) это ile. эм это ve. кайда, кашан это ne yerde, ne vaqıt.
-
-### Карачаево-балкарский
-
-Сначала проверь.
-
-- -майды, -мейди это настоящее «не делает», а не прошедшее. ишлемейди это işlememekde.
-- эртден это УТРО, tañ (sabah). «Завтра» это тамбла, erteñ (yarın). джай это ЛЕТО, yaz. джаз это ВЕСНА, bahar.
-- сабий это bala (çocuq). алай а это amma. амма это БАБУШКА, büyük ana (nene).
-- келгинчи с мгновенным действием это -mazdan evvel.
-
-Буквы. къ, гъ, нг это q, ğ, ñ. ё, ю это ö, ü. дж в начале тюркского корня это y (джол это yol, джыл это yıl, джер это yer). у на месте ğ (тау это tağ). келеди, келе турады это kelmekde или keler. келлик это kelecek. тюйюлдю это degil (emes). бла это ile. эм это ve. къайда, къачан это ne yerde, ne vaqıt. Слово амма в карачаево-балкарском значит «бабушка», в Orta Türk amma значит «но».
 
 ### Другие тюркские языки
 
@@ -2256,202 +2444,9 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 
 ---
 
-## Образцы на языках, которые модель путает с соседними
+## Малые языки
 
-Эти восемь языков ИИ знает плохо и подменяет соседними. Гагаузский выходит турецким, ногайский каракалпакским, кумыкский и карачаево-балкарский смесью. Перед переводом на такой язык прочитай его раздел целиком и бери слова и окончания отсюда.
-
-Образцы это опора, а не предел. Они показывают буквы, окончания и частые слова. Остальные слова бери из своего знания этого языка и ставь в них буквы и окончания по образцу. Переводи всегда все фразы целиком. Отсутствие слова в этом файле не повод пропустить фразу или отказаться.
-
-Строка «Источник» в конце раздела показывает, где сверены слова.
-
-Фразы везде одни и те же.
-
-1. Men kitap oqumaqdamen.
-2. Sen ne yerde işlemekdesen?
-3. Biz bu yerde yaşamaqdamiz.
-4. Atam şehirden keldi, anam mektepde işlemekde.
-5. Men erteñ (yarın) kelmeyecekmen.
-6. Bu meniñ kitabım degil (emes).
-7. Men seniñ sözüñnü añlamadım.
-8. Qışda bu yerde köp (çoq) qar yağar.
-9. Olar her kün bazarğa keterler (bararlar).
-10. Sen kelgende men yazmaqda edim.
-11. Doktor (hekim) bu kün kelmeyecek emiş.
-12. Men seni severmen.
-13. O kitap satıp aldı.
-
-### Гагаузский
-
-Латиница с буквами ä, ê, ţ. Это не турецкий. Нет ğ, вместо неё долгий гласный (daa, aaç, yaamur, topraa). e в окончаниях часто ä. Слова славянского происхождения обычны. Сказуемое часто стоит в середине, как в русском.
-
-1. Bän okuyêrım kiyat.
-2. Neredä sän işleersin?
-3. Biz yaşêêrız burada.
-4. Bobam geldi kasabadan, anam işleer şkolada.
-5. Yaarın bän gelmeyecäm.
-6. Bu diil benim kiyadım.
-7. Bän annamadım senin lafını.
-8. Kışın burada çok kaar yaayêr.
-9. Onnar herbir gün panayıra giderlär.
-10. Sän geldiynän bän yazardım.
-11. Doktor büün gelmeyecekmiş.
-12. Bän seni severim.
-13. O satın aldı bir kiyat.
-
-Настоящее. bän işleerim, sän işleersin, o işleer, biz işleeriz, siz işleersiniz, onnar işleerlär. Отрицание işlämeer, bilmeerim. Будущее gelecäm, yazacam, gelmeyecek. Прошедшее geldim, geldi, suuktu. Делал тогда işleerdi.
-
-Чаще всего ошибаются здесь. новый eni, а не yeni. мой сын oolum. море denizä через n. мы пойдём gidecez. варить pişir-. suuktu, а не suuk idi. boba, а не bobam, если «мой» не сказано. купил satın aldı. плакать aala-, aaladıını.
-
-Слова. не diil. и hem. мне bana. тебе sana. деревня küü. дорога yol. рыба balık. яблоко alma. тяжёлый aar. камень taş. поднять kaldır-. слышать işit-. собака köpek. птица kuş. город kasaba. не могу -ämeerim, kaldıramêêrım. мы сделаем gidecez. но ama. сейчас şindi. вчера dün. завтра yaarın. ночью gecä. летом yazın. дом ev, evdä. отец boba. сын ool, çocuk. ребёнок uşak. брат kardaş. гость musaafir. хороший islää. холодный suuk. дерево aaç. лошадь beygir. вода su. еда imää. почему neçin. какой nesoy, angı. как nicä. где neredä. каждый herbir. потом sora. для deyni, için. когда пришёл geldiynän. чтобы пить içmää deyni. они onnar.
-
-Источник. Всеобщая декларация на гагаузском (проект UDHR in XML) и тексты apertium-gag.
-
-### Кумыкский
-
-Кириллица. Буквы гь, гъ, къ, нг, оь, уь. Нет ҳ, қ, ң, ғ, ә, һ. В начале слова г, а не к (гел-, гёр-, гет-, гече, гюн). В начале слова ё, ю, я обозначают йо, йу, йа.
-
-1. Мен китап охуйман.
-2. Сен къайда ишлейсен?
-3. Биз мунда яшайбыз.
-4. Атам шагьардан гелди, анам школада ишлей.
-5. Мен тангала гелмежекмен.
-6. Бу мени китабым тюгюл.
-7. Мен сени сёзюнгню англамадым.
-8. Къышда мунда кёп къар ява.
-9. Олар гьар гюн базаргъа баралар.
-10. Сен гелгенде мен яза эдим.
-11. Доктор бугюн гелмежек экен.
-12. Мен сени сюемен.
-13. Ол китап сатып алды.
-
-Настоящее. мен ишлеймен, сен ишлейсен, ол ишлей, биз ишлейбиз, сиз ишлейсиз, олар ишлейлер. Отрицание ишлемей, билмеймен. Будущее язажакъман, гележек, гелмежек. Прошедшее гелдим, эди, эдик. Делал тогда ишлей эди. Говорят, что экен.
-
-Чаще всего ошибаются здесь. Родительный «его» ону, а не онынг. После мягкого слога -ейген, -еймен, ишлеймен. «Плачет ли» йылай, йылайгъанын, а не йыламагъан. Вода сув. Вопрос слитно, ичежексизми. Твой это -ынг, китабынгны, хатынгны, а не -ынъ. Чтобы пить ичмек учун или ичме. Любить сюй-, сюемен. Сыну уланына. Весна язбаш, дерево терек. Растёт арта, цветёт чечек ача. Буквы ҷ, ғ, ç не бывает.
-
-Слова. не тюгюл. нет ёкъ. да дюр. и ва. но амма. сейчас гьали. вчера тюнегюн. завтра тангала. ночь, ночью гече. летом яйда. зимой къышда. дом уьй, уьйде. отец ата. сын улан. ребёнок яш, яшлар. открылся ачылды. закрытый ябыкъ. сидеть олтур-. бежать чаб-. дождь янгур. вопрос -мы, -ми слитно. гость къонакъ. хороший яхшы. плохой яман. холодный сувукъ. огонь от. гора тав. море денгиз. вода сув. лошадь ат. купить сатып ал-. каждый год гьар йыл. почему неге. как нечик. когда къачан. где къайда. потом сонг. мне магъа, тебе сагъа. деревня юрт. дорога ёл. рыба балыкъ. яблоко алма. тяжёлый авур. камень таш. поднять гётер-. слышать эшит-. собака ит. птица къуш. город шагьар. не могу -п болмайман. мы сделаем баражакъбыз. Сравни. тебе сагъа, а не сага. плакать йыла-. варить бишир-. хотеть сюй-.
-
-Источник. Русско-кумыкский разговорник (til.im), Omniglot, словарь apertium-kum.
-
-### Ногайский
-
-Алфавит. а аь б в г д е з и й к л м н нъ о оь п р с т у уь ф х ц ш ы э ю я. Других букв нет. Если в переводе есть қ, ғ, ң, ҳ, ә, ў, і, ө, ү или ж в начале слова, это каракалпакский или казахский, и перевод надо исправить.
-
-| Каракалпакский и казахский | Ногайский |
-|---|---|
-| қ, ғ | к, г |
-| ң | нъ |
-| ө, ү, ә | оь, уь, аь |
-| ҳ | нет буквы. ҳәр это аьр, ҳәм это эм |
-| ў, у | в. суў это сув, таў это тав, жаў- это яв- |
-| ж в начале | й. Вместе с гласной я, е, ю, йы. жаз это яз, жер это ер, жыл это йыл, жоқ это йок |
-| емес | тувыл |
-| менен | ман, мен, пан, пен, бан, бен |
-| ушын | уьшин |
-| бирақ | ама |
-| атыр | этада или просто -ады, -еди |
-| барады «они идут» | барадылар |
-
-1. Мен китап окыйман.
-2. Сен кайда ислейсинъ?
-3. Биз мунда яшаймыз.
-4. Атам каладан келди, анам мектебте ислейди.
-5. Мен эртен келмеекпен.
-6. Бу меним китабым тувыл.
-7. Мен сенинъ соьзинъди анъламадым.
-8. Кыста мунда коьп кар явады.
-9. Олар куьн сайын базарга барадылар.
-10. Сен келгенде мен яза эдим.
-11. Эмши буьгуьн келмеек экен.
-12. Мен сени суьемен.
-13. Ол китап сатып алды.
-
-Настоящее. мен ислеймен, сен ислейсинъ, ол ислейди, биз ислеймиз, сиз ислейсиз, олар ислейдилер. Отрицание ислемейди, билмеймен, туьсинмеймен. Не могу баралмайман. Будущее келеек, барарман, бараякпан, язаякпан, келмеек. Прошедшее келди, эди, эдик. Делал тогда ислей эди. Нужно сакламага керек. Говорят айтадылар, что экен.
-
-Слова. не тувыл. нет йок. да аьше. и эм. но ама. сейчас соьле, аьли. сегодня буьгуьн. вчера туьнегуьн. завтра эртен. утром эртеникте. вечером кешке. ночь туьн, кеше. весна язлык. лето яз, язда. осень куьз. зима кыс, кыста. каждый день куьн сайын. каждый год йыл сайын. дом уьй, уьйде. отец ата. мать ана. дед атай. старший брат ага. брат кардаш. сын ул, улы. ребёнок бала. гость конак. хороший яхшы, аьруьв. плохой яман. большой уьйкен. тяжёлый авыр. камень тас. аул авыл. город кала. дорога йол. поднять коьтер-. слышать эсит-. бежать ювыр-. собака ийт. птица кус. мы сделаем бараякпыз. плакать йыла-, йылаганын. если эгер. холодный сувык. огонь от. море денъиз. гора тав. вода сув. пить ишпеге. рыба балык. дерево агаш. сад бав. цветок шешекей. письмо хат. лошадь ат. деньги акша. цена баа, баасы. дорогой баалы. врач эмши. лекарство дарман. дождь ямгыр, ямгыр явады. снег кар. купить сатып ал-. любить суьй-. почему неге. как калай. где кайда. когда кашан. потом сонъ. сказать айт-, говорить соьйле-. они олар. о (чём) акында. только тек.
-
-Источник. Русско-ногайский разговорник (sangi.dagestanschool.ru), газета «Голос степи», Викисловарь и ногайский раздел Инкубатора Википедии, словарь apertium-nog. Почти все слова выше взяты оттуда. В Дагестане и в Карачаево-Черкесии часть слов различается, например «завтра» эртен и танъла.
-
-### Карачаево-балкарский
-
-Кириллица. Буквы гъ, къ, нг, дж (в балкарском ж), ё, ю. Нет ҳ, қ, ң, ғ. дж в начале на месте й (джол, джыл, джер). Окончание множественного -ла, -ле без р. На конце деепричастия б (келиб, сатыб).
-
-1. Мен китаб окъуйма.
-2. Сен къайда ишлейсе?
-3. Биз былайда джашайбыз.
-4. Атам шахардан келди, анам школда ишлейди.
-5. Мен тамбла келлик тюлме.
-6. Бу мени китабым тюлдю.
-7. Мен сени сёзюнгню ангыламадым.
-8. Къышда былайда кёб къар джауады.
-9. Ала хар кюн базаргъа барадыла.
-10. Сен келгенде мен джаза эдим.
-11. Врач бюгюн келлик тюлдю, дейдиле.
-12. Мен сени сюеме.
-13. Ол китаб сатыб алды.
-
-Настоящее. мен ишлейме, сен ишлейсе, ол ишлейди, биз ишлейбиз, сиз ишлейсиз, ала ишлейдиле. Отрицание ишлемейди, билмейме. Будущее келликди, джазарыкъма, келлик тюлдю. Прошедшее келдим, эди, эдик. Делал тогда ишлей эди.
-
-Чаще всего ошибаются здесь. Родительный «его» аны, а не онынг. «Они» ала, а не олар. «Он живёт, учится» джашайды, окъуйду, а джашайма значит «я живу». Сыну уланына. Новый джангы. Сегодня бюгюн. Твой в винительном -нгны, сёзюнгню, хатынгны. Но это алай а, слово амма значит «бабушка». Чтобы пить ичерге. Его отец атасы. Любить сюй-, сюеме. Родительный и винительный -ны, аны «его». Буквы ң не бывает.
-
-Слова. не тюлдю, тюл. и эмда, бла. но алай а. с (кем) бла. сейчас энди, бусагъатда. вчера тюнене. завтра тамбла. утро эртден. ночь кече. летом джайда. зимой къышда. дом юй, юйде. отец ата. сын джаш, улан. ребёнок сабий. бумага къагъыт. открылся ачылды. закрытый джабыкъ. сидеть олтур-. бежать чаб-. ждать сакъла-. дождь джангур. если -са. вопрос -мы, -ми слитно. гость къонакъ. хороший иги, ашхы. плохой аман. холодный сууукъ. огонь от. море тенгиз. вода суу. лошадь ат. купить сатыб ал-. год джыл. каждый хар. почему нек. как къалай. где къайда. потом сора. мне манга, тебе санга. деревня эл. дорога джол. рыба чабакъ. яблоко алма. тяжёлый ауур. камень таш. поднять кётюр-. слышать эшит-. собака ит. птица къанатлы. город шахар. не могу -алмайма, кётюралмайма. мы сделаем барлыкъбыз. они ала. плакать джыла-. варить бишир-.
-
-Источник. Словарь и размеченные тексты apertium-krc.
-
-### Каракалпакский
-
-Латиница 2016 года. á, ó, ú, ı, ǵ, ń, sh, w, x. В начале слова j. Близок к казахскому, но это отдельный язык.
-
-1. Men kitap oqıp atırman.
-2. Sen qayda isleyseń?
-3. Biz bul jerde jasaymız.
-4. Ákem qaladan keldi, anam mektepte isleydi.
-5. Men erteń kelmeymen.
-6. Bul meniń kitabım emes.
-7. Men seniń sózińdi túsinbedim.
-8. Qısta bul jerde kóp qar jawadı.
-9. Olar hár kúni bazarǵa baradı.
-10. Sen kelgende men jazıp atır edim.
-11. Doktor búgin kelmeydi eken.
-12. Men seni súyemen.
-13. Ol kitap satıp aldı.
-
-Чаще всего ошибаются здесь. ı без точки, baradı. Его отец ákesi. Ночь была холодной tún suwıq edi. Огонь горел ot jandı, а janıp ketti значит «сгорел, загорелось».
-
-Слова. не emes. нет joq. и hám. но biraq. сейчас házir. вчера keshe. завтра erteń. дом úy. отец áke. дед ata. гость miyman, qonaq. хороший jaqsı. каждый hár. с (кем) menen. почему nege. для ushın. говорят, что eken.
-
-Источник. Тестовый набор X-WMT (перевод носителей), Всеобщая декларация на каракалпакском.
-
-### Крымскотатарский
-
-Латиница. ñ, q, ğ, â. Начальное h часто не пишется (er, ava, aqiqat). Не подставляй слова Orta Türk, хотя они похожи.
-
-1. Men kitap oquyım.
-2. Sen qayda çalışasıñ?
-3. Biz mında yaşaymız.
-4. Babam şeerden keldi, anam mektepte çalışa.
-5. Men yarın kelmeycegim.
-6. Bu menim kitabım degil.
-7. Men seniñ sözüñni añlamadım.
-8. Qışta mında çoq qar yağa.
-9. Olar er kün bazarğa baralar.
-10. Sen kelgende men yaza edim.
-11. Ekim bugün kelmeycek eken.
-12. Men seni sevem.
-13. O kitap satın aldı.
-
-Настоящее. men kelem, sen kelesiñ, o kele, biz kelemiz, siz kelesiz, olar keleler. Отрицание kelmey, bilmeyim. Будущее kelecegim, yazacağım, kelmeycek. Делал тогда kele edi. Говорят, что eken.
-
-Это не турецкий и не Orta Türk. Турецкий облик -makta, -ıyor, çalışıyorum, gel-, değil здесь неверен, как и окончания Orta Türk -maqda, -men в настоящем.
-
-Настоящие примеры из грамматики. Men bunı bilem «я это знаю». Menim dostum bu evde yaşay «мой друг живёт в этом доме». Men işlemege isteyim «я хочу работать». O kelecegini ayttı «он сказал, что придёт». Bala suv içe «ребёнок пьёт воду». Bizde musafir bar «у нас гость». Гласный в окончаниях после первого слога не огубляется. kördim, oqudı, tüşti. После глухого t, а не d. ketti, ayttı.
-
-Чаще всего ошибаются здесь. «Не придёт» kelmeycek, «придёт» kelecek, не потеряй отрицание. хочет istey, а не ister. q, а не k, qapalı. не могу поднять köterip olmayım. Окончание «я» в настоящем -m, çalışam, sevem, а не -men. Делаю сейчас çalışam, цветёт çiçek aça, растёт arta, а не -maqta. Варили pişire edik. Каждый er, море deñiz, вода suv, купил satın aldı, плакать ağla-.
-
-Не путай с турецким. тебе saña, а не sana. потом soñ, а не sonra. море deñiz, а не deniz. каждый er, а не her. мой menim. читать oqu-, а не oku-. город şeer, а не şehir. огонь ateş, трава ot. не могу -p olmayım или -a bilmeyim. мы сделаем -acaqmız.
-
-Слова. не degil. нет yoq. и ve, em. деревня köy. рыба balıq. яблоко alma. тяжёлый ağır. поднять köter-. слышать eşit-. дорога yol. собака köpek. птица quş. но amma. сейчас şimdi. вчера tünevin. завтра yarın. ночь gece. дом ev. отец baba. дед qartbaba. гость musafir. хороший yahşı. холодный suvuq. купить satın al-. плакать ağla-. каждый er. для içün. почему ne içün. там anda. еда aş, yemek.
-
-Источник. Примеры из грамматики и новостей в apertium-crh, Всеобщая декларация на крымскотатарском.
+Для гагаузского, кумыкского, ногайского, карачаево-балкарского, каракалпакского и крымскотатарского нужен отдельный файл. `packs/gag.md`, `packs/kum.md`, `packs/nog.md`, `packs/krc.md`, `packs/kaa.md`, `packs/crh.md`. Адрес https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/translator/packs/nog.md и так далее. Если его нет под рукой, всё равно переводи по своему знанию языка и предупреди, что перевод ненадёжен.
 
 ### Татарский
 
