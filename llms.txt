@@ -1,0 +1,26 @@
+# Orta Türk
+
+> Черновик общего тюркского языка-посредника версии 0.2 и пакет, по которому ИИ переводит с тюркских языков на Orta Türk и обратно. Язык не проверен на живых носителях.
+
+## Перевод
+
+- [Всё в одном файле](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/translator/PACK.md): инструкция, грамматика, запреты, построение слов, заметки по языкам, образцы, словарь
+- [Инструкция переводчику](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/translator/00-instructions.md)
+- [Шпаргалка по грамматике](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/translator/01-cheatsheet.md)
+- [Как строить слова вне словаря](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/translator/02-word-building.md)
+- [Звуковые соответствия](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/translator/03-correspondences.md)
+- [Заметки по языкам](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/translator/04-language-notes.md)
+- [Образцы перевода](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/translator/05-examples.md)
+- [Словарь JSON](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/translator/lexicon.json)
+
+## Язык
+
+- [Алфавит и звуки](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/language/01-alphabet-and-sounds.md)
+- [Полная грамматика](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/language/02-grammar.md)
+- [Образцы текста](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/language/03-texts.md)
+
+## Обоснование
+
+- [Принципы](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/design/principles.md)
+- [Журнал решений](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/design/decisions.md)
+- [Имитация чтения носителями](https://raw.githubusercontent.com/nasraddinzade/orta-turk/main/validation/simulation/results.md)
