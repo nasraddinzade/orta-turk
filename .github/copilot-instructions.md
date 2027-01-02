@@ -9,7 +9,7 @@
 3. Слова бери из `translator/lexicon.json`. Ищи по значению (`meaning_ru`, `meaning_en`).
 4. Для исходного или целевого языка прочитай его раздел в `translator/04-language-notes.md`.
 5. Если слова нет в словаре, построй его по `translator/02-word-building.md`.
-6. Если можешь выполнять код, проверь готовый текст командой `python3 tools/check_text.py файл.txt` и исправь ошибки.
+6. Если можешь выполнять код, сначала исправь гармонию командой `python3 tools/check_text.py --fix файл.txt`, потом проверь командой `python3 tools/check_text.py файл.txt`. Перевод на малый язык проверь командой `python3 tools/check_native.py <код> файл.txt`.
 
 Проще всего взять один файл `translator/packs/<код языка>.md`. В нём всё для перевода с этого языка и на него. Коды tr, az, tk, uz, ug, kk, ky, tt, ba, crh, kum, gag, kaa, nog, krc. Если языков несколько, возьми `translator/PACK.md`.
 

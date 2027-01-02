@@ -6,6 +6,7 @@
 Запуск:
   python3 tools/check_text.py файл.txt
   echo "Men kitap oquymen" | python3 tools/check_text.py
+  python3 tools/check_text.py --fix файл.txt     исправить гармонию и апострофы, результат на экран
   python3 tools/check_text.py --self-test
 
 Код выхода 1, если есть ошибки. Предупреждения на код выхода не влияют.
@@ -104,6 +105,7 @@ def load_stems():
     path = ROOT / "translator" / "lexicon.json"
     if not path.exists():
         return stems
+    stems |= {"resm", "oğl", "burn", "ağz", "boyn", "köñl"}  # основы с выпавшим гласным
     for e in json.loads(path.read_text(encoding="utf8"))["entries"]:
         for field in (e["word"], e["spare"]):
             for part in re.split(r"[,\s]+", field):
@@ -183,6 +185,57 @@ def harmony_break(tok, stems):
                 prev = c
         return None
     return None
+
+
+def reharmonize(tok, stems, single=2):
+    """Переписывает гласные окончаний по гармонии, если основа есть в словаре. Иначе возвращает слово как есть."""
+    if tok in FUNCTION or tok in stems:
+        return tok
+    for n in range(len(tok) - 1, 1, -1):
+        pre, rest = tok[:n], tok[n:]
+        cands = [pre] + [pre[:-1] + h for h, soft in SOFT.items() if soft == pre[-1]]
+        if not any(c in stems for c in cands) or not _suffix_chain(rest, single=single):
+            continue
+        tail = ""
+        for inv in INVARIANT:
+            if rest.endswith(inv) and not (inv == "siz" and rest == "siz"):
+                rest, tail = rest[:-len(inv)], inv
+                break
+        vs = [c for c in pre if c in BACK | FRONT]
+        if not vs:
+            return tok
+        prev, out = vs[-1], ""
+        for c in rest:
+            if c in "ıiuü":
+                c = HIGH[prev]
+            elif c in "ae":
+                c = "a" if prev in BACK else "e"
+            if c in BACK | FRONT:
+                prev = c
+            out += c
+        return pre + out + tail
+    return tok
+
+
+def fix(text, stems=None):
+    """Безопасные исправления: апостроф перед окончанием, гармония, кетти -> кетди. Смысл не трогает."""
+    stems = load_stems() if stems is None else stems
+    text = re.sub(r"(?<=[^\W\d_])['’ʼ](?=[^\W\d_])", "", text)
+
+    def one(m):
+        w = m.group(0)
+        t = low(w)
+        if set(t) - ALPHABET - {"-"} or (len(w) > 1 and w[:2].isupper()):
+            return w
+        m2 = re.fullmatch(r"(\w*[tkpqçş])t([ıiuü](?:m|ñ|q|k|lar|ler|ñız|ñiz)?)", t)
+        if m2 and m2.group(1) in verb_stems():
+            t = m2.group(1) + "d" + m2.group(2)
+        new = "-".join(reharmonize(x, stems, 0 if w[0].isupper() else 2) for x in t.split("-")) if "-" not in t or t not in stems else t
+        if new == low(w):
+            return w
+        return {"i": "İ", "ı": "I"}.get(new[0], new[0].upper()) + new[1:] if w[0].isupper() else new
+
+    return WORD.sub(one, text)
 
 
 def verb_stems():
@@ -318,16 +371,32 @@ def self_test():
         got = len(check(text, stems)[1])
         bad += got != want
         print(("верно " if got == want else "НЕ ТАК") + f"  предупреждений {got}, ожидалось {want}: {text}")
+    for text, want in SELF_TEST_FIX:
+        got = fix(text, stems)
+        bad += got != want
+        print(("верно " if got == want else "НЕ ТАК") + f"  исправлено: {got}")
     text, want = SELF_TEST_UNKNOWN
     got = check(text, stems)[2]
     ok = got == want
     bad += not ok
     print(("верно " if ok else "НЕ ТАК") + f"  слова вне словаря {got}, ожидалось {want}")
-    print(f"самопроверка: {len(SELF_TEST) + len(SELF_TEST_WARN) + 1 - bad} из {len(SELF_TEST) + len(SELF_TEST_WARN) + 1}")
+    print(f"самопроверка: {len(SELF_TEST) + len(SELF_TEST_WARN) + len(SELF_TEST_FIX) + 1 - bad} из {len(SELF_TEST) + len(SELF_TEST_WARN) + len(SELF_TEST_FIX) + 1}")
     return bad
 
 
+SELF_TEST_FIX = [
+    ("Men onı kördim, o ketti.", "Men onı kördüm, o ketdi."),
+    ("Bu yerde çekmek bolmez, resmiñnı, oyunı.", "Bu yerde çekmek bolmaz, resmiñni, oyunu."),
+    ("Balalar oynamaqdaler, biz baqacaqmiz.", "Balalar oynamaqdalar, biz baqacaqmiz."),
+    ("Evropa'da yarış bolacaq.", "Evropada yarış bolacaq."),
+    ("Men hastamen, kitabıñnı oqudum, üyümüzge keliñiz.", "Men hastamen, kitabıñnı oqudum, üyümüzge keliñiz."),
+]
+
 if __name__ == "__main__":
+    if "--fix" in sys.argv:
+        args = [a for a in sys.argv[1:] if not a.startswith("--")]
+        sys.stdout.write(fix(Path(args[0]).read_text(encoding="utf8") if args else sys.stdin.read()))
+        sys.exit(0)
     if "--self-test" in sys.argv:
         sys.exit(1 if self_test() else 0)
     args = [a for a in sys.argv[1:] if not a.startswith("--")]

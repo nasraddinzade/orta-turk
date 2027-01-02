@@ -27,7 +27,7 @@
 | `06-small-languages.md` | Образцы для гагаузского, кумыкского, ногайского, карачаево-балкарского, каракалпакского, крымскотатарского, татарского, башкирского |
 | `lexicon.json` | Словарь. Значение, слово, запасное слово, вид пары, примечание |
 | `../language/02-grammar.md` | Полная грамматика, если шпаргалки мало |
-| `../tools/check_text.py` | Проверка готового текста. Запускай, если можешь выполнять код |
+| `../tools/check_text.py` | Проверка готового текста. С флагом --fix сама правит гармонию и апострофы. Запускай, если можешь выполнять код |
 
 ### Перевод на Orta Türk
 
@@ -1556,7 +1556,7 @@ ve «и». hem «тоже». da, de «тоже» (после слова). ya «�
 
 Настоящее. bän işleerim, sän işleersin, o işleer, biz işleeriz, siz işleersiniz, onnar işleerlär. Отрицание işlämeer, bilmeerim. Будущее gelecäm, yazacam, gelmeyecek. Прошедшее geldim, geldi, suuktu. Делал тогда işleerdi.
 
-Чаще всего ошибаются здесь. suuktu, а не suuk idi. boba, а не bobam, если «мой» не сказано. купил satın aldı. плакать aala-, aaladıını.
+Чаще всего ошибаются здесь. новый eni, а не yeni. мой сын oolum. море denizä через n. мы пойдём gidecez. варить pişir-. suuktu, а не suuk idi. boba, а не bobam, если «мой» не сказано. купил satın aldı. плакать aala-, aaladıını.
 
 Слова. не diil. и hem. мне bana. тебе sana. деревня küü. дорога yol. рыба balık. яблоко alma. тяжёлый aar. камень taş. поднять kaldır-. слышать işit-. собака köpek. птица kuş. город kasaba. не могу -ämeerim, kaldıramêêrım. мы сделаем gidecez. но ama. сейчас şindi. вчера dün. завтра yaarın. ночью gecä. летом yazın. дом ev, evdä. отец boba. сын ool, çocuk. ребёнок uşak. брат kardaş. гость musaafir. хороший islää. холодный suuk. дерево aaç. лошадь beygir. вода su. еда imää. почему neçin. какой nesoy, angı. как nicä. где neredä. каждый herbir. потом sora. для deyni, için. когда пришёл geldiynän. чтобы пить içmää deyni. они onnar.
 
